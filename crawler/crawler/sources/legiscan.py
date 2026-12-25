@@ -380,11 +380,11 @@ def _determine_status(bill: dict) -> tuple[str, str]:
         status_label = "Signed into Law"
     elif "vetoed" in la_lower or "veto" in la_lower:
         status_label = "Vetoed"
-    elif "died" in la_lower or "failed" in la_lower or "tabled" in la_lower:
+    elif _KILLED.search(last_action or "") or "died" in la_lower or "failed" in la_lower or "tabled" in la_lower:
         status_label = "Died in Committee"
-    elif "withdrawn" in la_lower:
+    elif "withdrawn" in la_lower and not re.search(r"refer|recommit", la_lower):   # moved to another committee, not dropped
         status_label = "Withdrawn"
-    elif "passed" in la_lower and ("senate" in la_lower or "house" in la_lower):
+    elif "passed" in la_lower and ("senate" in la_lower or "house" in la_lower) and not _NOT_A_CHAMBER_VOTE.search(la_lower):
         status_label = "Passed One Chamber"
     elif "floor" in la_lower or "third reading" in la_lower:
         status_label = "Floor Vote Scheduled"
@@ -496,25 +496,49 @@ def _roll_call_summaries(bill: dict) -> list[dict]:
 # STATE-NUMBER, and every saved label, headline, sponsor list and roll call is filed
 # under that form. Later sessions carry their year, so a new bill can never pick up an
 # old one's label: TX-HB730 is the 2025 bill, TX-HB730-2027 is a different one.
+# A special session reuses the regular session's numbers, so its tag is part of the ID too:
+# the link .../S0006/2027/X1 gives FL-S0006-2027X1.
 LAST_PLAIN_ID_YEAR = 2026
+_SESSION_LINK = re.compile(r"/(20\d\d)(?:/(X\d+))?/?$")
 
 
 def session_year(bill: dict) -> int | None:
     """First year of the bill's session, from its LegiScan link (.../HB730/2025) or session record."""
-    m = re.search(r"/(20\d\d)/?$", str(bill.get("sourceUrl") or bill.get("url") or ""))
+    m = _SESSION_LINK.search(str(bill.get("sourceUrl") or bill.get("url") or ""))
     if m:
         return int(m.group(1))
     session = bill.get("session")
     return session.get("year_start") if isinstance(session, dict) else None
 
 
-def make_bill_id(state: str, number: str, year: int | None) -> str:
+def special_tag(bill: dict) -> str:
+    """"X1" for a special-session bill, else ""."""
+    m = _SESSION_LINK.search(str(bill.get("sourceUrl") or bill.get("url") or ""))
+    return (m and m.group(2)) or ""
+
+
+def make_bill_id(state: str, number: str, year: int | None, special: str = "") -> str:
     base = f"{state.upper()}-{str(number).replace(' ', '').replace('.', '')}"
-    return f"{base}-{year}" if year and year > LAST_PLAIN_ID_YEAR else base
+    return f"{base}-{year}{special}" if year and year > LAST_PLAIN_ID_YEAR else base
+
+
+def session_term(year: int, state: str) -> int:
+    """Number of the two-year term a session year falls in. Terms start in odd years, except New Jersey and Virginia."""
+    return year // 2 if (state or "").upper() in ("NJ", "VA") else (year + 1) // 2
+
+
+def term_last_year(year: int, state: str) -> int:
+    return session_term(year, state) * 2 + (1 if (state or "").upper() in ("NJ", "VA") else 0)
 
 
 # A bill is law once signed or given a chapter or act number. "Assigned to committee" is not
 # "signed"; matching the bare letters marked 54 committee referrals as law.
+_KILLED = re.compile(
+    r"inexpedient to legislate\W+(regular calendar[^,]*, )?motion adopted|bill killed|^(?!.*motion to).*indefinitely postponed"
+    r"|(?<!motion to be )postponed indefinitely|legislative files \(dead\)|file for bills not passed|^left in committee"
+    r"|passed by indefinitely", re.I)
+# "Passed" on second reading or consideration is a step inside one chamber, not a chamber vote.
+_NOT_A_CHAMBER_VOTE = re.compile(r"(first|second) (reading|consideration)|not passed|passed over|passed by for", re.I)
 _LAW = re.compile(r"\b(signed|enacted)\b|effective on|chapter number assigned|assigned (a )?(chapter number|pa\b)", re.I)
 
 
@@ -527,7 +551,7 @@ def _normalize_bill(bill: dict, state: str) -> dict:
     impact = _determine_impact(bill, bill_type)
 
     bill_number = bill.get("bill_number", "")
-    bill_id_str = make_bill_id(state, bill_number, session_year(bill))
+    bill_id_str = make_bill_id(state, bill_number, session_year(bill), special_tag(bill))
 
     # Sponsor info: keep the legacy display string AND the structured list
     # (people_id/role/district) that the legislative-records join needs.
@@ -727,7 +751,7 @@ async def fetch_all_science_bills(states: list[str] | None = None) -> list[dict]
 
                     # Quick normalize from search result (limited data)
                     bill_number = val.get("bill_number", "")
-                    bill_id_str = make_bill_id(state, bill_number, session_year(val))
+                    bill_id_str = make_bill_id(state, bill_number, session_year(val), special_tag(val))
 
                     if bill_id_str in all_bills:
                         continue  # already have this bill
@@ -786,6 +810,7 @@ async def fetch_all_science_bills(states: list[str] | None = None) -> list[dict]
             bill = data.get("bill", {})
             if bill:
                 normalized = _normalize_bill(bill, entry["state"])
+                normalized["billId"] = entry["billId"]   # one bill, one row, whatever the detail record links to
                 enriched_bills[normalized["billId"]] = normalized
                 bills_enriched += 1
 
@@ -799,9 +824,9 @@ async def fetch_all_science_bills(states: list[str] | None = None) -> list[dict]
             la_lower = last_action.lower() if last_action else ''
             if _LAW.search(last_action or ''):
                 status_label = 'Signed into Law'
-            elif 'died' in la_lower or 'failed' in la_lower or 'tabled' in la_lower:
+            elif _KILLED.search(last_action or '') or 'died' in la_lower or 'failed' in la_lower or 'tabled' in la_lower:
                 status_label = 'Died in Committee'
-            elif 'passed' in la_lower:
+            elif 'passed' in la_lower and not _NOT_A_CHAMBER_VOTE.search(la_lower):
                 status_label = 'Passed One Chamber'
             elif 'committee' in la_lower:
                 status_label = 'In Committee'

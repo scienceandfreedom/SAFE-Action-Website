@@ -6,10 +6,21 @@ Uses the GovInfo Bulk Data Repository for XML bill status.
 
 import asyncio
 import xml.etree.ElementTree as ET
+from datetime import date
 
 import httpx
 
-CONGRESS = 119
+
+
+def current_congress(today: date) -> int:
+    """The 120th Congress opened on January 3, 2027; each lasts two years."""
+    year = today.year if (today.month, today.day) >= (1, 3) else today.year - 1
+    return (year - 1789) // 2 + 1
+
+
+# In early January the new Congress has no bill files yet. The fetch then returns nothing, the run
+# marks GovInfo failed, and last Congress's bills stay as they are.
+CONGRESS = current_congress(date.today())
 GOVINFO_BASE = "https://www.govinfo.gov/bulkdata"
 BILL_TYPES = ["hr", "s"]
 # Focused on vaccines, raw milk, fluoride + closely related terms

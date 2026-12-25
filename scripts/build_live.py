@@ -70,6 +70,8 @@ def build(repo: Path) -> dict:
     for b in bills:
         if not isinstance(b, dict) or b.get("state") not in states:
             continue
+        if b.get("sessionEnded"):
+            continue                          # /live and the state pages show the current session
         st = states[b["state"]]
         st["tracked"] += 1
         bid = b.get("billId")

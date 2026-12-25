@@ -64,9 +64,18 @@ def _district(d) -> str:
     s = str(d).strip().upper()
     if not s or s in ("AT-LARGE", "AL", "STATEWIDE"):
         return ""
-    s = re.sub(r"^(HD|SD|LD|AD|H|S)[\- ]*", "", s)
+    s = re.sub(r"^(HD|SD|LD|AD|H|S)(?=[\- \d])[\- ]*", "", s)
     s = s.lstrip("0")
     return s
+
+
+def _same_seat(a, b) -> bool:
+    """True when two spellings name one district: "CHESHIRE 13" and "HD-13-CHE", "6" and "HD-006B"."""
+    def key(d):
+        d = _district(d)
+        word, num = re.search(r"[A-Z]{3,}", d), re.search(r"\d+", d)
+        return (word.group(0)[:3] if word else "", num.group(0).lstrip("0") if num else "")
+    return key(a) == key(b) != ("", "")
 
 
 def _chamber_from_bill(bill_number: str, state: str) -> str:
@@ -244,6 +253,13 @@ def build_records(bills: list[dict], legislators: list[dict], seats: list[dict] 
 
     unmatched = []
 
+    def same_person(r: dict, e: dict, district: str) -> bool:
+        """The only member with this last name may still be a namesake: a successor, or a member
+        of the other chamber. If the record names another district, the first initial must agree."""
+        if not district or _same_seat(district, r["district"]):
+            return True
+        return _first_initial(r["name"]) == ((e.get("first_name") or "")[:1].lower() or _first_initial(e.get("name", "")))
+
     def resolve(e: dict, level: str):
         if e.get("bioguide_id") and e["bioguide_id"] in by_bioguide:
             return by_bioguide[e["bioguide_id"]]
@@ -260,7 +276,7 @@ def build_records(bills: list[dict], legislators: list[dict], seats: list[dict] 
                 return c[0]
         if ch:
             c = by_scl.get((st, ch, ln), [])
-            if len(c) == 1:
+            if len(c) == 1 and same_person(c[0], e, d):
                 return c[0]
             if len(c) > 1:
                 fi = (e.get("first_name") or "")[:1].lower() or _first_initial(e.get("name", ""))
@@ -270,7 +286,7 @@ def build_records(bills: list[dict], legislators: list[dict], seats: list[dict] 
         # Chamber unknown (or wrong): accept only a state-wide unique last name
         # within the same level, tie-broken by first initial.
         c = [r for r in by_sl.get((st, level, ln), []) if r["level"] == level]
-        if len(c) == 1:
+        if len(c) == 1 and same_person(c[0], e, d):
             return c[0]
         if len(c) > 1:
             fi = (e.get("first_name") or "")[:1].lower() or _first_initial(e.get("name", ""))
@@ -548,7 +564,7 @@ def build_scorecard(records: dict) -> dict:
             "database is counted the same way, in every year, regardless of party or seat. A zero means no "
             "tracked act matched, not that the legislator was reviewed and found neutral; coverage of sponsor "
             "and vote data is still growing and is shown above. An act that cannot be attributed to exactly one "
-            "legislator is left out and logged for review, never guessed. Counts cover the 119th Congress and "
+            "legislator is left out and logged for review, never guessed. Counts start with the 119th Congress and "
             "the 2025-2026 state sessions, including bills that have since died; each act's date is on the "
             "record page. Bill classifications come from a keyword pass plus an independent review by Claude "
             "Sonnet with a 0.70 confidence threshold; each bill's classification evidence is published with the "

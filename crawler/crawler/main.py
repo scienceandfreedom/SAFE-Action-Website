@@ -1,9 +1,10 @@
 """Main orchestrator — runs the full crawl and analysis pipeline."""
 
 import json
+import re
 import asyncio
 import sys
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 
 from .config import DATA_DIR, CACHE_DIR, PRIORITY_STATES, LEGISCAN_API_KEY
 ANTHROPIC_API_KEY = ""  # never set: no Anthropic API use in CI (operator decision 2026-08-21)
@@ -14,7 +15,7 @@ from .sources.openstates import refresh_bills_from_openstates
 from .sources.legiscan import (
     fetch_all_science_bills as legiscan_fetch_bills, refresh_tracked_bills as legiscan_refresh_bills,
     RUN as LEGISCAN_RUN, VOTES_BUDGET, quota_exhausted as legiscan_quota_exhausted,
-    make_bill_id, session_year,
+    make_bill_id, session_term, session_year, special_tag,
 )
 from .sources.news import crawl_news_articles
 from .analysis.scoring import score_legislators_batch
@@ -80,11 +81,13 @@ async def run_full_crawl(news_only: bool = False):
 
     # ── Step 2b: Bill data (GovInfo federal, LegiScan state search, previous run carried forward) ──
     all_bills: list[dict] = []
+    rollcalls: dict = {}
     bill_source = "none"
     if not news_only:
         if should_recrawl("bills"):
             previous_bills = load_cached_data("bills") or _read_data_json("bills.json", "bills") or []
-            _restamp_ids(previous_bills)
+            rollcalls = _read_data_json("rollcalls.json") or {"rollcalls": {}, "people": {}}
+            _restamp_ids(previous_bills, rollcalls)
             # GovInfo: free federal bills (no API key needed)
             print("[2b/5] Fetching federal bills from GovInfo (free)...")
             all_bills = await fetch_federal_bills()
@@ -159,7 +162,7 @@ async def run_full_crawl(news_only: bool = False):
             print(f"  Closed {closed} bills whose legislature has ended")
 
     # ── Step 2d: Roll-call votes (persisted in data/rollcalls.json; immutable once fetched) ──
-    rollcalls = _read_data_json("rollcalls.json") or {"rollcalls": {}, "people": {}}
+    rollcalls = rollcalls or _read_data_json("rollcalls.json") or {"rollcalls": {}, "people": {}}
     if not news_only and all_bills and bill_source != "cache":
         if LEGISCAN_API_KEY:
             print("[2d/5] Fetching state roll-call votes via LegiScan...")
@@ -307,6 +310,10 @@ async def run_full_crawl(news_only: bool = False):
         print("INFO: records.json not rebuilt (missing bills or legislators); existing file preserved")
 
     write_json_output(DATA_DIR, output_files)
+    for name in output_files:
+        size = (DATA_DIR / name).stat().st_size / 1e6
+        if size > 80:
+            print(f"::warning title=Data file too large::{name} is {size:.0f} MB; GitHub refuses files over 100 MB and the nightly push would fail")
 
     bill_msg = f", {len(all_bills)} bills" if all_bills else ""
     print(f"\nDone! {len(all_legislators)} legislators, {len(news_articles)} articles{bill_msg}, {len(pivotal)} pivotal targets")
@@ -328,16 +335,18 @@ def _read_data_json(name: str, key: str | None = None):
 def _merge_previous_bills(fresh: list[dict], previous: list[dict], complete_states: set[str]) -> int:
     """Append previous bills that this run did not re-find. Returns how many were kept.
 
-    In a fully searched state only bills nobody has acted on are dropped. A bill with a
-    label, a review or recorded votes always stays: once a state's new session opens, the
-    search returns none of last session's bills, and records and scorecards rest on them.
+    In a fully searched state only unlabelled, unreviewed bills are dropped. A bill with a
+    label or a review always stays: once a state's new session opens, the search returns none
+    of last session's bills, and records and scorecards rest on them. Votes alone do not keep
+    a bill: nearly 80 percent of vote rows belong to unlabelled bills, and keeping them would
+    push records.json past the 100 MB GitHub accepts. The votes themselves stay in rollcalls.json.
     """
     have = {b.get("billId") for b in fresh}
     kept = 0
     for b in previous:
         if not isinstance(b, dict) or not b.get("billId") or b["billId"] in have:
             continue
-        matters = b.get("billType") in ("pro", "anti") or b.get("review") or b.get("rollCalls")
+        matters = b.get("billType") in ("pro", "anti") or b.get("review")
         if (b.get("state") or "").upper() in complete_states and not matters:
             continue
         fresh.append(b)
@@ -346,17 +355,27 @@ def _merge_previous_bills(fresh: list[dict], previous: list[dict], complete_stat
     return kept
 
 
-def _restamp_ids(bills: list[dict]) -> int:
-    """Give 2027-and-later bills saved before IDs carried a year their dated ID. Returns how many changed."""
-    changed = 0
+def _restamp_ids(bills: list[dict], rollcalls: dict | None = None) -> int:
+    """Give 2027-and-later bills saved before IDs carried a year their dated ID, on their votes too.
+
+    Returns how many bills changed."""
+    renamed = {}
     for b in bills:
         if (b.get("state") or "US").upper() == "US" or not b.get("billNumber"):
             continue
-        new = make_bill_id(b["state"], b["billNumber"], session_year(b))
+        new = make_bill_id(b["state"], b["billNumber"], session_year(b), special_tag(b))
         if new != b.get("billId") and new.startswith(f"{b.get('billId')}-"):
+            renamed[b["billId"]] = new
             b["billId"] = new
-            changed += 1
-    return changed
+    for rc in ((rollcalls or {}).get("rollcalls") or {}).values():
+        if isinstance(rc, dict) and rc.get("billId") in renamed:
+            rc["billId"] = renamed[rc["billId"]]
+    return len(renamed)
+
+
+# Passed the legislature and waiting on someone's signature.
+_AT_THE_DESK = re.compile(r"governor|\bmayor|enrolled|both (houses|chambers)", re.I)
+DESK_DAYS = 90
 
 
 def _close_ended_sessions(bills: list[dict], today: date) -> int:
@@ -364,21 +383,19 @@ def _close_ended_sessions(bills: list[dict], today: date) -> int:
 
     Terms start in odd years, except New Jersey and Virginia (even years). The switch waits
     until January 15 because a few outgoing legislatures act in the first days of the year.
-    Bills that passed both chambers are left alone: a governor may still hold them.
+    A bill waiting on a governor or mayor stays open for DESK_DAYS after its last action.
     """
     year = today.year if (today.month, today.day) >= (1, 15) else today.year - 1
-
-    def term(y: int, state: str) -> int:
-        return y // 2 if state in ("NJ", "VA") else (y + 1) // 2
-
+    desk_since = (today - timedelta(days=DESK_DAYS)).isoformat()
     closed = 0
     for b in bills:
         state = (b.get("state") or "US").upper()
         action = str(b.get("lastActionDate") or "")[:4]
         y = session_year(b) or (int(action) if action.isdigit() and action > "2000" else None)
-        if b.get("isActive") != "Yes" or not y or term(y, state) >= term(year, state):
+        if b.get("isActive") != "Yes" or not y or session_term(y, state) >= session_term(year, state):
             continue
-        if b.get("status") == "Passed Both Chambers":
+        waiting = b.get("status") == "Passed Both Chambers" or _AT_THE_DESK.search(b.get("lastAction") or "")
+        if waiting and str(b.get("lastActionDate") or "") >= desk_since:
             continue
         b["isActive"] = "No"
         b["sessionEnded"] = True

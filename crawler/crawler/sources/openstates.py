@@ -478,12 +478,17 @@ def os_pick(results: list, bill: dict) -> dict | None:
     """The Open States result for *bill*: same identifier, title overlap >= OS_TITLE_MIN
     against the bill's title or summary, latest action wins (sessions reuse numbers).
 
-    A result first filed after our bill's last known action is a later session's bill."""
+    A result first filed after our bill's last known action is a later session's bill. With no
+    action date, so is one first filed after November 1 of our term's last year, when prefiling opens."""
+    from .legiscan import session_year, term_last_year
+
     want = os_ident_key(bill.get("billNumber"))
     if not want:
         return None
     mine = [_tokens(bill.get("title")), _tokens(bill.get("summary"))]
     last = str(bill.get("lastActionDate") or "")[:10]
+    if not last and session_year(bill):
+        last = f"{term_last_year(session_year(bill), bill.get('state'))}-11-01"
     ok = [r for r in results or []
           if isinstance(r, dict) and os_ident_key(r.get("identifier")) == want
           and not (last and str(r.get("first_action_date") or "")[:10] > last)

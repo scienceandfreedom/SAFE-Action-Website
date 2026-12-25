@@ -115,7 +115,7 @@
     } },
     map: { beats: 2, render: function (el) {
       var tot = { a: 0, p: 0 }; Object.keys(D.states).forEach(function (c) { tot.a += D.states[c].anti; tot.p += D.states[c].pro; });
-      var html = '<div class="eyebrow">Where the anti-science bills are · 2026 sessions</div><div class="map-wrap"><div class="map">';
+      var html = '<div class="eyebrow">Where the anti-science bills are · current sessions</div><div class="map-wrap"><div class="map">';
       Object.keys(TILE).forEach(function (c) {
         var n = (D.states[c] || {}).anti || 0;
         var b = n === 0 ? 'b0' : n <= 2 ? 'b1' : n <= 6 ? 'b2' : n <= 12 ? 'b3' : 'b4';
@@ -138,7 +138,7 @@
 
     docket: { beats: function () { return 2 + billsFor(S.state).length; }, render: function (el) {
       var st = D.states[S.state], x = byState[S.state];
-      el.innerHTML = '<div class="eyebrow">State docket · tracked bills · 2026 session</div>' +
+      el.innerHTML = '<div class="eyebrow">State docket · tracked bills · current session</div>' +
         '<div class="bb state-name fit" id="sn">' + esc(st.name) + '</div>' +
         '<div class="counts"><div class="count pro reveal" id="cp"><div class="lab">Pro-science</div><div class="n" id="np">0</div>' +
         (x.pro.length === 0 ? '<div class="stamp">ZERO</div>' : '') + '</div>' +
@@ -202,7 +202,7 @@
           '<div class="vs-row reveal" id="vr' + i + '"><div class="a">ANTI<b id="va' + i + '">0</b></div><div class="p">PRO<b id="vp' + i + '">0</b></div></div></div>';
       };
       var pct = function (c) { var s = D.states[c], t = s.anti + s.pro; return t ? Math.round(100 * s.pro / t) : 0; };
-      el.innerHTML = '<div class="eyebrow" style="text-align:center">Head to head · tracked bills · 2026 sessions</div>' +
+      el.innerHTML = '<div class="eyebrow" style="text-align:center">Head to head · tracked bills · current sessions</div>' +
         '<div class="vs">' + side(a, 0) + '<div class="vs-badge">VS</div>' + side(z, 1) + '</div>' +
         '<div class="bars reveal" id="vb">' + [a, z].map(function (c, i) {
           var s = D.states[c];
@@ -239,7 +239,7 @@
     zero: { beats: 1, render: function (el) {
       var codes = Object.keys(D.states).filter(function (c) { return c !== 'US' && c !== 'DC'; });
       var zero = codes.filter(function (c) { return D.states[c].pro === 0; });
-      el.innerHTML = '<div class="eyebrow">The Zero Club · 2026 sessions</div>' +
+      el.innerHTML = '<div class="eyebrow">The Zero Club · current sessions</div>' +
         '<div class="bb zero-head"><span>' + zero.length + '</span> states filed zero pro-science bills we track</div>' +
         '<div class="zero-grid reveal" id="zg">' + codes.map(function (c) { return '<div class="' + (D.states[c].pro === 0 ? 'z' : '') + '" data-st="' + c + '">' + c + '</div>'; }).join('') + '</div>';
       el.querySelectorAll('[data-st]').forEach(function (t) { t.onclick = function () { go('docket', t.dataset.st); }; });

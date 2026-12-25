@@ -79,6 +79,11 @@ def _first_name(name: str, last: str = "") -> str:
     return toks[0] if toks and toks[0] != last else ""
 
 
+def _name_parts(name: str) -> set[str]:
+    """The words after the first name, hyphens split. Short ones (de, dit, Ann) say too little about who it is."""
+    return {p for p in re.split(r"[ \-]+", _norm(PREFIX_RE.sub("", (name or "").strip())))[1:] if len(p) > 3}
+
+
 def _firsts(e: dict, last: str) -> set[str]:
     """Every first name a record gives: LegiScan files "Tony Exum" with first_name "Thomas"."""
     return {_norm((e.get("first_name") or "").replace(".", "")).split(" ")[0], _first_name(e.get("name", ""), last)} - {""}
@@ -252,6 +257,7 @@ def build_records(bills: list[dict], legislators: list[dict], seats: list[dict] 
     """
     by_bioguide: dict[str, dict] = {}
     by_surname: dict[tuple, list] = defaultdict(list)   # state, level, last name
+    by_part: dict[tuple, list] = defaultdict(list)      # state, level, chamber, one word of the surname
     recs: dict[str, dict] = {}
 
     for leg in legislators:
@@ -283,6 +289,8 @@ def build_records(bills: list[dict], legislators: list[dict], seats: list[dict] 
             by_bioguide[rec["bioguide_id"]] = rec
         if ln:
             by_surname[(st, leg.get("level", ""), ln)].append(rec)
+        for part in _name_parts(leg.get("name", "")):
+            by_part[(st, leg.get("level", ""), ch, part)].append(rec)
 
     # NOTE: no ballot/election flag is derived here. data/seats.json marks every
     # seat as up in 2026 (staggered state senates and Senate classes are wrong),
@@ -325,7 +333,14 @@ def build_records(bills: list[dict], legislators: list[dict], seats: list[dict] 
             return only(pool) if here and not _district(e.get("district")) else None
 
         # LegiScan files Christian Manuel of Texas under the last name Hayes, so try both spellings.
-        return member(_last_name(e.get("last_name"))) or member(_last_name(e.get("name", "")))
+        return member(_last_name(e.get("last_name"))) or member(_last_name(e.get("name", ""))) or renamed(e, st, level, ch)
+
+    def renamed(e: dict, st: str, level: str, ch: str) -> dict | None:
+        """Tasha Boerner Horvath became Tasha Boerner. Same seat, same first name, and a word of the surname in common."""
+        firsts = _firsts(e, "")
+        found = {id(r): r for part in _name_parts(e.get("name", "")) for r in by_part.get((st, level, ch, part), [])
+                 if _same_seat(e.get("district"), r["district"]) and fits(firsts, r, "")}
+        return only(list(found.values()))
 
     for b in bills:
         if not isinstance(b, dict):

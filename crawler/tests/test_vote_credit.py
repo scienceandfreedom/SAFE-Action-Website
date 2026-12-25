@@ -99,9 +99,23 @@ def test_the_everyday_name_counts_as_well_as_the_formal_one():
     assert credited([leg("t", "Tony Exum", "CO", district="17")], [voter], "CO") == {"t": ["Yea"]}
 
 
-
 def test_two_people_filed_under_one_id_do_not_cancel_each_other():
     """Four pairs on the roster share a seat, a surname and so an ID. Only the last one listed gets a page."""
     legs = [leg("MD-34A", "Andre Johnson", "MD", district="34A"), leg("MD-34A", "Steve Johnson", "MD", district="34A")]
     got = credited(legs, [v("Steven Johnson", "NV", "HD-034", "MD"), v("Andre Johnson", "Yea", "HD-034", "MD")], "MD")
     assert got == {"MD-34A": ["NV"]}
+
+
+@pytest.mark.parametrize("state,chamber,seat,roster,voter,last", [
+    ("CA", "House", "77", "Tasha Boerner", "Tasha Boerner Horvath", "Boerner Horvath"), ("PA", "House", "161", "Leanne Krueger", "Leanne Krueger-Braneky", "Krueger-Braneky"),
+    ("MD", "House", "33C", "Heather Bagnall Tudball", "Heather Bagnall", "Bagnall"), ("OR", "House", "59", "Vikki Breese Iverson", "Vikki Breese-Iverson", "Breese-Iverson")])
+def test_a_surname_that_grew_or_shrank_is_the_same_member(state, chamber, seat, roster, voter, last):
+    voters = [{**v(voter, district=f"HD-0{seat}", state=state), "last_name": last}]
+    assert credited([leg("m", roster, state, chamber, seat)], voters, state, chamber) == {"m": ["Yea"]}
+
+
+def test_part_of_a_surname_is_not_enough_without_the_seat_and_the_first_name():
+    voter = {**v("Yolonda Fountain Henderson", district="HD-085", state="MO"), "last_name": "Fountain Henderson"}
+    assert credited([leg("m", "Mike Henderson", "MO", "House", "85")], [voter], "MO") == {}
+    assert credited([leg("m", "Yolonda Henderson-Smith", "MO", "House", "12")], [voter], "MO") == {}
+    assert credited([leg("m", "Yolonda Fountain-Henderson", "MO", "Senate", "85")], [voter], "MO") == {}

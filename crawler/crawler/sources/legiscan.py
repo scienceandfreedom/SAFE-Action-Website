@@ -26,7 +26,7 @@ from ..config import (
     LEGISCAN_RATE_LIMIT,
     PRIORITY_STATES,
 )
-from ..status_words import DEAD_STATUSES, PASSED_STATUSES, stage_from_action, status_from_action
+from ..status_words import DEAD_STATUSES, PASSED_STATUSES, TO_THE_VOTERS, stage_from_action, status_from_action
 from ..utils.rate_limiter import RateLimiter
 
 rate_limiter = RateLimiter(LEGISCAN_RATE_LIMIT)
@@ -373,7 +373,7 @@ def _determine_status(bill: dict) -> tuple[str, str]:
     # committee in the second chamber does not undo the first chamber's vote.
     last_action = bill.get("last_action") or ""
     said = status_from_action(last_action)
-    if said in DEAD_STATUSES:
+    if said in DEAD_STATUSES or TO_THE_VOTERS.search(last_action):
         status_label = said
     elif status_label not in DEAD_STATUSES:
         said = said or stage_from_action(last_action)

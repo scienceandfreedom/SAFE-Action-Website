@@ -132,7 +132,7 @@ def test_open_states_does_not_spend_calls_on_ended_sessions():
 @pytest.mark.parametrize("action,status", [
     ("Assigned to Finance Committee in Senate", "In Committee"), ("Reassigned to Committee on Ways and Means", "In Committee"),
     ("Chapter Number Assigned", "Signed into Law"), ("Assigned Pa 12'26 With Immediate Effect", "Signed into Law"),
-    ("Assigned a chapter number, enactment subject to constitutional referendum", "Signed into Law"),
+    ("Assigned a chapter number, enactment subject to constitutional referendum", "Passed Both Chambers"),
     ("Signed by governor", "Signed into Law"), ("Effective on 9/1/25", "Signed into Law"), ("Died in chamber", "Died in Committee"),
 ])
 def test_assigned_is_not_signed(monkeypatch, action, status):
@@ -312,3 +312,6 @@ def test_a_bill_from_the_last_congress_ends_when_the_new_one_opens():
     during.pop("sessionEnded")
     main._close_ended_sessions([during], date(2026, 12, 31))
     assert during["isActive"] == "Yes"
+    signing = {**during, "lastAction": "Presented to President.", "lastActionDate": "2026-12-30"}
+    main._close_ended_sessions([signing], date(2027, 1, 4))
+    assert signing["isActive"] == "Yes"

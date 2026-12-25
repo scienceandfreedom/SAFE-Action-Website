@@ -19,14 +19,18 @@ _LAW = re.compile(
     r"|^ch\. sl \d|^published \d+-\d+-\d|approval memo|w/out governor'?s signature|^act a\d+-\d|^transmitted to congress"
     # North Dakota, Montana and Missouri file a measure with the secretary of state once it is law.
     r"|^(\([hs]\) )?filed with secretary of state|^delivered to secretary of state \(g\)", re.I)
-_REPLACED = re.compile(r"^withdrawn because approved|\bbill combined w/|\bsubstituted by [ahs]b?\W?\d|^laid on table, refer to|new draft substituted, see|title of substitute read and adopted; becomes", re.I)
+# Adopted by the legislature, but the voters decide: it can still lose, as Wisconsin AJR 10 did in November 2026.
+TO_THE_VOTERS = re.compile(r"enrolled joint resolution|subject to (a |constitutional )*referendum", re.I)
+_REPLACED = re.compile(r"^withdrawn because approved|\bbill combined w/|\bsubstituted by [ahs]b?\W?\d|^laid on table, refer to|new draft substituted, see|title of substitute read and adopted; becomes"
+                       r"|renumbered as [hs]f \d|^accompanied (a new draft, see )?[hs]\d|^incorporated by .*\([hs][bjr]+\d", re.I)
 _KILLED = re.compile(
     r"inexpedient to legislate\W+(regular calendar[^,]*, )?motion adopted|bill (is )?kill|final action\W+not passed|^(?!.*motion to).*indefinitely postponed"
     r"|(?<!motion to be )postponed indefinitely|\bpostpone indefinitely|^indefinitely postpone\b.*motion adopted|^refer (for|to) interim study\b.*motion adopted"
     r"|legislative files\.? \(dead\)|file for bills not passed|^left in (?!abeyance)"
     r"|passed by indefinitely|\bdied\b|\btabled\b(?! for the calendar| until)|^(?!.*(motion\b(?! in:)|amendment|\bha's|\bsa's).*\bfailed)(?!failed for lack of motion to).*\bfailed\b"
     r"|\bupon adjournment\b|adjourned sine die|\brules \"x\" file|pursuant to joint rule (56|62)|without further action"
-    r"|deferred to the (36|38|4[01])(st|th) legislative day|no further (consideration|action (allowed|taken))|read and defeated|refused passage|stricken from calendar by rule|^reconsider interim study\b.*motion failed|failed to (pass|concur|adopt)\b.*pursuant to senate joint resolution", re.I)
+    r"|deferred to the (36|38|4[01])(st|th) legislative day|no further (consideration|action (allowed|taken))|read and defeated|refused passage|stricken from calendar by rule|^reconsider interim study\b.*motion failed|failed to (pass|concur|adopt)\b.*pursuant to senate joint resolution"
+    r"|^accompanied a study order|did not consider for introduction|(third|3rd) reading lost", re.I)
 _DROPPED = re.compile(r"withdrawn|enacting clause stricken|^stricken (in (the )?(house|senate)|at (the )?request)", re.I)
 # Said about something other than the bill, or undone in the same breath. A bill read as dead by
 # mistake disappears while it is still moving, so these win over every phrase above. Tabling ("laid on
@@ -81,10 +85,12 @@ def status_from_action(text: str) -> str | None:
     t = (text or "").strip()
     if _OVERRIDDEN.search(t):
         return "Signed into Law"
-    if re.search(r"\bveto", t, re.I) and not (_ITEM_VETO.search(t) and re.search(r"signed|chapter|line[- ]item|partial|stands", t, re.I)):
+    if re.search(r"\bveto", t, re.I) and not (_ITEM_VETO.search(t) and re.search(r"signed|chapter|line[- ](item|veto)|partial|stands", t, re.I)):
         return "Vetoed"
     if _REPLACED.search(t):
         return "Replaced by Another Bill"
+    if TO_THE_VOTERS.search(t):
+        return "Passed Both Chambers"
     if _LAW.search(t) or _ITEM_VETO.search(t):
         return "Signed into Law"
     if not _NOT_THE_BILL.search(t):

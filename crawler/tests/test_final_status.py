@@ -20,7 +20,7 @@ LAW = ["Signed into law", "File No. 12. (Effective May 1, 2025)", "Signed by Gov
        "Act A26-0149 Published in DC Register Vol 72 and Page 1, Expires on Nov 1, 2026", "Transmitted to Congress, Projected Law Date is Mar 1, 2027",
        "Public Act . . . . . . . . . 104-0003",
        # A veto of single lines leaves the rest of the budget as law (2025 Wisconsin Act 15, Illinois Public Act 104-0003).
-       "Failed to pass partial veto notwithstanding the objections of the Governor pursuant to Senate Joint Resolution 1", "Item/Reduction Veto Stands 104-0003"]
+       "Failed to pass partial veto notwithstanding the objections of the Governor pursuant to Senate Joint Resolution 1", "Item/Reduction Veto Stands 104-0003", "THRU LINE VETO MEMO.24"]
 DEAD = {"Vetoed": ["Governor Vetoed", "Vetoed by Governor", "Veto sustained.", "Consideration of Governor's veto stricken from file."],
         "Withdrawn": ["Withdrawn. H.J. 12.", "Withdrawn", "Withdrawn by Sponsor", "enacting clause stricken", "Stricken in House",
                       "Stricken at request of Patron in Education and Health (15-Y 0-N)"],
@@ -34,10 +34,13 @@ DEAD = {"Vetoed": ["Governor Vetoed", "Vetoed by Governor", "Veto sustained.", "
                               "Refer for Interim Study: Motion Adopted Voice Vote 3/12/2026 House Journal 7 P. 12", "Refer to Interim Study, Motion Adopted, Voice Vote; 3/5/2026; Senate Journal 5",
                               "House Committee on Judiciary Postpone Indefinitely", "Left in Health and Human Services", "Bill read. No further consideration.", "Read third time. Refused passage. (Ayes 30. Noes 40.).",
                               "House Stricken from Calendar by Rule 1507", "Reconsider Interim Study (Rep. Seibert): Motion Failed Regular Calendar 11-4 1/8/2026 House Journal 1", "Health and Human Services Deferred to the 41st legislative day, Passed, YEAS 9, NAYS 3. H.J. 201",
-                              "Failed to concur in Senate amendment pursuant to Senate Joint Resolution 1"],
+                              "Failed to concur in Senate amendment pursuant to Senate Joint Resolution 1",
+                              "Accompanied a study order, see S2815", "Accompanied a study order (under JR10), see S2887", "Did not Consider for Introduction", "House Third Reading Lost"],
         "Replaced by Another Bill": ["SUBSTITUTED BY A1234", "substituted by s99", "Laid on Table, refer to CS/CS/SB 100",
                                      "Withdrawn Because Approved P.L.2025, c.283.", "Bill Combined w/SCS SBs 1 & 2",
-                                     "Title of substitute read and adopted; becomes Senate Bill No. 512."]}
+                                     "Title of substitute read and adopted; becomes Senate Bill No. 512.",
+                                     "Committee report approving bill, renumbered as HF 2710.", "Accompanied a new draft, see S2623", "Accompanied H760",
+                                     "Incorporated by Education (HB1301-Thomas) (Voice Vote)"]}
 ALIVE = ["Conference Committee Report; Not Signed Off; Senate Journal 12", "signed by the Speaker & ordered delivered to Governor",
          "Favorable Report, Tabled for the Calendar, Senate", "Rule 3-9(a) / Re-referred to Assignments", "Referred to Assignments",
          "Assigned to General Subcommittee of Senate Judiciary Committee", "House Withdrawn, Recommitted", "House Committee Favorably Reported By Substitute",
@@ -52,7 +55,7 @@ ALIVE = ["Conference Committee Report; Not Signed Off; Senate Journal 12", "sign
          "House COM Committee action: Withdrawn, voting: (0-0-0-0-0-0)", "EFFECTIVE DATE(S) SAME AS PASSAGE", "Public Act 26-5",
          "April 8 set for first hearing. Failed passage in committee. (Ayes 6. Noes 6.) Reconsideration granted.",
          # Ways to pause a bill that can still be undone.
-         "Laid on the table", "Pending Motion Interim Study; 2/5/2026; Senate Journal 3", "Left in abeyance", "Amendment withdrawn", "Objection withdrawn"]
+         "Laid on the table", "Committee report approving bill, renumbered as [].", "Pending Motion Interim Study; 2/5/2026; Senate Journal 3", "Left in abeyance", "Amendment withdrawn", "Objection withdrawn"]
 
 
 @pytest.mark.parametrize("text", LAW)
@@ -158,3 +161,11 @@ def test_a_referral_does_not_undo_a_chamber_vote_from_open_states():
     b = os_row(status="Passed One Chamber", isActive="Yes")
     apply_os_update(b, {"latest_action_date": "2026-07-02", "latest_action_description": "Referred to Committee on Health"}, "now")
     assert (b["status"], b["isActive"], b["lastAction"]) == ("Passed One Chamber", "Yes", "Referred to Committee on Health")
+
+
+@pytest.mark.parametrize("text", ["Published 5-26-2026. Enrolled Joint Resolution 10",
+                                  "Assigned a chapter number, enactment subject to constitutional referendum - Chapter 878"])
+def test_a_measure_that_goes_to_the_voters_is_not_law_yet(text):
+    """Wisconsin AJR 10 was published in May 2026 and lost at the ballot that November."""
+    assert status_from_action(text) == "Passed Both Chambers"
+    assert _determine_status({"status": 4, "last_action": text}) == ("Passed Both Chambers", "Yes")

@@ -375,7 +375,7 @@ def _restamp_ids(bills: list[dict], rollcalls: dict | None = None) -> int:
 
 
 # Passed the legislature and waiting on someone's signature.
-_AT_THE_DESK = re.compile(r"governor|\bmayor|enrolled|both (houses|chambers)", re.I)
+_AT_THE_DESK = re.compile(r"governor|\bmayor|\bto (the )?president\b|enrolled|both (houses|chambers)", re.I)
 DESK_DAYS = 90
 
 
@@ -384,7 +384,8 @@ def _close_ended_sessions(bills: list[dict], today: date) -> int:
 
     Terms start in odd years, except New Jersey and Virginia (even years). The switch waits
     until January 15 because a few outgoing legislatures act in the first days of the year.
-    A bill waiting on a governor or mayor stays open for DESK_DAYS after its last action.
+    Bills in Congress close when the new Congress opens on January 3.
+    A bill waiting on a governor, a mayor or the president stays open for DESK_DAYS after its last action.
     Bills that had already finished get the mark too: /live lists every bill without it as
     current, and the Open States refresh spends a call on each one.
     """

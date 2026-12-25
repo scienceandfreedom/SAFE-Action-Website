@@ -1,7 +1,8 @@
 """Real last-action wording from data/bills.json (2026-11-10 publish) and the status each one means."""
 import pytest
 
-from crawler.sources.legiscan import _determine_status, status_from_action
+from crawler.sources.legiscan import _determine_status
+from crawler.status_words import status_from_action
 
 LAW = ["Signed by Governor", "Governor Signed", "Approved by the Governor - Chapter 12", "Approved by Governor 4/3/2026",
        "Chaptered by Secretary of State - Chapter 105, Statutes of 2025.", "Acts of Assembly Chapter text (CHAP0123)",

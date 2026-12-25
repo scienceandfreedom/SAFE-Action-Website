@@ -26,7 +26,7 @@ from ..config import (
     LEGISCAN_RATE_LIMIT,
     PRIORITY_STATES,
 )
-from ..status_words import DEAD_STATUSES, NOT_A_CHAMBER_VOTE, status_from_action
+from ..status_words import DEAD_STATUSES, PASSED_STATUSES, stage_from_action, status_from_action
 from ..utils.rate_limiter import RateLimiter
 
 rate_limiter = RateLimiter(LEGISCAN_RATE_LIMIT)
@@ -368,22 +368,17 @@ def _determine_status(bill: dict) -> tuple[str, str]:
 
     status_label = _STATUS_MAP.get(status_id, "Introduced")
 
-    # The last action says more than the code, except once the code itself is final:
-    # housekeeping after enactment ("referred to the secretary of state") must not reopen a bill.
+    # The last action says more than the code, with two exceptions. Housekeeping after enactment
+    # ("referred to the secretary of state") does not reopen a bill whose code is final, and a
+    # committee in the second chamber does not undo the first chamber's vote.
     last_action = bill.get("last_action") or ""
-    final = status_from_action(last_action)
-    if final:
-        status_label = final
+    said = status_from_action(last_action)
+    if said in DEAD_STATUSES:
+        status_label = said
     elif status_label not in DEAD_STATUSES:
-        la_lower = last_action.lower()
-        if "passed" in la_lower and ("senate" in la_lower or "house" in la_lower) and not NOT_A_CHAMBER_VOTE.search(la_lower):
-            status_label = "Passed One Chamber"
-        elif "floor" in la_lower or "third reading" in la_lower:
-            status_label = "Floor Vote Scheduled"
-        elif "committee" in la_lower and ("referred" in la_lower or "assigned" in la_lower):
-            status_label = "In Committee"
-        elif "filed" in la_lower or "introduced" in la_lower:
-            status_label = "Introduced"
+        said = said or stage_from_action(last_action)
+        if said and not (status_label in PASSED_STATUSES and said not in PASSED_STATUSES) and status_label != "Passed Both Chambers":
+            status_label = said
 
     # Determine if active
     is_active = "No" if status_label in DEAD_STATUSES else "Yes"

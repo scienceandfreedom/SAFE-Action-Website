@@ -299,3 +299,16 @@ def test_federal_actions_are_read_newest_first():
 def test_the_last_congress_is_read_until_march(day, want):
     from crawler.sources.govinfo import congresses
     assert congresses(date(*day)) == want
+
+
+def test_a_bill_from_the_last_congress_ends_when_the_new_one_opens():
+    """Its last action can be a signature in January 2027; the bill is still from the 119th Congress."""
+    old = {"billId": "US-119-HR9", "state": "US", "isActive": "Yes", "status": "In Committee", "lastActionDate": "2027-01-04", "lastAction": "Referred"}
+    new = {"billId": "US-120-HR9", "state": "US", "isActive": "Yes", "status": "In Committee", "lastActionDate": "2027-01-04", "lastAction": "Referred"}
+    main._close_ended_sessions([old, new], date(2027, 1, 20))
+    assert (old["isActive"], old.get("sessionEnded")) == ("No", True)
+    assert (new["isActive"], new.get("sessionEnded")) == ("Yes", None)
+    during = {**old, "isActive": "Yes", "lastActionDate": "2026-12-20"}
+    during.pop("sessionEnded")
+    main._close_ended_sessions([during], date(2026, 12, 31))
+    assert during["isActive"] == "Yes"

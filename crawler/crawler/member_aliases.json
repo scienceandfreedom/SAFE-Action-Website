@@ -1,0 +1,242 @@
+{
+ "_note": "LegiScan name on the left, our roster name on the right, by state. Each pair is one person: a nickname, middle name or initials that the name rules cannot link. Without a pair here, a voter whose first name does not fit is credited to nobody, so a relative who takes over a seat never inherits the earlier member's votes (G.A. and T.J. Hardaway, Tennessee House 93). Add a pair only after checking that it is the same person.",
+ "AK": {
+  "William Fields": "Zack Fields"
+ },
+ "AZ": {
+  "Anastasia Travers": "Stacey Travers",
+  "Denise Epstein": "Mitzi Epstein",
+  "Javan Mesnard": "J.D. Mesnard",
+  "Thomas Shope": "T.J. Shope"
+ },
+ "CA": {
+  "Alexandra Macedo": "Ali Macedo"
+ },
+ "CT": {
+  "Alphonse Paolillo": "Al Paolillo",
+  "Antonio Felipe": "Tone Felipe",
+  "Arnold Jensen": "Arnie Jensen",
+  "Christine Pavalock-D'Amato": "Cara Pavalock-D'Amato",
+  "Emmanuel Sanchez": "Manny Sanchez",
+  "Gregory Haddad": "Gregg Haddad",
+  "Jonathan Fazzino": "Jack Fazzino",
+  "Michael Shannon": "M.J. Shannon"
+ },
+ "DE": {
+  "Elizabeth Lockman": "Tizzy Lockman",
+  "Sherae'a Moore": "Rae Moore"
+ },
+ "FL": {
+  "Alejandro Rizo": "Alex Rizo",
+  "Angela Nixon": "Angie Nixon",
+  "Jennifer Harris": "Rita Harris",
+  "Jervonte Edmonds": "Tae Edmonds",
+  "Philip Griffitts": "Griff Griffitts"
+ },
+ "GA": {
+  "Anissa Jones": "Nissa Jones",
+  "Charles Cannon": "Chas Cannon",
+  "James Hatchett": "Matt Hatchett",
+  "Michael Rhett": "Doc Rhett"
+ },
+ "IA": {
+  "Ray Sorensen": "Bubba Sorensen"
+ },
+ "ID": {
+  "Anne Haws": "Annie Henderson Haws"
+ },
+ "IL": {
+  "Amy Briel": "Murri Briel",
+  "Angelica Guerrero-Cuellar": "Angie Guerrero-Cuellar",
+  "Christopher Davidsmeyer": "C.D. Davidsmeyer",
+  "Dagmara Avelar": "Dee Avelar",
+  "Elizabeth Hernandez": "Lisa Hernandez",
+  "Emanuel Welch": "Chris Welch",
+  "Jawaharial Williams": "Omar Williams",
+  "LaShawn Ford": "La Shawn Ford",
+  "Martha Deuter": "Marti Deuter",
+  "Suzanne Glowiak Hilton": "Suzy Glowiak Hilton"
+ },
+ "KY": {
+  "Alan Gentry": "Al Gentry",
+  "Casey Chambers Armstrong": "Cassie Armstrong",
+  "George Wise": "Max Wise",
+  "Michael Pollock": "Sarge Pollock",
+  "Nicolas Wilson": "Nick Wilson",
+  "Reginald Thomas": "Reggie Thomas"
+ },
+ "LA": {
+  "John Morris": "Jay Morris",
+  "Nicholas Muscarello": "Nicky Muscarello",
+  "Reese Broussard": "Skip Broussard",
+  "Vincent St. Blanc": "Vinney St. Blanc",
+  "W. Jay Luneau": "Jay Luneau"
+ },
+ "MA": {
+  "Rebecca Rausch": "Becca Rausch"
+ },
+ "MD": {
+  "Catherine Forbes": "Cathi Forbes",
+  "Samuel Rosenberg": "Sandy Rosenberg"
+ },
+ "ME": {
+  "Anne Graham": "Annie Graham",
+  "Arthur Mingo": "Artie Mingo",
+  "D. Ray": "Mike Ray",
+  "David Woodsome": "Woody Woodsome",
+  "Eleanor Sato": "Ellie Sato",
+  "Glenn Curry": "Chip Curry",
+  "Gregory Swallow": "Gregg Swallow",
+  "Harold Stewart": "Trey Stewart",
+  "Julia McCabe": "Julie McCabe",
+  "Matthea Larsen Daughtry": "Mattie Daughtry",
+  "Michel Lajoie": "Mike Lajoie",
+  "Sophia Warren": "Sophie Warren",
+  "Stephan Bunker": "Steve Bunker",
+  "Suzanne Salisbury": "Sue Salisbury",
+  "Walter Runte": "Gerry Runte",
+  "Yusuf Yusuf": "Yusuf Yusuf"
+ },
+ "MI": {
+  "Jasper Martus": "Jaz Martus",
+  "John Roth": "J.R. Roth"
+ },
+ "MN": {
+  "David Dibble": "Scott Dibble"
+ },
+ "MO": {
+  "Del Taylor": "Del Taylor",
+  "Elizabeth Fuchs": "Lilly Fuchs"
+ },
+ "MS": {
+  "William Arnold": "Tracy Arnold"
+ },
+ "MT": {
+  "Bruce Gillespie": "Butch Gillespie"
+ },
+ "NC": {
+  "James Adams": "Jay Adams",
+  "Jerry Branson": "Alan Branson",
+  "Mary Harrison": "Pricey Harrison",
+  "William Jackson": "Brent Jackson"
+ },
+ "NE": {
+  "Dave Wordekemper": "Woody Wordekemper"
+ },
+ "NH": {
+  "Arnold Davis": "Arnie Davis",
+  "Cyril Aures": "Cy Aures",
+  "Kathleen Paquette": "Kathi Paquette",
+  "Laurence Miner": "Larry Miner",
+  "Leonard Turcotte": "Len Turcotte",
+  "Roderick Ladd": "Rick Ladd",
+  "Suzanne Prentiss": "Sue Prentiss",
+  "Teresa O'Rorke": "Terri O'Rorke",
+  "Walter Spilsbury": "Terry Spilsbury"
+ },
+ "NJ": {
+  "Alexander Schnall": "Avi Schnall",
+  "Gabriel Rodriguez": "Gabe Rodriguez",
+  "Gerard Scharfenberger": "Gerry Scharfenberger",
+  "Vincent Kearney": "Vinnie Kearney"
+ },
+ "NM": {
+  "Antonio Maestas": "Moe Maestas",
+  "Doreen Johnson": "Wonda Johnson",
+  "Michelle Paulene Abeyta": "Paulene Abeyta",
+  "Roberto Gonzales": "Bobby Gonzales"
+ },
+ "NV": {
+  "AngelaTaylor": "Angie Taylor",
+  "Philip O'Neill": "P.K. O'Neill",
+  "Richard Daly": "Skip Daly"
+ },
+ "NY": {
+  "Albert Stirpe": "Al Stirpe",
+  "Alfred Taylor": "Al Taylor",
+  "Eric Brown": "Ari Brown",
+  "Michael Novakhov": "Misha Novakhov"
+ },
+ "OH": {
+  "Alessandro Cutrona": "Al Cutrona",
+  "Angela King": "Angie King",
+  "Louis Blessing": "Bill Blessing"
+ },
+ "OK": {
+  "Thomas Marti": "T.J. Marti"
+ },
+ "OR": {
+  "Emerson Levy": "Em Levy",
+  "Julianne Fahey": "Julie Fahey"
+ },
+ "PA": {
+  "Christine Tartaglione": "Tina Tartaglione",
+  "Donald Cook": "Bud Cook",
+  "Ismail Smith-Wade-El": "Izzy Smith-Wade-El",
+  "James Barton": "Jamie Barton",
+  "Kathleen Tomlinson": "K.C. Tomlinson",
+  "Manuel Guzman": "Manny Guzman",
+  "Melinda Fee": "Mindy Fee",
+  "Melissa Cerrato": "Missy Cerrato",
+  "Robert James": "Lee James"
+ },
+ "RI": {
+  "Arthur Corvese": "Doc Corvese",
+  "Jacquelyn Baginski": "Jackie Baginski",
+  "John Edwards": "Jay Edwards",
+  "Leonidas Raptakis": "Lou Raptakis"
+ },
+ "SC": {
+  "James Burns": "Mike Burns",
+  "Marvin Smith": "Mark Smith",
+  "William Hewitt": "Lee Hewitt"
+ },
+ "TN": {
+  "Janince Bowling": "Janice Bowling",
+  "Sabi Kumar": "Doc Kumar"
+ },
+ "TX": {
+  "Armando Martinez": "Mando Martinez",
+  "Jolanda Jones": "Jo Jones",
+  "Juan Hinojosa": "Chuy Hinojosa",
+  "Maria Flores": "Lulu Flores"
+ },
+ "VA": {
+  "C.E. Hayes": "Cliff Hayes",
+  "Hyland Fowler": "Buddy Fowler",
+  "James Leftwich": "Jay Leftwich",
+  "James Morefield": "Will Morefield",
+  "Karen Carnegie": "Kacey Carnegie",
+  "Marcia Price": "Cia Price",
+  "Richard Sullivan": "Rip Sullivan",
+  "Rozia Henson": "J.R. Henson"
+ },
+ "VT": {
+  "Allen Demar": "Penny Demar",
+  "Edward Waszazak": "Teddy Waszazak",
+  "Eileen Dickinson": "Lynn Dickinson",
+  "Francis McFaun": "Topper McFaun",
+  "Martha Feltus": "Marty Feltus",
+  "Patricia McCoy": "Pattie McCoy",
+  "Philip Hooper": "Jay Hooper",
+  "Randolph Brock": "Randy Brock",
+  "Rebecca White": "Becca White",
+  "Virginia Lyons": "Ginny Lyons",
+  "Voranus Coffin IV": "V.L. Coffin",
+  "Woodman Page": "Woody Page",
+  "Zachary Harvey": "Zak Harvey"
+ },
+ "WI": {
+  "Nate Gustafson": "Gus Gustafson",
+  "Pricilla Prado": "Priscilla Prado"
+ },
+ "WV": {
+  "Carl Martin": "Robbie Martin",
+  "Carl Roop": "Bill Roop",
+  "Henry Dillon": "Corby Dillon"
+ },
+ "WY": {
+  "Dennis Biteman": "Bo Biteman",
+  "Joshua Larson": "J.T. Larson"
+ }
+}

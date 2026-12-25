@@ -14,9 +14,11 @@ Anything still ambiguous is skipped.
 
 from __future__ import annotations
 
+import json
 import re
 import unicodedata
 from collections import defaultdict
+from pathlib import Path
 
 SUFFIXES = {"jr", "sr", "ii", "iii", "iv", "v"}
 ROLE_CHAMBER = {
@@ -58,6 +60,12 @@ NICKNAMES = [set(g.split()) for g in (
     "victoria vicki vicky", "jennifer jenny", "randall randy", "abigail abby", "francis frank", "eugene gene", "jacob jake",
     "martin marty", "sandra sandy", "ronald ron ronnie", "donald don donnie donny", "kenneth ken kenny", "timothy tim timmy",
     "bernard bernie", "judith judy", "zachary zack", "robert robb robby robbie", "daniel danny", "andrea andi")]
+
+
+# Checked by hand: (state, LegiScan's name, our roster's name) for one and the same person.
+ALIASES = {(st, " ".join(theirs.lower().split()), ours.lower())
+           for st, pairs in json.loads((Path(__file__).parent / "member_aliases.json").read_text(encoding="utf-8")).items() if isinstance(pairs, dict)
+           for theirs, ours in pairs.items()}
 
 
 def _first_name(name: str, last: str = "") -> str:
@@ -283,14 +291,6 @@ def build_records(bills: list[dict], legislators: list[dict], seats: list[dict] 
 
     unmatched = []
 
-    # Everyone on file by surname, to notice when two people share a seat and a surname
-    # (Andre and Steve Johnson, both Maryland House 34).
-    on_file: dict[tuple, list] = defaultdict(list)
-    for p in [q for group in [(rollcalls or {}).get("people") or {}, *((rollcalls or {}).get("people_by_session") or {}).values()]
-              for q in group.values() if isinstance(q, dict)]:
-        ln = _last_name(p.get("last_name") or p.get("name", ""))
-        on_file[((p.get("state") or "").upper(), ln)].append((p.get("district"), _firsts(p, ln)))
-
     def fits(firsts: set, rec: dict, ln: str) -> bool:
         mine = _first_name(rec["name"], ln)
         return any(_same_first(f, mine) for f in firsts)
@@ -314,10 +314,10 @@ def build_records(bills: list[dict], legislators: list[dict], seats: list[dict] 
             seated = [r for r in here if ch and _same_seat(e.get("district"), r["district"])]
             if len(seated) == 1:
                 r = seated[0]
-                # The seat settles it even when the first name looks different (Sidney "Chip"
-                # Fitzpatrick), unless someone else on file in that seat is plainly this member.
-                other = any(_same_seat(d, r["district"]) and fits(f, r, ln) for d, f in on_file[(st, ln)])
-                return r if not firsts or fits(firsts, r, ln) or not other else None
+                # A seat and a surname are not enough: relatives follow each other into a seat, and the new
+                # member must not inherit the old one's votes. The first name has to fit, or be on the checked list.
+                known = (st, " ".join((e.get("name") or "").lower().split()), r["name"].lower()) in ALIASES
+                return r if not firsts or known or fits(firsts, r, ln) else None
             pool = seated or here or named   # nobody by that name in the chamber: the member may have moved to the other one
             if firsts:
                 return only([r for r in pool if fits(firsts, r, ln)])

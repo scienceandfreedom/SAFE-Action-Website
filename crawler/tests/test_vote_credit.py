@@ -43,7 +43,20 @@ def test_two_members_with_one_surname_are_told_apart_by_seat_first():
     got = credited(legs, [v("Michael Murphy", "NV", "HD-06-COO", "NH"), v("Mary Murphy", "Yea", "HD-27-HIL", "NH")], "NH")
     assert got == {"mary": ["Yea"], "mike": ["NV"]}
     legs = [leg("chip", "Chip Fitzpatrick", "MT", district="42"), leg("steve", "Steve Fitzpatrick", "MT", district="24")]
-    assert credited(legs, [v("Sidney Fitzpatrick", district="HD-042", state="MT")], "MT") == {"chip": ["Yea"]}
+    assert credited(legs, [v("Chip Fitzpatrick", district="HD-042", state="MT")], "MT") == {"chip": ["Yea"]}
+
+
+@pytest.mark.parametrize("state,chamber,seat,roster,voter", [
+    ("TN", "House", "93", "T.J. Hardaway", "G.A. Hardaway"), ("OH", "House", "87", "Jeffrey McClain", "Riordan McClain"),
+    ("OH", "Senate", "13", "Gayle Manning", "Nathan Manning"), ("VA", "House", "11", "Gretchen Bulova", "David Bulova")])
+def test_a_relative_who_takes_the_seat_does_not_inherit_the_votes(state, chamber, seat, roster, voter):
+    assert credited([leg("new", roster, state, chamber, seat)], [v(voter, district=f"{chamber[0]}D-0{seat}", state=state)], state, chamber) == {}
+
+
+@pytest.mark.parametrize("state,chamber,seat,roster,voter", [("AK", "House", "17", "Zack Fields", "William Fields"), ("OH", "Senate", "8", "Bill Blessing", "Louis Blessing"),
+                                                             ("VT", "House", "Franklin-7", "Penny Demar", "Allen Demar")])
+def test_a_checked_nickname_keeps_its_votes(state, chamber, seat, roster, voter):
+    assert credited([leg("m", roster, state, chamber, seat)], [v(voter, district=seat, state=state)], state, chamber) == {"m": ["Yea"]}
 
 
 def test_the_same_district_number_in_the_other_chamber_is_another_seat():

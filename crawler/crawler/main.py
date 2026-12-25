@@ -10,7 +10,7 @@ from .config import DATA_DIR, CACHE_DIR, PRIORITY_STATES, LEGISCAN_API_KEY
 ANTHROPIC_API_KEY = ""  # never set: no Anthropic API use in CI (operator decision 2026-08-21)
 from .sources.congress import crawl_congress_members
 from .sources.state_legislatures import crawl_all_state_legislators
-from .sources.govinfo import fetch_federal_bills
+from .sources.govinfo import current_congress, fetch_federal_bills
 from .sources.openstates import refresh_bills_from_openstates
 from .sources.legiscan import (
     fetch_all_science_bills as legiscan_fetch_bills, refresh_tracked_bills as legiscan_refresh_bills,
@@ -395,7 +395,10 @@ def _close_ended_sessions(bills: list[dict], today: date) -> int:
         state = (b.get("state") or "US").upper()
         action = str(b.get("lastActionDate") or "")[:4]
         y = session_year(b) or (int(action) if action.isdigit() and action > "2000" else None)
-        if not y or session_term(y, state) >= session_term(year, state):
+        congress = re.match(r"US-(\d+)-", b.get("billId") or "")
+        # A bill in Congress carries its Congress in its ID; its last action can fall in the next one.
+        over = int(congress.group(1)) < current_congress(today) if congress else y and session_term(y, state) < session_term(year, state)
+        if not over:
             continue
         if b.get("isActive") == "Yes":
             waiting = b.get("status") == "Passed Both Chambers" or _AT_THE_DESK.search(b.get("lastAction") or "")

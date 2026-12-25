@@ -525,11 +525,11 @@ def os_sponsorships(ob: dict) -> list[dict]:
 def apply_os_update(bill: dict, ob: dict, now: str) -> bool:
     """Update *bill* in place from an Open States result. Returns True if anything changed.
 
-    Never moves lastActionDate backwards, never downgrades a status to the
+    Never moves lastActionDate backwards, never downgrades a live status to the
     default 'Introduced', and only fills sponsorships when the bill has none
     (LegiScan's carry people_id, which the roll-call join uses).
     """
-    from .legiscan import _determine_status  # same text rules as the LegiScan path
+    from .legiscan import DEAD_STATUSES, PASSED_STATUSES, _determine_status  # same text rules as the LegiScan path
 
     changed = False
     os_date = str(ob.get("latest_action_date") or "")[:10]
@@ -540,7 +540,12 @@ def apply_os_update(bill: dict, ob: dict, now: str) -> bool:
         bill["lastAction"] = os_desc
         bill["lastActionDate"] = os_date
         status, active = _determine_status({"last_action": os_desc})
-        if status != "Introduced" or bill.get("status") in (None, "", "Introduced"):
+        was = bill.get("status")
+        # A bill read as dead that moves again was not dead. A law or a veto stays one through the housekeeping
+        # that follows, and a chamber's vote stands when the next committee gets the bill.
+        settled = active == "Yes" and (was in ("Signed into Law", "Vetoed") or (was in PASSED_STATUSES and status not in PASSED_STATUSES)
+                                       or (was == "Passed Both Chambers" and status == "Passed One Chamber"))
+        if not settled and (status != "Introduced" or was in (None, "", "Introduced") or was in DEAD_STATUSES):
             if status != bill.get("status"):
                 changed = True
             bill["status"], bill["isActive"] = status, active

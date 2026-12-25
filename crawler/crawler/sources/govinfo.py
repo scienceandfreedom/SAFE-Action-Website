@@ -18,9 +18,14 @@ def current_congress(today: date) -> int:
     return (year - 1789) // 2 + 1
 
 
-# In early January the new Congress has no bill files yet. The fetch then returns nothing, the run
-# marks GovInfo failed, and last Congress's bills stay as they are.
-CONGRESS = current_congress(date.today())
+def congresses(today: date) -> list[int]:
+    """Until March of a new Congress, read the last one too: its final bills are signed in January,
+    and the new one has almost no files yet."""
+    now = current_congress(today)
+    opened = today.year % 2 == 1 and (1, 3) <= (today.month, today.day) < (3, 1)
+    return [now, now - 1] if opened else [now]
+
+
 GOVINFO_BASE = "https://www.govinfo.gov/bulkdata"
 BILL_TYPES = ["hr", "s"]
 # Focused on vaccines, raw milk, fluoride + closely related terms
@@ -74,24 +79,28 @@ def _parse_bill_xml(xml_text):
     last_action_date = ""
     status = "Introduced"
     if actions:
-        last = actions[-1]
-        last_action = last.findtext("text", "")
-        last_action_date = last.findtext("actionDate", "")
-        for action in reversed(actions):
+        # BILLSTATUS lists the newest action first.
+        last_action = actions[0].findtext("text", "")
+        last_action_date = actions[0].findtext("actionDate", "")
+        for action in actions:
             atext = (action.findtext("text", "") or "").lower()
-            if "signed" in atext or "became law" in atext:
+            if "signed by president" in atext or "became public law" in atext or "became law" in atext:
                 status = "Signed into Law"
-                break
-            elif "passed senate" in atext:
+            elif "vetoed by president" in atext:
+                status = "Vetoed"
+            elif "presented to president" in atext:
+                status = "Sent to President"
+            elif "passed senate" in atext or "passed/agreed to in senate" in atext:
                 status = "Passed Senate"
-                break
-            elif "passed house" in atext:
+            elif "passed house" in atext or "passed/agreed to in house" in atext or "on passage passed" in atext:
                 status = "Passed House"
-                break
-            elif "committee" in atext and "referred" in atext:
+            elif "referred to" in atext and ("committee" in atext or "subcommittee" in atext):
                 status = "In Committee"
-            elif "introduced" in atext:
-                status = "Introduced"
+            else:
+                continue
+            break
+    if bill.find("laws/item") is not None:
+        status = "Signed into Law"
     sponsors = []
     sponsorships = []
     seen_people = set()
@@ -154,7 +163,7 @@ def _parse_bill_xml(xml_text):
         "level": "Federal",
         "billType": stance,
         "status": status,
-        "isActive": "Yes" if status != "Signed into Law" else "No",
+        "isActive": "No" if status in ("Signed into Law", "Vetoed") else "Yes",
         "impact": _assess_impact(status, len(sponsors)),
         "category": policy_area or "General",
         "summary": title,
@@ -297,9 +306,9 @@ async def fetch_federal_bills():
     """Fetch science/health-related federal bills from GovInfo."""
     all_bills = []
     async with httpx.AsyncClient() as client:
-        for bill_type in BILL_TYPES:
-            print("  Fetching " + bill_type.upper() + " bills from GovInfo...")
-            dir_url = GOVINFO_BASE + "/json/BILLSTATUS/" + str(CONGRESS) + "/" + bill_type
+        for congress, bill_type in [(c, t) for c in congresses(date.today()) for t in BILL_TYPES]:
+            print("  Fetching " + bill_type.upper() + " bills of Congress " + str(congress) + " from GovInfo...")
+            dir_url = GOVINFO_BASE + "/json/BILLSTATUS/" + str(congress) + "/" + bill_type
             try:
                 resp = await client.get(
                     dir_url,
@@ -321,7 +330,7 @@ async def fetch_federal_bills():
                 batch = xml_files[i:i + batch_size]
                 tasks = []
                 for f in batch:
-                    xml_url = (GOVINFO_BASE + "/BILLSTATUS/" + str(CONGRESS) +
+                    xml_url = (GOVINFO_BASE + "/BILLSTATUS/" + str(congress) +
                                "/" + bill_type + "/" + f["name"])
                     tasks.append(_fetch_and_parse_bill(client, xml_url))
                 results = await asyncio.gather(*tasks)

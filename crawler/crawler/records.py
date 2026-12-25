@@ -5,11 +5,10 @@ is attribute a sponsorship to the wrong person, so matching is conservative:
 a sponsorship is attached only when it resolves to exactly one legislator,
 and everything else is written to the unmatched report for human review.
 
-Match order, most to least specific:
-  1. bioguide_id (federal, exact)
-  2. state + chamber + district + last name
-  3. state + chamber + last name, if exactly one legislator has it
-     (tie-broken by first initial when that yields exactly one)
+Match order (see resolve in build_records):
+  1. bioguide_id: that member, or nobody. A former member is not on the roster.
+  2. same last name, level and chamber, and the same seat
+  3. same last name and first name (nicknames count), if exactly one member fits
 Anything still ambiguous is skipped.
 """
 
@@ -32,7 +31,7 @@ BRACKET_RE = re.compile(r"\[([A-Z]{1,2})-([A-Z]{2})(?:-(\w+))?\]")
 def _norm(s: str) -> str:
     s = unicodedata.normalize("NFKD", s or "")
     s = "".join(c for c in s if not unicodedata.combining(c))
-    s = s.lower().replace("'", "").replace("’", "")
+    s = s.lower().replace("'", "").replace("’", "").replace("\u2010", "-")
     s = re.sub(r"[^a-z0-9\- ]+", " ", s)
     return re.sub(r"\s+", " ", s).strip()
 
@@ -49,13 +48,48 @@ def _last_name(name: str) -> str:
     return toks[-1] if toks else ""
 
 
-def _first_initial(name: str) -> str:
-    n = PREFIX_RE.sub("", (name or "").strip())
-    n = re.sub(r"\[.*?\]", "", n).strip()
-    if "," in n:
+# Pairs a plain comparison misses. Short forms that begin the full name (Tim, Timothy) need no entry.
+NICKNAMES = [set(g.split()) for g in (
+    "robert bob bobby rob", "william bill billy will", "richard rick dick rich", "elizabeth liz beth betsy betty", "michael mike mickey",
+    "thomas tom tommy", "james jim jimmy", "john jack johnny", "joseph joe joey", "charles chuck charlie", "edward ed eddie ted",
+    "anthony tony", "andrew andy drew", "david dave", "stephen steven steve", "katherine kathleen catherine kathy cathy kate katie",
+    "rebecca becky", "susan sue", "deborah debra debbie", "cynthia cindy", "henry hank harry", "lawrence larry", "gerald jerry gerry",
+    "nicholas nick", "nathaniel nathan nate", "margaret peggy maggie meg", "theresa teresa terry", "patricia patty trish",
+    "victoria vicki vicky", "jennifer jenny", "randall randy", "abigail abby", "francis frank", "eugene gene", "jacob jake",
+    "martin marty", "sandra sandy", "ronald ron ronnie", "donald don donnie donny", "kenneth ken kenny", "timothy tim timmy",
+    "bernard bernie", "judith judy", "zachary zack", "robert robb robby robbie", "daniel danny", "andrea andi")]
+
+
+def _first_name(name: str, last: str = "") -> str:
+    """First name as printed: "Rep. Bob Carter" gives bob, "S.J. Howell" gives sj, a bare surname gives nothing."""
+    n = re.sub(r"\[.*?\]", "", PREFIX_RE.sub("", (name or "").strip())).strip()
+    if "," in n and not re.search(r",\s*(jr|sr|ii|iii|iv)\b", n, re.I):
         n = n.split(",", 1)[1]
-    toks = [t for t in _norm(n).split(" ") if t]
-    return toks[0][0] if toks else ""
+    elif not last and len(n.split()) < 2:
+        return ""
+    toks = _norm(n.replace(".", "" if re.match(r"\s*\w\.\w\.", n) else " ")).split(" ")
+    return toks[0] if toks and toks[0] != last else ""
+
+
+def _firsts(e: dict, last: str) -> set[str]:
+    """Every first name a record gives: LegiScan files "Tony Exum" with first_name "Thomas"."""
+    return {_norm((e.get("first_name") or "").replace(".", "")).split(" ")[0], _first_name(e.get("name", ""), last)} - {""}
+
+
+def _chamber(role, district) -> str:
+    """LegiScan calls some senators "Rep"; the seat (SD-010) is right when the two disagree."""
+    m = re.match(r"\s*([HS])D\b", str(district or ""), re.I)
+    if m:
+        return "Senate" if m.group(1).upper() == "S" else "House"
+    return ROLE_CHAMBER.get(str(role or "").lower().rstrip("."), "")
+
+
+def _same_first(a: str, b: str) -> bool:
+    if not a or not b:
+        return False
+    short, long = sorted((a, b), key=len)
+    return a == b or (len(short) >= 3 and long.startswith(short)) or (len(short) == 1 and long[0] == short) \
+        or any(a in g and b in g for g in NICKNAMES)
 
 
 def _district(d) -> str:
@@ -117,7 +151,7 @@ def _entries_for_bill(bill: dict) -> list[dict]:
                 "party": s.get("party", ""),
                 "state": (s.get("state") or bill.get("state") or "").upper(),
                 "district": s.get("district", ""),
-                "chamber": ROLE_CHAMBER.get(str(s.get("role", "")).lower().rstrip("."), "") or s.get("chamber", ""),
+                "chamber": _chamber(s.get("role"), s.get("district")) or s.get("chamber", ""),
                 "bioguide_id": s.get("bioguide_id", ""),
                 "people_id": s.get("people_id"),
                 "role": s.get("type", "primary"),
@@ -209,9 +243,7 @@ def build_records(bills: list[dict], legislators: list[dict], seats: list[dict] 
     resolve() used for sponsorships; unresolvable voters are counted, not guessed.
     """
     by_bioguide: dict[str, dict] = {}
-    by_sdcl: dict[tuple, list] = defaultdict(list)   # state, chamber, district, last
-    by_scl: dict[tuple, list] = defaultdict(list)    # state, chamber, last
-    by_sl: dict[tuple, list] = defaultdict(list)     # state, last (any chamber)
+    by_surname: dict[tuple, list] = defaultdict(list)   # state, level, last name
     recs: dict[str, dict] = {}
 
     for leg in legislators:
@@ -242,9 +274,7 @@ def build_records(bills: list[dict], legislators: list[dict], seats: list[dict] 
         if rec["bioguide_id"]:
             by_bioguide[rec["bioguide_id"]] = rec
         if ln:
-            by_sdcl[(st, ch, rec["district"], ln)].append(rec)
-            by_scl[(st, ch, ln)].append(rec)
-            by_sl[(st, leg.get("level", ""), ln)].append(rec)
+            by_surname[(st, leg.get("level", ""), ln)].append(rec)
 
     # NOTE: no ballot/election flag is derived here. data/seats.json marks every
     # seat as up in 2026 (staggered state senates and Senate classes are wrong),
@@ -253,47 +283,49 @@ def build_records(bills: list[dict], legislators: list[dict], seats: list[dict] 
 
     unmatched = []
 
-    def same_person(r: dict, e: dict, district: str) -> bool:
-        """The only member with this last name may still be a namesake: a successor, or a member
-        of the other chamber. If the record names another district, the first initial must agree."""
-        if not district or _same_seat(district, r["district"]):
-            return True
-        return _first_initial(r["name"]) == ((e.get("first_name") or "")[:1].lower() or _first_initial(e.get("name", "")))
+    # Everyone on file by surname, to notice when two people share a seat and a surname
+    # (Andre and Steve Johnson, both Maryland House 34).
+    on_file: dict[tuple, list] = defaultdict(list)
+    for p in [q for group in [(rollcalls or {}).get("people") or {}, *((rollcalls or {}).get("people_by_session") or {}).values()]
+              for q in group.values() if isinstance(q, dict)]:
+        ln = _last_name(p.get("last_name") or p.get("name", ""))
+        on_file[((p.get("state") or "").upper(), ln)].append((p.get("district"), _firsts(p, ln)))
+
+    def fits(firsts: set, rec: dict, ln: str) -> bool:
+        mine = _first_name(rec["name"], ln)
+        return any(_same_first(f, mine) for f in firsts)
+
+    def only(found: list) -> dict | None:
+        return found[0] if len(found) == 1 else None
 
     def resolve(e: dict, level: str):
-        if e.get("bioguide_id") and e["bioguide_id"] in by_bioguide:
-            return by_bioguide[e["bioguide_id"]]
+        if e.get("bioguide_id"):
+            return by_bioguide.get(e["bioguide_id"])   # not on the roster: a former member, so nobody
         st, ch = e["state"], e["chamber"]
-        if st == "NE" and level == "State":
-            ch = "Legislature"  # unicameral; LegiScan still says "Sen"
-        ln = _last_name(e.get("last_name") or e.get("name", ""))
-        if not (st and ln):
-            return None
-        d = _district(e.get("district"))
-        if d and ch:
-            c = by_sdcl.get((st, ch, d, ln), [])
-            if len(c) == 1:
-                return c[0]
-        if ch:
-            c = by_scl.get((st, ch, ln), [])
-            if len(c) == 1 and same_person(c[0], e, d):
-                return c[0]
-            if len(c) > 1:
-                fi = (e.get("first_name") or "")[:1].lower() or _first_initial(e.get("name", ""))
-                c2 = [r for r in c if _first_initial(r["name"]) == fi] if fi else []
-                if len(c2) == 1:
-                    return c2[0]
-        # Chamber unknown (or wrong): accept only a state-wide unique last name
-        # within the same level, tie-broken by first initial.
-        c = [r for r in by_sl.get((st, level, ln), []) if r["level"] == level]
-        if len(c) == 1 and same_person(c[0], e, d):
-            return c[0]
-        if len(c) > 1:
-            fi = (e.get("first_name") or "")[:1].lower() or _first_initial(e.get("name", ""))
-            c2 = [r for r in c if _first_initial(r["name"]) == fi] if fi else []
-            if len(c2) == 1:
-                return c2[0]
-        return None
+        if st in ("NE", "DC") and level == "State":
+            ch = "Legislature"  # one chamber; LegiScan still says "Sen" or "Rep"
+
+        def member(ln: str) -> dict | None:
+            named = by_surname.get((st, level, ln), []) if st and ln else []
+            if not named:
+                return None
+            firsts = _firsts(e, ln)
+            here = [r for r in named if not ch or r["chamber"] == ch]
+            seated = [r for r in here if ch and _same_seat(e.get("district"), r["district"])]
+            if len(seated) == 1:
+                r = seated[0]
+                # The seat settles it even when the first name looks different (Sidney "Chip"
+                # Fitzpatrick), unless someone else on file in that seat is plainly this member.
+                other = any(_same_seat(d, r["district"]) and fits(f, r, ln) for d, f in on_file[(st, ln)])
+                return r if not firsts or fits(firsts, r, ln) or not other else None
+            pool = seated or here or named   # nobody by that name in the chamber: the member may have moved to the other one
+            if firsts:
+                return only([r for r in pool if fits(firsts, r, ln)])
+            # Only a surname to go on: it must be the only one, with nothing on the record against it.
+            return only(pool) if here and not _district(e.get("district")) else None
+
+        # LegiScan files Christian Manuel of Texas under the last name Hayes, so try both spellings.
+        return member(_last_name(e.get("last_name"))) or member(_last_name(e.get("name", "")))
 
     for b in bills:
         if not isinstance(b, dict):
@@ -357,6 +389,7 @@ def build_records(bills: list[dict], legislators: list[dict], seats: list[dict] 
         level = b.get("level") or ("Federal" if (b.get("state") or "").upper() == "US" else "State")
         bt = b.get("billType", "monitor")
         chamber = rc.get("chamber") or ""
+        matched = []
         for v in rc.get("votes", []) or []:
             if not isinstance(v, dict) or v.get("vote") not in ("Yea", "Nay", "NV", "Absent", "Present"):
                 continue
@@ -374,14 +407,24 @@ def build_records(bills: list[dict], legislators: list[dict], seats: list[dict] 
                 entry = {"name": p.get("name", ""), "first_name": p.get("first_name", ""),
                          "last_name": p.get("last_name", ""), "state": (p.get("state") or rc.get("state") or "").upper(),
                          "district": p.get("district", ""),
-                         "chamber": ROLE_CHAMBER.get(str(p.get("role", "")).lower().rstrip("."), "") or chamber,
+                         "chamber": _chamber(p.get("role"), p.get("district")) or chamber,
                          "bioguide_id": "", "role": "vote"}
             else:
                 entry = {"name": v.get("name", ""), "first_name": v.get("first_name", ""),
                          "last_name": v.get("last_name", ""), "state": (v.get("state") or "").upper(),
                          "district": v.get("district", ""), "chamber": chamber,
                          "bioguide_id": v.get("bioguide_id", ""), "role": "vote"}
-            rec = resolve(entry, level)
+            matched.append((v, entry, resolve(entry, level)))
+        # Two voters who come out as one member are two people: the one in that member's seat keeps the vote.
+        claims = defaultdict(list)
+        for v, entry, rec in matched:
+            if rec:
+                claims[rec["legislator_id"]].append((v["vote"], _same_seat(entry.get("district"), rec["district"])))
+        for v, entry, rec in matched:
+            if rec and len({vote for vote, _ in claims[rec["legislator_id"]]}) > 1:
+                seats = [vote for vote, seat in claims[rec["legislator_id"]] if seat]
+                if len(seats) != 1 or not _same_seat(entry.get("district"), rec["district"]):
+                    rec = None
             if rec is None or (rec["level"] == "Federal" and chamber and rec["chamber"] != chamber):
                 votes_unmatched += 1
                 if len(votes_unmatched_detail) < 500:

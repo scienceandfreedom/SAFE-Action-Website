@@ -367,35 +367,25 @@ def _determine_status(bill: dict) -> tuple[str, str]:
 
     status_label = _STATUS_MAP.get(status_id, "Introduced")
 
-    # Override with more specific labels from last action
-    last_action = bill.get("last_action", "")
-    la_lower = last_action.lower() if last_action else ""
-
-    # "Signed in the Senate" is an enrollment step, not the governor: only
-    # governor/chaptering language means the bill became law.
-    law_words = ("signed by governor", "signed by the governor", "approved by governor",
-                 "approved by the governor", "chaptered", "became law", "become law",
-                 "enacted", "effective on", "public law", "act no.")
-    if any(w in la_lower for w in law_words):
-        status_label = "Signed into Law"
-    elif "vetoed" in la_lower or "veto" in la_lower:
-        status_label = "Vetoed"
-    elif _KILLED.search(last_action or "") or "died" in la_lower or "failed" in la_lower or "tabled" in la_lower:
-        status_label = "Died in Committee"
-    elif "withdrawn" in la_lower and not re.search(r"refer|recommit", la_lower):   # moved to another committee, not dropped
-        status_label = "Withdrawn"
-    elif "passed" in la_lower and ("senate" in la_lower or "house" in la_lower) and not _NOT_A_CHAMBER_VOTE.search(la_lower):
-        status_label = "Passed One Chamber"
-    elif "floor" in la_lower or "third reading" in la_lower:
-        status_label = "Floor Vote Scheduled"
-    elif "committee" in la_lower and ("referred" in la_lower or "assigned" in la_lower):
-        status_label = "In Committee"
-    elif "filed" in la_lower or "prefiled" in la_lower or "introduced" in la_lower:
-        status_label = "Introduced"
+    # The last action says more than the code, except once the code itself is final:
+    # housekeeping after enactment ("referred to the secretary of state") must not reopen a bill.
+    last_action = bill.get("last_action") or ""
+    final = status_from_action(last_action)
+    if final:
+        status_label = final
+    elif status_label not in DEAD_STATUSES:
+        la_lower = last_action.lower()
+        if "passed" in la_lower and ("senate" in la_lower or "house" in la_lower) and not _NOT_A_CHAMBER_VOTE.search(la_lower):
+            status_label = "Passed One Chamber"
+        elif "floor" in la_lower or "third reading" in la_lower:
+            status_label = "Floor Vote Scheduled"
+        elif "committee" in la_lower and ("referred" in la_lower or "assigned" in la_lower):
+            status_label = "In Committee"
+        elif "filed" in la_lower or "introduced" in la_lower:
+            status_label = "Introduced"
 
     # Determine if active
-    dead_statuses = {"Vetoed", "Died in Committee", "Failed", "Tabled", "Withdrawn", "Signed into Law"}
-    is_active = "No" if status_label in dead_statuses else "Yes"
+    is_active = "No" if status_label in DEAD_STATUSES else "Yes"
 
     return status_label, is_active
 
@@ -499,7 +489,7 @@ def _roll_call_summaries(bill: dict) -> list[dict]:
 # A special session reuses the regular session's numbers, so its tag is part of the ID too:
 # the link .../S0006/2027/X1 gives FL-S0006-2027X1.
 LAST_PLAIN_ID_YEAR = 2026
-_SESSION_LINK = re.compile(r"/(20\d\d)(?:/(X\d+))?/?$")
+_SESSION_LINK = re.compile(r"legiscan\.com/.*/(20\d\d)(?:/(X\d+))?/?$")
 
 
 def session_year(bill: dict) -> int | None:
@@ -531,15 +521,50 @@ def term_last_year(year: int, state: str) -> int:
     return session_term(year, state) * 2 + (1 if (state or "").upper() in ("NJ", "VA") else 0)
 
 
-# A bill is law once signed or given a chapter or act number. "Assigned to committee" is not
-# "signed"; matching the bare letters marked 54 committee referrals as law.
+# What the last action says about a bill's end, in the wording 50 states really use. Every phrase
+# here comes from a row in data/bills.json; crawler/tests/test_final_status.py holds the list.
+DEAD_STATUSES = {"Vetoed", "Died in Committee", "Failed", "Tabled", "Withdrawn", "Replaced by Another Bill", "Signed into Law"}
+_OVERRIDDEN = re.compile(r"overrid\w* .*(prevailed|passed|adopted)|passed over veto|veto(es)? overrid(den|e successful)", re.I)
+_ITEM_VETO = re.compile(r"\b(line[- ]?)?item veto", re.I)
+_LAW = re.compile(
+    r"\b(signed|approved) by (the )?(governor|mayor)|governor'?s? (has )?(signed|approved)|approval from the governor"
+    r"|\bapproved\W+(p\.\s?l|chap)|bec[ao]mes? law|became pub|without (the )?(governor|mayor)'?s'? signature"
+    r"|\bchaptered\b|\bsigned chap|chapter number assigned|assigned (a )?(chapter|pa\b)|\bchapter (no\. )?\d|acts of assembly chapter|\bacts ch\."
+    r"|public (law|act)\b|\bpub\. ch|\bp\.\s?l\.\s?\d|\bact no\.|^act \d|is now act \d|^law (number )?l\d"
+    r"|^\W*(i+\. remainder )?effective\b|^enacted\b|became pr\. ch|^pr\. ch"
+    # North Dakota, Montana and Missouri file a measure with the secretary of state once it is law.
+    r"|^(\([hs]\) )?filed with secretary of state|^delivered to secretary of state \(g\)", re.I)
+_REPLACED = re.compile(r"\bsubstituted by [ahs]b?\W?\d|^laid on table, refer to|new draft substituted, see", re.I)
 _KILLED = re.compile(
-    r"inexpedient to legislate\W+(regular calendar[^,]*, )?motion adopted|bill killed|^(?!.*motion to).*indefinitely postponed"
-    r"|(?<!motion to be )postponed indefinitely|legislative files \(dead\)|file for bills not passed|^left in committee"
-    r"|passed by indefinitely", re.I)
+    r"inexpedient to legislate\W+(regular calendar[^,]*, )?motion adopted|bill (is )?kill|final action\W+not passed|^(?!.*motion to).*indefinitely postponed"
+    r"|(?<!motion to be )postponed indefinitely|legislative files\.? \(dead\)|file for bills not passed|^left in committee"
+    r"|passed by indefinitely|\bdied\b|\btabled\b(?! for the calendar| until)|^(?!.*(motion\b(?! in:)|amendment|\bha's|\bsa's).*\bfailed)(?!failed for lack of motion to).*\bfailed\b"
+    r"|\bupon adjournment\b|adjourned sine die|\brules \"x\" file|pursuant to joint rule (56|62)|without further action", re.I)
+_BOTH_CHAMBERS = re.compile(
+    r"passed to be enacted|passed both (houses|chambers)|\benrolled\b|\bsigned by (the )?(h\. |s\. )?(speaker|president)|president/speaker signed"
+    r"|signed by one or both|(delivered|presented|sent|(?<!memo )transmitted) to (the )?(governor|mayor)|held by the governor|laid before the governor", re.I)
 # "Passed" on second reading or consideration is a step inside one chamber, not a chamber vote.
 _NOT_A_CHAMBER_VOTE = re.compile(r"(first|second) (reading|consideration)|not passed|passed over|passed by for", re.I)
-_LAW = re.compile(r"\b(signed|enacted)\b|effective on|chapter number assigned|assigned (a )?(chapter number|pa\b)", re.I)
+
+
+def status_from_action(text: str) -> str | None:
+    """The status the last action proves on its own, or None when it proves nothing."""
+    t = (text or "").strip()
+    if _OVERRIDDEN.search(t):
+        return "Signed into Law"
+    if re.search(r"\bveto", t, re.I) and not (_ITEM_VETO.search(t) and re.search(r"signed|chapter|line[- ]item", t, re.I)):
+        return "Vetoed"
+    if _LAW.search(t) or _ITEM_VETO.search(t):
+        return "Signed into Law"
+    if _REPLACED.search(t):
+        return "Replaced by Another Bill"
+    if _KILLED.search(t):
+        return "Died in Committee"
+    if re.search(r"withdrawn", t, re.I) and not re.search(r"refer|recommit", t, re.I):   # moved to another committee, not dropped
+        return "Withdrawn"
+    if _BOTH_CHAMBERS.search(t):
+        return "Passed Both Chambers"
+    return None
 
 
 def _normalize_bill(bill: dict, state: str) -> dict:
@@ -819,19 +844,8 @@ async def fetch_all_science_bills(states: list[str] | None = None) -> list[dict]
         if bill_id not in enriched_bills:
             title = entry.get('title', '')
             bill_type, stance, category = _classify_bill(title)
-            status_label = 'Introduced'
             last_action = entry.get('lastAction', '')
-            la_lower = last_action.lower() if last_action else ''
-            if _LAW.search(last_action or ''):
-                status_label = 'Signed into Law'
-            elif _KILLED.search(last_action or '') or 'died' in la_lower or 'failed' in la_lower or 'tabled' in la_lower:
-                status_label = 'Died in Committee'
-            elif 'passed' in la_lower and not _NOT_A_CHAMBER_VOTE.search(la_lower):
-                status_label = 'Passed One Chamber'
-            elif 'committee' in la_lower:
-                status_label = 'In Committee'
-            dead_statuses = {'Vetoed', 'Died in Committee', 'Tabled', 'Withdrawn', 'Signed into Law'}
-            is_active = 'No' if status_label in dead_statuses else 'Yes'
+            status_label, is_active = _determine_status({'last_action': last_action})
             enriched_bills[bill_id] = {
                 'billId': bill_id,
                 'state': entry['state'],

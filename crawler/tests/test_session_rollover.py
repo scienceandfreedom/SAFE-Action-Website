@@ -260,3 +260,42 @@ def test_the_live_page_counts_only_the_current_session(tmp_path):
     out = build_live.build(tmp_path)
     assert [b["id"] for b in out["bills"]] == ["TX-HB1-2027"]
     assert out["states"]["TX"] == {"name": "Texas", "anti": 0, "pro": 1, "tracked": 1}
+
+
+def test_a_bill_that_finished_last_session_is_marked_too(tmp_path):
+    """/live must not list last year's dead and signed bills as current."""
+    bills = [_b("MS-HB1", "MS", 2026, billType="anti", isActive="No", status="Died in Committee", lastActionDate="2026-02-01"),
+             _b("NJ-A1", "NJ", 2026, billType="anti", isActive="No", status="Vetoed", lastActionDate="2026-02-01")]
+    assert main._close_ended_sessions(bills, date(2027, 1, 20)) == 0
+    assert [b.get("sessionEnded") for b in bills] == [True, None]
+
+
+def test_a_congress_bill_number_is_not_a_year():
+    assert legiscan.session_year({"state": "US", "url": "https://www.congress.gov/bill/119th-congress/house-bill/2010"}) is None
+    assert legiscan.session_year({"state": "TX", "sourceUrl": "https://legiscan.com/TX/bill/HB730/2025"}) == 2025
+
+
+def test_a_new_decision_saves_a_bill_before_the_merge_drops_it():
+    _merge_previous_bills = main._merge_previous_bills
+    prev = [_b("TX-HB9999", "TX", 2025, billType="monitor")]
+    assert _merge_previous_bills([], prev, {"TX"}) == 0
+    assert _merge_previous_bills([], prev, {"TX"}, keep={"TX-HB9999"}) == 1
+
+
+def test_federal_actions_are_read_newest_first():
+    from crawler.sources.govinfo import _parse_bill_xml
+    def xml(items, laws=""):
+        acts = "".join(f"<item><actionDate>{d}</actionDate><text>{t}</text></item>" for d, t in items)
+        return f"<billStatus><bill><number>1</number><type>HR</type><congress>119</congress><title>Vaccine Act</title><actions>{acts}</actions>{laws}</bill></billStatus>"
+    steps = [("2026-03-02", "Presented to President."), ("2026-02-01", "Passed Senate without amendment."), ("2025-02-18", "Introduced in House")]
+    got = _parse_bill_xml(xml(steps))
+    assert (got["lastAction"], got["lastActionDate"], got["status"], got["isActive"]) == ("Presented to President.", "2026-03-02", "Sent to President", "Yes")
+    got = _parse_bill_xml(xml(steps, "<laws><item><type>Public Law</type><number>119-12</number></item></laws>"))
+    assert (got["status"], got["isActive"]) == ("Signed into Law", "No")
+
+
+@pytest.mark.parametrize("day,want", [((2026, 12, 24), [119]), ((2027, 1, 2), [119]), ((2027, 1, 3), [120, 119]),
+                                      ((2027, 2, 28), [120, 119]), ((2027, 3, 1), [120]), ((2028, 1, 10), [120])])
+def test_the_last_congress_is_read_until_march(day, want):
+    from crawler.sources.govinfo import congresses
+    assert congresses(date(*day)) == want

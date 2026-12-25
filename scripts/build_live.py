@@ -41,6 +41,7 @@ STAGE = {
     "Passed Both Chambers": "passed2",
     "Signed into Law": "signed",
     "Vetoed": "dead", "Died in Committee": "dead", "Failed": "dead",
+    "Withdrawn": "dead", "Tabled": "dead", "Replaced by Another Bill": "dead",
 }
 
 

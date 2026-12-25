@@ -105,7 +105,7 @@ async def run_full_crawl(news_only: bool = False):
 
             # Bills from every state not fully searched this run stay, so a
             # rotated search, a quota error or an outage never shrinks the tracker.
-            kept = _merge_previous_bills(all_bills, previous_bills, complete_states)
+            kept = _merge_previous_bills(all_bills, previous_bills, complete_states, keep=set(_stance_overrides()))
             if kept:
                 print(f"  Kept {kept} bills from the previous run (states not searched this run)")
             restored = _bill_count_floor(all_bills, previous_bills)
@@ -332,10 +332,11 @@ def _read_data_json(name: str, key: str | None = None):
     return doc
 
 
-def _merge_previous_bills(fresh: list[dict], previous: list[dict], complete_states: set[str]) -> int:
+def _merge_previous_bills(fresh: list[dict], previous: list[dict], complete_states: set[str], keep: set[str] = frozenset()) -> int:
     """Append previous bills that this run did not re-find. Returns how many were kept.
 
-    In a fully searched state only unlabelled, unreviewed bills are dropped. A bill with a
+    In a fully searched state only unlabelled, unreviewed bills are dropped; *keep* names bills
+    a person has just decided on, whose saved row does not carry the label yet. A bill with a
     label or a review always stays: once a state's new session opens, the search returns none
     of last session's bills, and records and scorecards rest on them. Votes alone do not keep
     a bill: nearly 80 percent of vote rows belong to unlabelled bills, and keeping them would
@@ -346,7 +347,7 @@ def _merge_previous_bills(fresh: list[dict], previous: list[dict], complete_stat
     for b in previous:
         if not isinstance(b, dict) or not b.get("billId") or b["billId"] in have:
             continue
-        matters = b.get("billType") in ("pro", "anti") or b.get("review")
+        matters = b.get("billType") in ("pro", "anti") or b.get("review") or b["billId"] in keep
         if (b.get("state") or "").upper() in complete_states and not matters:
             continue
         fresh.append(b)
@@ -379,11 +380,13 @@ DESK_DAYS = 90
 
 
 def _close_ended_sessions(bills: list[dict], today: date) -> int:
-    """Mark bills from a legislature that has ended as not active. Returns how many were closed.
+    """Mark every bill from a legislature that has ended, and make it not active. Returns how many were closed.
 
     Terms start in odd years, except New Jersey and Virginia (even years). The switch waits
     until January 15 because a few outgoing legislatures act in the first days of the year.
     A bill waiting on a governor or mayor stays open for DESK_DAYS after its last action.
+    Bills that had already finished get the mark too: /live lists every bill without it as
+    current, and the Open States refresh spends a call on each one.
     """
     year = today.year if (today.month, today.day) >= (1, 15) else today.year - 1
     desk_since = (today - timedelta(days=DESK_DAYS)).isoformat()
@@ -392,14 +395,15 @@ def _close_ended_sessions(bills: list[dict], today: date) -> int:
         state = (b.get("state") or "US").upper()
         action = str(b.get("lastActionDate") or "")[:4]
         y = session_year(b) or (int(action) if action.isdigit() and action > "2000" else None)
-        if b.get("isActive") != "Yes" or not y or session_term(y, state) >= session_term(year, state):
+        if not y or session_term(y, state) >= session_term(year, state):
             continue
-        waiting = b.get("status") == "Passed Both Chambers" or _AT_THE_DESK.search(b.get("lastAction") or "")
-        if waiting and str(b.get("lastActionDate") or "") >= desk_since:
-            continue
-        b["isActive"] = "No"
+        if b.get("isActive") == "Yes":
+            waiting = b.get("status") == "Passed Both Chambers" or _AT_THE_DESK.search(b.get("lastAction") or "")
+            if waiting and str(b.get("lastActionDate") or "") >= desk_since:
+                continue
+            b["isActive"] = "No"
+            closed += 1
         b["sessionEnded"] = True
-        closed += 1
     return closed
 
 
@@ -421,20 +425,23 @@ def _sources_line(sources: dict) -> str:
                      for k, v in sources.items())
 
 
-def _apply_stance_overrides(bills: list[dict]) -> int:
-    """Human review wins over every automated classification.
-
-    data/stance-overrides.json is written from the review queue, never by the
-    crawler: {"overrides": {"<billId>": {"billType": "pro|anti|monitor", "note": "...", "reviewed_at": "..."}}}
+def _stance_overrides() -> dict:
+    """Saved decisions by bill ID, from data/stance-overrides.json. The crawler never writes that file:
+    {"overrides": {"<billId>": {"billType": "pro|anti|monitor", "note": "...", "reviewed_at": "..."}}}
     """
     path = DATA_DIR / "stance-overrides.json"
     if not path.exists():
-        return 0
+        return {}
     try:
-        overrides = json.loads(path.read_text()).get("overrides", {})
+        return json.loads(path.read_text()).get("overrides", {})
     except (OSError, ValueError) as exc:
         print(f"  WARNING: could not read stance overrides: {exc}")
-        return 0
+        return {}
+
+
+def _apply_stance_overrides(bills: list[dict]) -> int:
+    """Human review wins over every automated classification."""
+    overrides = _stance_overrides()
     stance_for = {"pro": "Support", "anti": "Oppose", "monitor": "Monitor"}
     applied = 0
     for b in bills:

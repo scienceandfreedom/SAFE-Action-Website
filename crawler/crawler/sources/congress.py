@@ -53,8 +53,9 @@ async def crawl_congress_members() -> list[dict]:
         )
 
     # Members without their committees would lose their place on the outreach list, so a partial
-    # download counts as a failed one and main.py keeps the members from the previous run.
-    if not (legislators_data and committees_data and membership_data):
+    # download counts as a failed one and main.py keeps the members from the previous run. An empty
+    # committee file is not a failure: a new Congress opens in January before committees are named.
+    if not legislators_data or committees_data is None or membership_data is None:
         print("  ERROR: Could not fetch legislators data")
         return []
 

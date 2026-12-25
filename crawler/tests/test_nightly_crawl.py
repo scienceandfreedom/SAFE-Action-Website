@@ -124,3 +124,13 @@ def test_the_congress_list_is_retried_then_reported_as_failed(monkeypatch, down)
     monkeypatch.setattr(congress.asyncio, "sleep", no_wait)
     assert asyncio.run(congress.crawl_congress_members()) == []      # no half-filled members without committees
     assert tries.count(getattr(congress, down)) == 3
+
+
+def test_a_new_congress_without_committees_yet_is_not_a_failure(monkeypatch):
+    new = {"id": {"bioguide": "N000001"}, "name": {"first": "New", "last": "Member"},
+           "terms": [{"type": "rep", "state": "CA", "district": 1, "party": "Democrat", "start": "2027-01-03"}]}
+
+    async def fetch(client, url, fallback=None):
+        return {congress.LEGISLATORS_URL: [new], congress.COMMITTEES_URL: [], congress.MEMBERSHIP_URL: {}}[url]
+    monkeypatch.setattr(congress, "_fetch_json", fetch)
+    assert [m["name"] for m in asyncio.run(congress.crawl_congress_members())] == ["New Member"]

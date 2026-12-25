@@ -1,16 +1,16 @@
 {
   "summary": {
     "legislators": 7902,
-    "with_classified_activity": 3480,
-    "classified_bills": 425,
-    "classified_bills_with_sponsor_data": 385,
+    "with_classified_activity": 3477,
+    "classified_bills": 424,
+    "classified_bills_with_sponsor_data": 384,
     "pro_acts": 5326,
-    "anti_acts": 4111,
-    "sponsorships": 2412,
-    "primary": 531,
-    "cosponsor": 1881,
+    "anti_acts": 4108,
+    "sponsorships": 2409,
+    "primary": 530,
+    "cosponsor": 1879,
     "votes": 7025,
-    "bills_with_sponsor_data": 371,
+    "bills_with_sponsor_data": 370,
     "bills_with_roll_calls": 83
   },
   "method": "Each row counts official acts on bills SAFE Action has classified as pro-science or anti-science: sponsorships and cosponsorships, plus recorded roll-call votes. A pro-science act is sponsoring a pro-science bill, voting Yea on one, or voting Nay on an anti-science bill. An anti-science act is the reverse. Each bill counts at most once per legislator as a vote: the vote on final passage when there is one, otherwise the most recent recorded vote on that bill, so procedural roll calls cannot inflate a count. Sponsoring and cosponsoring count the same; primary sponsorships are shown separately. Counts are unweighted and every count links to the bills and votes behind it. Classifications apply to bills and are published with the bill list. Every legislator in the database is counted the same way, in every year, regardless of party or seat. A zero means no tracked act matched, not that the legislator was reviewed and found neutral; coverage of sponsor and vote data is still growing and is shown above. An act that cannot be attributed to exactly one legislator is left out and logged for review, never guessed. Counts start with the 119th Congress and the 2025-2026 state sessions, including bills that have since died; each act's date is on the record page. Bill classifications come from a keyword pass plus an independent review by Claude Sonnet with a 0.70 confidence threshold; each bill's classification evidence is published with the bill. Legislators with the same count share a rank; order within a tie is alphabetical and carries no meaning. The scorecard is refreshed nightly from LegiScan, GovInfo, and Open States.",
@@ -4071,24 +4071,16 @@
       "office": "U.S. Senate",
       "pro_sponsored": 0,
       "pro_primary": 0,
-      "anti_sponsored": 1,
-      "anti_primary": 1,
+      "anti_sponsored": 0,
+      "anti_primary": 0,
       "votes_for_pro": 0,
       "votes_against_pro": 0,
       "votes_for_anti": 0,
       "votes_against_anti": 0,
       "pro_acts": 0,
-      "anti_acts": 1,
-      "net": -1,
-      "by_topic": {
-        "General": {
-          "pro": 0,
-          "anti": 1,
-          "sponsored": 1,
-          "primary": 1,
-          "votes": 0
-        }
-      }
+      "anti_acts": 0,
+      "net": 0,
+      "by_topic": {}
     },
     {
       "slug": "nd-senate-hoeven",
@@ -4345,24 +4337,16 @@
       "office": "U.S. Senate",
       "pro_sponsored": 0,
       "pro_primary": 0,
-      "anti_sponsored": 1,
+      "anti_sponsored": 0,
       "anti_primary": 0,
       "votes_for_pro": 0,
       "votes_against_pro": 0,
       "votes_for_anti": 0,
       "votes_against_anti": 0,
       "pro_acts": 0,
-      "anti_acts": 1,
-      "net": -1,
-      "by_topic": {
-        "General": {
-          "pro": 0,
-          "anti": 1,
-          "sponsored": 1,
-          "primary": 0,
-          "votes": 0
-        }
-      }
+      "anti_acts": 0,
+      "net": 0,
+      "by_topic": {}
     },
     {
       "slug": "dc-state-legislature-parker-ward-5",
@@ -4419,24 +4403,16 @@
       "office": "U.S. Senate",
       "pro_sponsored": 0,
       "pro_primary": 0,
-      "anti_sponsored": 1,
+      "anti_sponsored": 0,
       "anti_primary": 0,
       "votes_for_pro": 0,
       "votes_against_pro": 0,
       "votes_for_anti": 0,
       "votes_against_anti": 0,
       "pro_acts": 0,
-      "anti_acts": 1,
-      "net": -1,
-      "by_topic": {
-        "General": {
-          "pro": 0,
-          "anti": 1,
-          "sponsored": 1,
-          "primary": 0,
-          "votes": 0
-        }
-      }
+      "anti_acts": 0,
+      "net": 0,
+      "by_topic": {}
     },
     {
       "slug": "md-senate-alsobrooks",

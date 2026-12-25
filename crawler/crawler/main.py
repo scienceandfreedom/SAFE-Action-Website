@@ -69,6 +69,7 @@ async def run_full_crawl(news_only: bool = False):
             cached = load_cached_data("state_legislators")
             if cached:
                 all_legislators.extend(cached)
+        all_legislators = _keep_missing_legislators(all_legislators, _read_data_json("legislators.json", "legislators") or [])
     else:
         # News-only mode: load cached legislators
         print("[1/5] News-only mode, loading cached legislators...")
@@ -338,6 +339,24 @@ def _read_data_json(name: str, key: str | None = None):
     if key and isinstance(doc, dict):
         return doc.get(key)
     return doc
+
+
+def _keep_missing_legislators(fresh: list[dict], previous: list[dict], floor: float = 0.5) -> list[dict]:
+    """Members to publish: this run's, except that Congress or a state legislature that came back
+    with less than *floor* of its previous members keeps the previous ones. One failed download
+    would otherwise take the whole body, and its votes, off the site."""
+    def by_body(rows):
+        out: dict[str, list[dict]] = {}
+        for m in rows:
+            if isinstance(m, dict):
+                out.setdefault("Congress" if m.get("level") == "Federal" else m.get("state") or "", []).append(m)
+        return out
+    now, before = by_body(fresh), by_body(previous)
+    for body, members in before.items():
+        if len(now.get(body, [])) < floor * len(members):
+            print(f"::warning title=Member list missing::{body}: {len(now.get(body, []))} members downloaded, kept the previous {len(members)}")
+            now[body] = members
+    return [m for members in now.values() for m in members]
 
 
 def _state_source_answered(bills: list[dict], sources: dict, run_started: str) -> bool:

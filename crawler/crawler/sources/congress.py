@@ -26,14 +26,17 @@ GH_BASE = "https://raw.githubusercontent.com/unitedstates/congress-legislators/g
 
 
 async def _fetch_json(client: httpx.AsyncClient, url: str, fallback: str | None = None) -> list | dict | None:
-    """Download and parse a JSON file, with optional fallback URL."""
+    """Download and parse a JSON file, with optional fallback URL. Three tries each: GitHub's
+    file server answers 503 for a few seconds at a time."""
     for attempt_url in [url] + ([fallback] if fallback else []):
-        try:
-            resp = await client.get(attempt_url, timeout=30.0, follow_redirects=True)
-            resp.raise_for_status()
-            return resp.json()
-        except (httpx.HTTPError, Exception) as e:
-            print(f"  Warning: Failed to fetch {attempt_url}: {e}")
+        for wait in (5, 15, 0):
+            try:
+                resp = await client.get(attempt_url, timeout=30.0, follow_redirects=True)
+                resp.raise_for_status()
+                return resp.json()
+            except (httpx.HTTPError, Exception) as e:
+                print(f"  Warning: Failed to fetch {attempt_url}: {e}")
+                await asyncio.sleep(wait)
     return None
 
 
@@ -49,7 +52,9 @@ async def crawl_congress_members() -> list[dict]:
             _fetch_json(client, MEMBERSHIP_URL),
         )
 
-    if not legislators_data:
+    # Members without their committees would lose their place on the outreach list, so a partial
+    # download counts as a failed one and main.py keeps the members from the previous run.
+    if not (legislators_data and committees_data and membership_data):
         print("  ERROR: Could not fetch legislators data")
         return []
 

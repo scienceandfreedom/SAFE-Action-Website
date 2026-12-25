@@ -5,7 +5,7 @@ from crawler.sources.legiscan import _determine_status
 from crawler.sources.openstates import apply_os_update
 from crawler.status_words import chamber_step, status_from_action
 
-LAW = ["Signed by Governor", "Governor Signed", "Approved by the Governor - Chapter 12", "Approved by Governor 4/3/2026",
+LAW = ["Signed into law", "File No. 12. (Effective May 1, 2025)", "Signed by Governor", "Governor Signed", "Approved by the Governor - Chapter 12", "Approved by Governor 4/3/2026",
        "Chaptered by Secretary of State - Chapter 105, Statutes of 2025.", "Acts of Assembly Chapter text (CHAP0123)",
        "Public Law 45", "Comp. became Pub. Ch. 5", "Chapter 47", "Chapter 12, (2025 Laws): Effective date March 4, 2025.",
        "Effective date 4/18/2027.", "Effective date(s) 7/1/2026", "EFFECTIVE DATE(S) OF LAW 7/1/2026", "Effective immediately", "Effective on 9/1/2025",
@@ -32,10 +32,12 @@ DEAD = {"Vetoed": ["Governor Vetoed", "Vetoed by Governor", "Veto sustained.", "
                               "(Pursuant to Joint Standing Rule No. 14.3.1, no further action allowed.)", "(No further action taken.)", "Third Read and Defeated (H)",
                               "Indefinitely Postpone (Rep. B. Sullivan): Motion Adopted Regular Calendar 11-4 1/8/2026 House Journal 1 P. 5",
                               "Refer for Interim Study: Motion Adopted Voice Vote 3/12/2026 House Journal 7 P. 12", "Refer to Interim Study, Motion Adopted, Voice Vote; 3/5/2026; Senate Journal 5",
-                              "House Committee on Judiciary Postpone Indefinitely", "Left in Health and Human Services", "Health and Human Services Deferred to the 41st legislative day, Passed, YEAS 9, NAYS 3. H.J. 201",
+                              "House Committee on Judiciary Postpone Indefinitely", "Left in Health and Human Services", "Bill read. No further consideration.", "Read third time. Refused passage. (Ayes 30. Noes 40.).",
+                              "House Stricken from Calendar by Rule 1507", "Reconsider Interim Study (Rep. Seibert): Motion Failed Regular Calendar 11-4 1/8/2026 House Journal 1", "Health and Human Services Deferred to the 41st legislative day, Passed, YEAS 9, NAYS 3. H.J. 201",
                               "Failed to concur in Senate amendment pursuant to Senate Joint Resolution 1"],
         "Replaced by Another Bill": ["SUBSTITUTED BY A1234", "substituted by s99", "Laid on Table, refer to CS/CS/SB 100",
-                                     "Withdrawn Because Approved P.L.2025, c.283.", "Bill Combined w/SCS SBs 1 & 2"]}
+                                     "Withdrawn Because Approved P.L.2025, c.283.", "Bill Combined w/SCS SBs 1 & 2",
+                                     "Title of substitute read and adopted; becomes Senate Bill No. 512."]}
 ALIVE = ["Conference Committee Report; Not Signed Off; Senate Journal 12", "signed by the Speaker & ordered delivered to Governor",
          "Favorable Report, Tabled for the Calendar, Senate", "Rule 3-9(a) / Re-referred to Assignments", "Referred to Assignments",
          "Assigned to General Subcommittee of Senate Judiciary Committee", "House Withdrawn, Recommitted", "House Committee Favorably Reported By Substitute",

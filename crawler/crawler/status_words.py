@@ -11,7 +11,7 @@ PASSED_STATUSES = ("Passed One Chamber", "Passed Both Chambers")
 _OVERRIDDEN = re.compile(r"overrid\w* .*(prevailed|passed|adopted)|passed over veto|veto(es)? overrid(den|e successful)", re.I)
 _ITEM_VETO = re.compile(r"\b(line[- ]?)?item veto|partial veto|item/reduction veto|\bline veto", re.I)
 _LAW = re.compile(
-    r"\b(signed|approved) by (the )?(governor|mayor)|governor'?s? (has )?(signed|approved)|approval from the governor"
+    r"\b(signed|approved) by (the )?(governor|mayor)|^signed into law|^file no\. \d|governor'?s? (has )?(signed|approved)|approval from the governor"
     r"|\bapproved\W+(p\.\s?l|chap)|bec[ao]mes? law|became pub|without (the )?(governor|mayor)'?s'? signature"
     r"|\bchaptered\b|\bsigned chap|chapter number assigned|assigned (a )?(chapter|pa\b)|\bchapter (no\. )?\d|acts of assembly chapter|\bacts ch\."
     r"|public law\b|public act\b(?! \d+-\d+$)|\bpub\. ch|\bp\.\s?l\.\s?\d|\bact no\.|^act \d|is now act \d|^law (number )?l\d"
@@ -19,14 +19,14 @@ _LAW = re.compile(
     r"|^ch\. sl \d|^published \d+-\d+-\d|approval memo|w/out governor'?s signature|^act a\d+-\d|^transmitted to congress"
     # North Dakota, Montana and Missouri file a measure with the secretary of state once it is law.
     r"|^(\([hs]\) )?filed with secretary of state|^delivered to secretary of state \(g\)", re.I)
-_REPLACED = re.compile(r"^withdrawn because approved|\bbill combined w/|\bsubstituted by [ahs]b?\W?\d|^laid on table, refer to|new draft substituted, see", re.I)
+_REPLACED = re.compile(r"^withdrawn because approved|\bbill combined w/|\bsubstituted by [ahs]b?\W?\d|^laid on table, refer to|new draft substituted, see|title of substitute read and adopted; becomes", re.I)
 _KILLED = re.compile(
     r"inexpedient to legislate\W+(regular calendar[^,]*, )?motion adopted|bill (is )?kill|final action\W+not passed|^(?!.*motion to).*indefinitely postponed"
     r"|(?<!motion to be )postponed indefinitely|\bpostpone indefinitely|^indefinitely postpone\b.*motion adopted|^refer (for|to) interim study\b.*motion adopted"
     r"|legislative files\.? \(dead\)|file for bills not passed|^left in (?!abeyance)"
     r"|passed by indefinitely|\bdied\b|\btabled\b(?! for the calendar| until)|^(?!.*(motion\b(?! in:)|amendment|\bha's|\bsa's).*\bfailed)(?!failed for lack of motion to).*\bfailed\b"
     r"|\bupon adjournment\b|adjourned sine die|\brules \"x\" file|pursuant to joint rule (56|62)|without further action"
-    r"|deferred to the (36|38|4[01])(st|th) legislative day|no further action (allowed|taken)|read and defeated|failed to (pass|concur|adopt)\b.*pursuant to senate joint resolution", re.I)
+    r"|deferred to the (36|38|4[01])(st|th) legislative day|no further (consideration|action (allowed|taken))|read and defeated|refused passage|stricken from calendar by rule|^reconsider interim study\b.*motion failed|failed to (pass|concur|adopt)\b.*pursuant to senate joint resolution", re.I)
 _DROPPED = re.compile(r"withdrawn|enacting clause stricken|^stricken (in (the )?(house|senate)|at (the )?request)", re.I)
 # Said about something other than the bill, or undone in the same breath. A bill read as dead by
 # mistake disappears while it is still moving, so these win over every phrase above. Tabling ("laid on

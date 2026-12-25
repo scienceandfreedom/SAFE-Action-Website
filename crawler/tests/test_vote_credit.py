@@ -98,3 +98,10 @@ def test_the_everyday_name_counts_as_well_as_the_formal_one():
     voter = {**v("Tony Exum", district="HD-009", state="CO"), "first_name": "Thomas"}
     assert credited([leg("t", "Tony Exum", "CO", district="17")], [voter], "CO") == {"t": ["Yea"]}
 
+
+
+def test_two_people_filed_under_one_id_do_not_cancel_each_other():
+    """Four pairs on the roster share a seat, a surname and so an ID. Only the last one listed gets a page."""
+    legs = [leg("MD-34A", "Andre Johnson", "MD", district="34A"), leg("MD-34A", "Steve Johnson", "MD", district="34A")]
+    got = credited(legs, [v("Steven Johnson", "NV", "HD-034", "MD"), v("Andre Johnson", "Yea", "HD-034", "MD")], "MD")
+    assert got == {"MD-34A": ["NV"]}

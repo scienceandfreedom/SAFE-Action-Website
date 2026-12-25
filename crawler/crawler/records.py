@@ -419,10 +419,10 @@ def build_records(bills: list[dict], legislators: list[dict], seats: list[dict] 
         claims = defaultdict(list)
         for v, entry, rec in matched:
             if rec:
-                claims[rec["legislator_id"]].append((v["vote"], _same_seat(entry.get("district"), rec["district"])))
+                claims[id(rec)].append((v["vote"], _same_seat(entry.get("district"), rec["district"])))
         for v, entry, rec in matched:
-            if rec and len({vote for vote, _ in claims[rec["legislator_id"]]}) > 1:
-                seats = [vote for vote, seat in claims[rec["legislator_id"]] if seat]
+            if rec and len({vote for vote, _ in claims[id(rec)]}) > 1:
+                seats = [vote for vote, seat in claims[id(rec)] if seat]
                 if len(seats) != 1 or not _same_seat(entry.get("district"), rec["district"]):
                     rec = None
             if rec is None or (rec["level"] == "Federal" and chamber and rec["chamber"] != chamber):

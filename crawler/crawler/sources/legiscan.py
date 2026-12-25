@@ -2,8 +2,11 @@
 
 Uses the LegiScan Pull API (https://legiscan.com/legiscan) to search for
 and fetch detailed bill data across all 50 states + Congress.  The free
-tier allows 30,000 requests per 30-day rolling window — more than enough
-for daily refreshes of ~50-100 tracked bills plus periodic keyword searches.
+tier allows 10,000 queries per calendar month (resets on the 1st). The old
+budget assumed 30,000 and spent ~1,000 a day, so the key ran out on
+2026-10-11 and every state bill went stale. The daily budget is now
+DAILY_BUDGET (250, about 7,750 a month) and a quota error stops all further
+LegiScan calls for the run (see RUN and quota_exhausted()).
 
 Bill data is normalised to the same schema used by the SAFE Action website
 (``data/bills.json``), including SAFE-specific fields like ``billType``,
@@ -12,7 +15,7 @@ Bill data is normalised to the same schema used by the SAFE Action website
 
 import asyncio
 import re
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from typing import Any
 
 import httpx
@@ -23,9 +26,38 @@ from ..config import (
     LEGISCAN_RATE_LIMIT,
     PRIORITY_STATES,
 )
+from ..status_words import DEAD_STATUSES, PASSED_STATUSES, TO_THE_VOTERS, stage_from_action, status_from_action
 from ..utils.rate_limiter import RateLimiter
 
 rate_limiter = RateLimiter(LEGISCAN_RATE_LIMIT)
+
+# ── Daily query budget (10,000/month cap; 250/day leaves ~2,250 headroom) ──
+# Search rotates through the jurisdictions: each day covers 1/SEARCH_ROTATION_DAYS
+# of them (12 queries x 7-8 jurisdictions = 84-96 calls), so every state is
+# re-searched weekly; main.py carries the other states' bills forward.
+SEARCH_ROTATION_DAYS = 7
+ENRICH_CAP = 25      # getBill on new search hits
+REFRESH_CAP = 95     # getBill status refresh of tracked bills (Open States covers the rest)
+VOTES_BUDGET = 30    # getSessionPeople / getRollCall
+DAILY_BUDGET = 250   # <=96 search + 25 enrich + 95 refresh + 30 votes = 246
+
+# Per-run state shared by every LegiScan caller (including legiscan_votes).
+# Once the API reports the monthly quota is used up, _api_call stops making
+# HTTP requests for the rest of the run instead of logging hundreds of errors.
+RUN: dict[str, Any] = {"calls": 0, "errors": 0, "quota_error": None, "searched_states": []}
+
+_QUOTA_WORDS = ("exceeded maximum query count", "query limit", "quota", "exceeded")
+
+
+def quota_exhausted() -> bool:
+    return bool(RUN.get("quota_error"))
+
+
+def search_slice(states: list[str], today: date | None = None) -> list[str]:
+    """The jurisdictions searched today: every SEARCH_ROTATION_DAYS-th state, offset by the date."""
+    today = today or datetime.now(timezone.utc).date()
+    k = today.toordinal() % SEARCH_ROTATION_DAYS
+    return list(states)[k::SEARCH_ROTATION_DAYS]
 
 # ── Keywords that signal science/health/vaccine bills ───────────────────
 
@@ -336,35 +368,20 @@ def _determine_status(bill: dict) -> tuple[str, str]:
 
     status_label = _STATUS_MAP.get(status_id, "Introduced")
 
-    # Override with more specific labels from last action
-    last_action = bill.get("last_action", "")
-    la_lower = last_action.lower() if last_action else ""
-
-    # "Signed in the Senate" is an enrollment step, not the governor: only
-    # governor/chaptering language means the bill became law.
-    law_words = ("signed by governor", "signed by the governor", "approved by governor",
-                 "approved by the governor", "chaptered", "became law", "become law",
-                 "enacted", "effective on", "public law", "act no.")
-    if any(w in la_lower for w in law_words):
-        status_label = "Signed into Law"
-    elif "vetoed" in la_lower or "veto" in la_lower:
-        status_label = "Vetoed"
-    elif "died" in la_lower or "failed" in la_lower or "tabled" in la_lower:
-        status_label = "Died in Committee"
-    elif "withdrawn" in la_lower:
-        status_label = "Withdrawn"
-    elif "passed" in la_lower and ("senate" in la_lower or "house" in la_lower):
-        status_label = "Passed One Chamber"
-    elif "floor" in la_lower or "third reading" in la_lower:
-        status_label = "Floor Vote Scheduled"
-    elif "committee" in la_lower and ("referred" in la_lower or "assigned" in la_lower):
-        status_label = "In Committee"
-    elif "filed" in la_lower or "prefiled" in la_lower or "introduced" in la_lower:
-        status_label = "Introduced"
+    # The last action says more than the code, with two exceptions. Housekeeping after enactment
+    # ("referred to the secretary of state") does not reopen a bill whose code is final, and a
+    # committee in the second chamber does not undo the first chamber's vote.
+    last_action = bill.get("last_action") or ""
+    said = status_from_action(last_action)
+    if said in DEAD_STATUSES or TO_THE_VOTERS.search(last_action):
+        status_label = said
+    elif status_label not in DEAD_STATUSES:
+        said = said or stage_from_action(last_action)
+        if said and not (status_label in PASSED_STATUSES and said not in PASSED_STATUSES) and status_label != "Passed Both Chambers":
+            status_label = said
 
     # Determine if active
-    dead_statuses = {"Vetoed", "Died in Committee", "Failed", "Tabled", "Withdrawn", "Signed into Law"}
-    is_active = "No" if status_label in dead_statuses else "Yes"
+    is_active = "No" if status_label in DEAD_STATUSES else "Yes"
 
     return status_label, is_active
 
@@ -461,6 +478,45 @@ def _roll_call_summaries(bill: dict) -> list[dict]:
     return out
 
 
+# States reuse bill numbers every session. Through the 2026 sessions an ID was just
+# STATE-NUMBER, and every saved label, headline, sponsor list and roll call is filed
+# under that form. Later sessions carry their year, so a new bill can never pick up an
+# old one's label: TX-HB730 is the 2025 bill, TX-HB730-2027 is a different one.
+# A special session reuses the regular session's numbers, so its tag is part of the ID too:
+# the link .../S0006/2027/X1 gives FL-S0006-2027X1.
+LAST_PLAIN_ID_YEAR = 2026
+_SESSION_LINK = re.compile(r"legiscan\.com/.*/(20\d\d)(?:/(X\d+))?/?$")
+
+
+def session_year(bill: dict) -> int | None:
+    """First year of the bill's session, from its LegiScan link (.../HB730/2025) or session record."""
+    m = _SESSION_LINK.search(str(bill.get("sourceUrl") or bill.get("url") or ""))
+    if m:
+        return int(m.group(1))
+    session = bill.get("session")
+    return session.get("year_start") if isinstance(session, dict) else None
+
+
+def special_tag(bill: dict) -> str:
+    """"X1" for a special-session bill, else ""."""
+    m = _SESSION_LINK.search(str(bill.get("sourceUrl") or bill.get("url") or ""))
+    return (m and m.group(2)) or ""
+
+
+def make_bill_id(state: str, number: str, year: int | None, special: str = "") -> str:
+    base = f"{state.upper()}-{str(number).replace(' ', '').replace('.', '')}"
+    return f"{base}-{year}{special}" if year and year > LAST_PLAIN_ID_YEAR else base
+
+
+def session_term(year: int, state: str) -> int:
+    """Number of the two-year term a session year falls in. Terms start in odd years, except New Jersey and Virginia."""
+    return year // 2 if (state or "").upper() in ("NJ", "VA") else (year + 1) // 2
+
+
+def term_last_year(year: int, state: str) -> int:
+    return session_term(year, state) * 2 + (1 if (state or "").upper() in ("NJ", "VA") else 0)
+
+
 def _normalize_bill(bill: dict, state: str) -> dict:
     """Normalise a LegiScan bill record to the SAFE Action bills.json schema."""
     title = bill.get("title", "")
@@ -470,7 +526,7 @@ def _normalize_bill(bill: dict, state: str) -> dict:
     impact = _determine_impact(bill, bill_type)
 
     bill_number = bill.get("bill_number", "")
-    bill_id_str = f"{state.upper()}-{bill_number.replace(' ', '').replace('.', '')}"
+    bill_id_str = make_bill_id(state, bill_number, session_year(bill), special_tag(bill))
 
     # Sponsor info: keep the legacy display string AND the structured list
     # (people_id/role/district) that the legislative-records join needs.
@@ -528,7 +584,10 @@ async def _api_call(client: httpx.AsyncClient, op: str, **params) -> dict | None
 
     Returns the parsed JSON body, or None on failure.
     """
+    if RUN["quota_error"]:
+        return None
     await rate_limiter.wait(LEGISCAN_BASE_URL)
+    RUN["calls"] += 1
 
     query_params = {
         "key": LEGISCAN_API_KEY,
@@ -542,7 +601,14 @@ async def _api_call(client: httpx.AsyncClient, op: str, **params) -> dict | None
         data = resp.json()
 
         if data.get("status") == "ERROR":
-            print(f"  LegiScan API error: {data.get('alert', {}).get('message', 'Unknown error')}")
+            msg = str((data.get("alert") or {}).get("message", "Unknown error"))
+            RUN["errors"] += 1
+            if any(w in msg.lower() for w in _QUOTA_WORDS):
+                RUN["quota_error"] = msg[:160]
+                print(f"  ERROR LegiScan quota reached, no more LegiScan calls this run: {msg[:160]}")
+                print(f"::warning title=LegiScan quota reached::{msg[:160]}")
+            else:
+                print(f"  LegiScan API error: {msg}")
             return None
 
         return data
@@ -560,9 +626,8 @@ async def search_bills(state: str, query: str, year: int = 2) -> list[dict]:
     """Search for bills in *state* matching *query*.
 
     *year* controls the session scope:
-      1 = current session only
-      2 = current + prior session (default)
-      3 = all available sessions
+      1 = all, 2 = current session only (default), 3 = recent, 4 = prior,
+      or a year such as 2025 for exactly that year
 
     Returns a list of raw LegiScan search result entries.
     """
@@ -603,23 +668,25 @@ async def get_bill_detail(bill_id: int) -> dict | None:
 
 
 async def fetch_all_science_bills(states: list[str] | None = None) -> list[dict]:
-    """Search all priority states for science/health bills via LegiScan.
+    """Search today's slice of states for science/health bills via LegiScan.
 
     Returns normalised bill dicts matching the SAFE Action bills.json schema.
     Deduplicates by billId. Tracks API request count to stay within budget.
+    RUN["searched_states"] lists the states whose every query succeeded; only
+    those may drop bills that were not re-found (main.py carries the rest).
     """
+    RUN["searched_states"] = []
     if not LEGISCAN_API_KEY:
         print("  LegiScan API key not configured, skipping bill search")
         return []
 
-    target_states = states or PRIORITY_STATES
+    target_states = states or search_slice(PRIORITY_STATES)
+    print(f"  LegiScan search slice today: {', '.join(target_states)}")
     all_bills: dict[str, dict] = {}  # keyed by billId for dedup
-    # 30k/month LegiScan quota ~= 1k/day. Split so a search overrun can
-    # never starve enrichment again: 620 search + 150 enrich + the 200-cap
-    # refresh_tracked_bills pass stays under 1k/day.
-    search_budget = 620
-    request_budget = 800  # total ceiling (search + enrich)
+    search_budget = len(SEARCH_QUERIES) * len(target_states)
+    request_budget = search_budget + ENRICH_CAP  # total ceiling (search + enrich)
     requests_used = 0
+    failed_states: set[str] = set()
     bills_enriched = 0
 
     async with httpx.AsyncClient() as client:
@@ -629,21 +696,25 @@ async def fetch_all_science_bills(states: list[str] | None = None) -> list[dict]
         # state-major loop silently dropped every state after SC).
         per_state_new: dict[str, int] = {}
         for query in SEARCH_QUERIES:
-            if requests_used >= search_budget:
-                print(f"  ⚠ Search budget reached ({requests_used}), stopping search")
+            if requests_used >= search_budget or quota_exhausted():
+                print(f"  ⚠ Search stopped after {requests_used} calls"
+                      + (" (quota)" if quota_exhausted() else " (budget)"))
+                failed_states.update(s.upper() for s in target_states)
                 break
 
             for state in target_states:
-                if requests_used >= search_budget:
-                    break
+                if requests_used >= search_budget or quota_exhausted():
+                    failed_states.add(state.upper())
+                    continue
 
                 data = await _api_call(client, "getSearch",
                                        state=state.upper(),
                                        query=query,
-                                       year=2)  # current + prior session
+                                       year=2)  # 2 = current session only
                 requests_used += 1
 
                 if data is None:
+                    failed_states.add(state.upper())
                     continue
 
                 searchresult = data.get("searchresult", {})
@@ -655,7 +726,7 @@ async def fetch_all_science_bills(states: list[str] | None = None) -> list[dict]
 
                     # Quick normalize from search result (limited data)
                     bill_number = val.get("bill_number", "")
-                    bill_id_str = f"{state.upper()}-{bill_number.replace(' ', '').replace('.', '')}"
+                    bill_id_str = make_bill_id(state, bill_number, session_year(val), special_tag(val))
 
                     if bill_id_str in all_bills:
                         continue  # already have this bill
@@ -693,12 +764,12 @@ async def fetch_all_science_bills(states: list[str] | None = None) -> list[dict]
         )
 
         enriched_bills: dict[str, dict] = {}
-        max_enrich = min(len(candidates), 50)  # search-result enrichment; the refresh queue below does the targeted work
+        max_enrich = min(len(candidates), ENRICH_CAP)  # search-result enrichment; the refresh queue below does the targeted work
 
         print(f"  Enriching top {max_enrich} bills with full details...")
         for entry in candidates[:max_enrich]:
-            if requests_used >= request_budget:
-                print(f"  ⚠ Budget reached ({requests_used}), stopping enrichment")
+            if requests_used >= request_budget or quota_exhausted():
+                print(f"  ⚠ Enrichment stopped after {requests_used} calls")
                 break
 
             legiscan_id = entry.get("_legiscan_bill_id")
@@ -709,33 +780,12 @@ async def fetch_all_science_bills(states: list[str] | None = None) -> list[dict]
             requests_used += 1
 
             if data is None:
-                # Use search-result data as fallback
-                bill_type, stance, category = _classify_bill(entry.get("title", ""))
-                enriched_bills[entry["billId"]] = {
-                    "billId": entry["billId"],
-                    "state": entry["state"],
-                    "billNumber": entry["billNumber"],
-                    "title": entry["title"],
-                    "status": "Introduced",
-                    "isActive": "Yes",
-                    "billType": bill_type,
-                    "stance": stance,
-                    "category": category,
-                    "level": "Federal" if entry["state"] == "US" else "State",
-                    "impact": "Medium",
-                    "summary": entry["title"],
-                    "sponsor": "",
-                    "lastAction": entry.get("lastAction", ""),
-                    "lastActionDate": entry.get("lastActionDate", ""),
-                    "actionCount": 0,
-                    "stoppedWithAction": False,
-                    "sourceUrl": entry.get("sourceUrl", ""),
-                }
-                continue
+                continue  # the search result itself is used below
 
             bill = data.get("bill", {})
             if bill:
                 normalized = _normalize_bill(bill, entry["state"])
+                normalized["billId"] = entry["billId"]   # one bill, one row, whatever the detail record links to
                 enriched_bills[normalized["billId"]] = normalized
                 bills_enriched += 1
 
@@ -744,19 +794,8 @@ async def fetch_all_science_bills(states: list[str] | None = None) -> list[dict]
         if bill_id not in enriched_bills:
             title = entry.get('title', '')
             bill_type, stance, category = _classify_bill(title)
-            status_label = 'Introduced'
             last_action = entry.get('lastAction', '')
-            la_lower = last_action.lower() if last_action else ''
-            if 'signed' in la_lower or 'enacted' in la_lower:
-                status_label = 'Signed into Law'
-            elif 'died' in la_lower or 'failed' in la_lower or 'tabled' in la_lower:
-                status_label = 'Died in Committee'
-            elif 'passed' in la_lower:
-                status_label = 'Passed One Chamber'
-            elif 'committee' in la_lower:
-                status_label = 'In Committee'
-            dead_statuses = {'Vetoed', 'Died in Committee', 'Tabled', 'Withdrawn', 'Signed into Law'}
-            is_active = 'No' if status_label in dead_statuses else 'Yes'
+            status_label, is_active = _determine_status({'last_action': last_action})
             enriched_bills[bill_id] = {
                 'billId': bill_id,
                 'state': entry['state'],
@@ -779,14 +818,20 @@ async def fetch_all_science_bills(states: list[str] | None = None) -> list[dict]
                 'legiscan_bill_id': entry.get('_legiscan_bill_id'),
             }
 
+    # A state with no results at all is a failed search, not an empty legislature.
+    found_states = {b["state"] for b in all_bills.values()}
+    failed_states.update(s.upper() for s in target_states if s.upper() not in found_states)
+
     result = list(enriched_bills.values())
+    RUN["searched_states"] = [s.upper() for s in target_states if s.upper() not in failed_states]
+    if failed_states:
+        print(f"  WARNING LegiScan search incomplete for {len(failed_states)} states; their previous bills are kept")
     print(f'  LegiScan search complete: {len(result)} bills, {bills_enriched} enriched ({requests_used} API requests)')
     return result
 
 
 # ── Refresh existing tracked bills ───────────────────────────────────────
 
-REFRESH_CAP = 240   # daily budget: ~612 search + 50 enrich + 240 refresh + 60 votes < 1,000; refresh prioritises anti/pro bills lacking sponsors
 
 
 async def refresh_tracked_bills(existing_bills: list[dict]) -> list[dict]:
@@ -795,7 +840,7 @@ async def refresh_tracked_bills(existing_bills: list[dict]) -> list[dict]:
     Returns the updated list. Bills without a LegiScan ID are passed through
     unchanged.
     """
-    if not LEGISCAN_API_KEY or not existing_bills:
+    if not LEGISCAN_API_KEY or not existing_bills or quota_exhausted():
         return existing_bills
 
     print(f"  Refreshing {len(existing_bills)} tracked bills via LegiScan...")
@@ -834,6 +879,8 @@ async def refresh_tracked_bills(existing_bills: list[dict]) -> list[dict]:
             if not legiscan_id:
                 continue
 
+            if quota_exhausted():
+                break
             data = await _api_call(client, "getBill", id=legiscan_id)
             requests_used += 1
 
@@ -851,6 +898,8 @@ async def refresh_tracked_bills(existing_bills: list[dict]) -> list[dict]:
             bill["lastAction"] = fresh.get("last_action", bill.get("lastAction", ""))
             bill["lastActionDate"] = fresh.get("last_action_date", bill.get("lastActionDate", ""))
             bill["sourceUrl"] = fresh.get("url", "") or bill.get("sourceUrl", "")
+            bill["statusSource"] = "legiscan"
+            bill["statusCheckedAt"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
 
             # Roll-call summaries and session id ride along too; keep them.
             rcs = _roll_call_summaries(fresh)

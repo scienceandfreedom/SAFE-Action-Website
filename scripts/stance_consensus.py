@@ -64,7 +64,9 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import cross_val_predict, StratifiedKFold
 import hashlib
-train = {k: v['billType'] for k, v in hand.items()}
+# a hand decision on a bill that is not in this run's bills.json (dropped from search, or a short run)
+# has no text to learn from; skipping it keeps the step from crashing before the data commit
+train = {k: v['billType'] for k, v in hand.items() if k in bills}
 for k, v in judge.items():                       # quote-verified judge labels widen the vocabulary
     if k in train or k not in bills: continue
     lab = v.get('label')
@@ -122,6 +124,10 @@ for k in sorted(cands):
     else:
         stats['left undecided (not counted)'] += 1
 for v in new.values(): v.update(reviewer='consensus', reviewed_at=now)
+# Keep earlier consensus decisions this run had nothing new to say about. A bill set to monitor stops being
+# a candidate, so dropping its override let the crawler's label back in on every second run.
+for k, v in ov.items():
+    if v.get('reviewer') == 'consensus': new.setdefault(k, v)
 print(dict(stats))
 if a.write:
     OV['overrides'] = {**{k: v for k, v in ov.items() if v.get('reviewer') != 'consensus'}, **new}

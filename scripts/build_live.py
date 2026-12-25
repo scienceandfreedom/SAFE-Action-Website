@@ -41,6 +41,7 @@ STAGE = {
     "Passed Both Chambers": "passed2",
     "Signed into Law": "signed",
     "Vetoed": "dead", "Died in Committee": "dead", "Failed": "dead",
+    "Withdrawn": "dead", "Tabled": "dead", "Replaced by Another Bill": "dead",
 }
 
 
@@ -70,6 +71,8 @@ def build(repo: Path) -> dict:
     for b in bills:
         if not isinstance(b, dict) or b.get("state") not in states:
             continue
+        if b.get("sessionEnded"):
+            continue                          # /live and the state pages show the current session
         st = states[b["state"]]
         st["tracked"] += 1
         bid = b.get("billId")

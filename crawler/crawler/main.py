@@ -1,17 +1,22 @@
 """Main orchestrator — runs the full crawl and analysis pipeline."""
 
 import json
+import re
 import asyncio
 import sys
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 
-from .config import DATA_DIR, CACHE_DIR, PRIORITY_STATES, OPENSTATES_API_KEY, LEGISCAN_API_KEY
+from .config import DATA_DIR, CACHE_DIR, PRIORITY_STATES, LEGISCAN_API_KEY
 ANTHROPIC_API_KEY = ""  # never set: no Anthropic API use in CI (operator decision 2026-08-21)
 from .sources.congress import crawl_congress_members
 from .sources.state_legislatures import crawl_all_state_legislators
-from .sources.govinfo import fetch_federal_bills
-from .sources.openstates import fetch_all_priority_legislators, fetch_all_science_bills as openstates_fetch_bills
-from .sources.legiscan import fetch_all_science_bills as legiscan_fetch_bills, refresh_tracked_bills as legiscan_refresh_bills
+from .sources.govinfo import current_congress, fetch_federal_bills
+from .sources.openstates import refresh_bills_from_openstates
+from .sources.legiscan import (
+    fetch_all_science_bills as legiscan_fetch_bills, refresh_tracked_bills as legiscan_refresh_bills,
+    RUN as LEGISCAN_RUN, VOTES_BUDGET, quota_exhausted as legiscan_quota_exhausted,
+    make_bill_id, session_term, session_year, special_tag,
+)
 from .sources.news import crawl_news_articles
 from .analysis.scoring import score_legislators_batch
 from .analysis.pivotal import identify_pivotal_legislators
@@ -30,7 +35,9 @@ async def run_full_crawl(news_only: bool = False):
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
 
     now = datetime.now(timezone.utc).isoformat()
+    run_started = datetime.now(timezone.utc).isoformat(timespec="seconds")
     all_legislators = []
+    sources: dict = {}   # per-source status for bills.json; a failed source is never silent
 
     if not ANTHROPIC_API_KEY:
         print("WARNING: ANTHROPIC_API_KEY not set. Scoring/analysis will be skipped.")
@@ -62,6 +69,7 @@ async def run_full_crawl(news_only: bool = False):
             cached = load_cached_data("state_legislators")
             if cached:
                 all_legislators.extend(cached)
+        all_legislators = _keep_missing_legislators(all_legislators, _read_data_json("legislators.json", "legislators") or [])
     else:
         # News-only mode: load cached legislators
         print("[1/5] News-only mode, loading cached legislators...")
@@ -72,30 +80,44 @@ async def run_full_crawl(news_only: bool = False):
         print(f"  Loaded {len(all_legislators)} cached legislators")
         print("[2/5] Skipped (news-only mode)")
 
-    # ── Step 2b: Bill data (LegiScan primary, Open States fallback) ──
+    # ── Step 2b: Bill data (GovInfo federal, LegiScan state search, previous run carried forward) ──
     all_bills: list[dict] = []
+    rollcalls: dict = {}
     bill_source = "none"
     if not news_only:
         if should_recrawl("bills"):
             previous_bills = load_cached_data("bills") or _read_data_json("bills.json", "bills") or []
+            rollcalls = _read_data_json("rollcalls.json") or {"rollcalls": {}, "people": {}}
+            _restamp_ids(previous_bills, rollcalls)
             # GovInfo: free federal bills (no API key needed)
             print("[2b/5] Fetching federal bills from GovInfo (free)...")
             all_bills = await fetch_federal_bills()
-            bill_source = "govinfo"
+            sources["govinfo"] = {"status": "ok" if all_bills else "failed", "bills": len(all_bills)}
+            complete_states = {"US"} if all_bills else set()
 
-            # Also try LegiScan for state bills if key available
+            # LegiScan searches today's slice of states (see legiscan.search_slice)
             if LEGISCAN_API_KEY:
                 print("[2b/5] Also fetching state bills via LegiScan...")
                 state_bills = await legiscan_fetch_bills()
                 all_bills.extend(state_bills)
-                bill_source = "govinfo+legiscan"
+                complete_states |= set(LEGISCAN_RUN.get("searched_states") or [])
+            else:
+                print("  WARNING LEGISCAN_API_KEY not set: no new state bills; tracked bills refreshed from Open States only")
 
-            # Fall back to Open States for state bills if no LegiScan
-            elif OPENSTATES_API_KEY:
-                print("[2b/5] Also fetching state bills via Open States...")
-                state_bills = await openstates_fetch_bills()
-                all_bills.extend(state_bills)
-                bill_source = "govinfo+openstates"
+            # Bills from every state not fully searched this run stay, so a
+            # rotated search, a quota error or an outage never shrinks the tracker.
+            kept = _merge_previous_bills(all_bills, previous_bills, complete_states, keep=set(_stance_overrides()))
+            if kept:
+                print(f"  Kept {kept} bills from the previous run (states not searched this run)")
+            restored = _bill_count_floor(all_bills, previous_bills)
+            if restored:
+                print(f"  ERROR bill count fell below half of the previous run; restored {restored} previous bills")
+                print(f"::warning title=Bill count floor::restored {restored} bills from the previous run")
+            sources["carried"] = {"bills": kept + restored}
+            bill_source = "+".join(
+                [n for n, ok in (("govinfo", sources["govinfo"]["status"] == "ok"),
+                                 ("legiscan", bool(LEGISCAN_RUN.get("searched_states"))),
+                                 ("carried", bool(kept + restored))) if ok]) or "none"
 
             if all_bills:
                 carried = _carry_forward_sponsorships(all_bills, previous_bills)
@@ -124,16 +146,28 @@ async def run_full_crawl(news_only: bool = False):
             print(f"  Loaded {len(all_bills)} cached bills")
 
     # ── Step 2c: Refresh tracked bills with latest status ──
-    if not news_only and all_bills and LEGISCAN_API_KEY and bill_source != "cache":
-        print("[2c/5] Refreshing tracked bill statuses via LegiScan...")
-        all_bills = await legiscan_refresh_bills(all_bills)
+    # LegiScan first (capped, skipped once its quota is gone), then Open States
+    # for the bills LegiScan did not reach this run.
+    if not news_only and all_bills and bill_source != "cache":
+        if LEGISCAN_API_KEY and not legiscan_quota_exhausted():
+            print("[2c/5] Refreshing tracked bill statuses via LegiScan...")
+            all_bills = await legiscan_refresh_bills(all_bills)
+        done = {b.get("billId") for b in all_bills
+                if b.get("statusSource") == "legiscan" and (b.get("statusCheckedAt") or "") >= run_started}
+        print("[2c/5] Refreshing tracked bill statuses via Open States...")
+        sources["openstates"] = await refresh_bills_from_openstates(all_bills, skip_ids=done)
+        if sources["openstates"].get("checked"):
+            bill_source += "+openstates"
+        closed = _close_ended_sessions(all_bills, date.today())
+        if closed:
+            print(f"  Closed {closed} bills whose legislature has ended")
 
     # ── Step 2d: Roll-call votes (persisted in data/rollcalls.json; immutable once fetched) ──
-    rollcalls = _read_data_json("rollcalls.json") or {"rollcalls": {}, "people": {}}
+    rollcalls = rollcalls or _read_data_json("rollcalls.json") or {"rollcalls": {}, "people": {}}
     if not news_only and all_bills and bill_source != "cache":
         if LEGISCAN_API_KEY:
             print("[2d/5] Fetching state roll-call votes via LegiScan...")
-            rollcalls = await fetch_state_votes(all_bills, rollcalls, budget=60)
+            rollcalls = await fetch_state_votes(all_bills, rollcalls, budget=VOTES_BUDGET)
         try:
             from .sources.federal_votes import fetch_federal_roll_calls
             pointers = []
@@ -229,11 +263,31 @@ async def run_full_crawl(news_only: bool = False):
     else:
         print("INFO: News-only mode — preserving existing legislators.json")
 
+    # The site prints generated_at as "Bill data updated", so it only moves when a state source
+    # answered. Bills carried forward unchecked keep the date they were last checked.
+    bills_date = now
+    if all_bills and not _state_source_answered(all_bills, sources, run_started):
+        bills_date = _read_data_json("bills.json", "generated_at") or now
+        print(f"  No state source answered: the bill data date stays {bills_date[:10]}")
+
     # Include bill data if available
     if all_bills:
+        if not news_only and bill_source != "cache":
+            if LEGISCAN_API_KEY:
+                ls_status = ("quota_exceeded" if legiscan_quota_exhausted()
+                             else "ok" if LEGISCAN_RUN.get("searched_states") else "failed")
+                sources["legiscan"] = {"status": ls_status, "calls": LEGISCAN_RUN.get("calls", 0),
+                                       "searched_states": LEGISCAN_RUN.get("searched_states") or [],
+                                       "error": LEGISCAN_RUN.get("quota_error")}
+            else:
+                sources["legiscan"] = {"status": "no_key", "calls": 0}
+            print(f"  Bill sources: {_sources_line(sources)}")
         output_files["bills.json"] = {
-            "generated_at": now,
+            "generated_at": bills_date,
+            "crawled_at": now,
             "source": bill_source,
+            "complete": all(v.get("status", "ok") == "ok" for v in sources.values()),
+            "sources": sources,
             "total": len(all_bills),
             "bills": all_bills,
         }
@@ -251,12 +305,12 @@ async def run_full_crawl(news_only: bool = False):
                 seats_doc = None
         seats = (seats_doc or {}).get("seats", []) if isinstance(seats_doc, dict) else (seats_doc or [])
         records, unmatched = build_records(all_bills, all_legislators, seats, rollcalls)
-        records["generated_at"] = now
+        records["generated_at"] = bills_date
         output_files["records.json"] = records
         rollcalls["generated_at"] = now
         output_files["rollcalls.json"] = rollcalls
         scorecard = build_scorecard(records)
-        scorecard["generated_at"] = now
+        scorecard["generated_at"] = bills_date
         output_files["scorecard.json"] = scorecard
         output_files["records-unmatched.json"] = {"generated_at": now, "count": len(unmatched), "unmatched": unmatched}
         s = records["summary"]
@@ -265,6 +319,10 @@ async def run_full_crawl(news_only: bool = False):
         print("INFO: records.json not rebuilt (missing bills or legislators); existing file preserved")
 
     write_json_output(DATA_DIR, output_files)
+    for name in output_files:
+        size = (DATA_DIR / name).stat().st_size / 1e6
+        if size > 80:
+            print(f"::warning title=Data file too large::{name} is {size:.0f} MB; GitHub refuses files over 100 MB and the nightly push would fail")
 
     bill_msg = f", {len(all_bills)} bills" if all_bills else ""
     print(f"\nDone! {len(all_legislators)} legislators, {len(news_articles)} articles{bill_msg}, {len(pivotal)} pivotal targets")
@@ -283,20 +341,144 @@ def _read_data_json(name: str, key: str | None = None):
     return doc
 
 
-def _apply_stance_overrides(bills: list[dict]) -> int:
-    """Human review wins over every automated classification.
+def _keep_missing_legislators(fresh: list[dict], previous: list[dict], floor: float = 0.5) -> list[dict]:
+    """Members to publish: this run's, except that Congress or a state legislature that came back
+    with less than *floor* of its previous members keeps the previous ones. One failed download
+    would otherwise take the whole body, and its votes, off the site."""
+    def by_body(rows):
+        out: dict[str, list[dict]] = {}
+        for m in rows:
+            if isinstance(m, dict):
+                out.setdefault("Congress" if m.get("level") == "Federal" else m.get("state") or "", []).append(m)
+        return out
+    now, before = by_body(fresh), by_body(previous)
+    for body, members in before.items():
+        if len(now.get(body, [])) < floor * len(members):
+            print(f"::warning title=Member list missing::{body}: {len(now.get(body, []))} members downloaded, kept the previous {len(members)}")
+            now[body] = members
+    return [m for members in now.values() for m in members]
 
-    data/stance-overrides.json is written from the review queue, never by the
-    crawler: {"overrides": {"<billId>": {"billType": "pro|anti|monitor", "note": "...", "reviewed_at": "..."}}}
+
+def _state_source_answered(bills: list[dict], sources: dict, run_started: str) -> bool:
+    """Whether LegiScan or Open States gave this run any state bill data."""
+    return bool(LEGISCAN_RUN.get("searched_states") or (sources.get("openstates") or {}).get("checked")
+                or any(b.get("statusSource") == "legiscan" and (b.get("statusCheckedAt") or "") >= run_started for b in bills))
+
+
+def _merge_previous_bills(fresh: list[dict], previous: list[dict], complete_states: set[str], keep: set[str] = frozenset()) -> int:
+    """Append previous bills that this run did not re-find. Returns how many were kept.
+
+    In a fully searched state only unlabelled, unreviewed bills are dropped; *keep* names bills
+    a person has just decided on, whose saved row does not carry the label yet. A bill with a
+    label or a review always stays: once a state's new session opens, the search returns none
+    of last session's bills, and records and scorecards rest on them. Votes alone do not keep
+    a bill: nearly 80 percent of vote rows belong to unlabelled bills, and keeping them would
+    push records.json past the 100 MB GitHub accepts. The votes themselves stay in rollcalls.json.
+    """
+    have = {b.get("billId") for b in fresh}
+    kept = 0
+    for b in previous:
+        if not isinstance(b, dict) or not b.get("billId") or b["billId"] in have:
+            continue
+        matters = b.get("billType") in ("pro", "anti") or b.get("review") or b["billId"] in keep
+        if (b.get("state") or "").upper() in complete_states and not matters:
+            continue
+        fresh.append(b)
+        have.add(b["billId"])
+        kept += 1
+    return kept
+
+
+def _restamp_ids(bills: list[dict], rollcalls: dict | None = None) -> int:
+    """Give 2027-and-later bills saved before IDs carried a year their dated ID, on their votes too.
+
+    Returns how many bills changed."""
+    renamed = {}
+    for b in bills:
+        if (b.get("state") or "US").upper() == "US" or not b.get("billNumber"):
+            continue
+        new = make_bill_id(b["state"], b["billNumber"], session_year(b), special_tag(b))
+        if new != b.get("billId") and new.startswith(f"{b.get('billId')}-"):
+            renamed[b["billId"]] = new
+            b["billId"] = new
+    for rc in ((rollcalls or {}).get("rollcalls") or {}).values():
+        if isinstance(rc, dict) and rc.get("billId") in renamed:
+            rc["billId"] = renamed[rc["billId"]]
+    return len(renamed)
+
+
+# Passed the legislature and waiting on someone's signature.
+_AT_THE_DESK = re.compile(r"governor|\bmayor|\bto (the )?president\b|enrolled|both (houses|chambers)", re.I)
+DESK_DAYS = 90
+
+
+def _close_ended_sessions(bills: list[dict], today: date) -> int:
+    """Mark every bill from a legislature that has ended, and make it not active. Returns how many were closed.
+
+    Terms start in odd years, except New Jersey and Virginia (even years). The switch waits
+    until January 15 because a few outgoing legislatures act in the first days of the year.
+    Bills in Congress close when the new Congress opens on January 3.
+    A bill waiting on a governor, a mayor or the president stays open for DESK_DAYS after its last action.
+    Bills that had already finished get the mark too: /live lists every bill without it as
+    current, and the Open States refresh spends a call on each one.
+    """
+    year = today.year if (today.month, today.day) >= (1, 15) else today.year - 1
+    desk_since = (today - timedelta(days=DESK_DAYS)).isoformat()
+    closed = 0
+    for b in bills:
+        state = (b.get("state") or "US").upper()
+        action = str(b.get("lastActionDate") or "")[:4]
+        y = session_year(b) or (int(action) if action.isdigit() and action > "2000" else None)
+        congress = re.match(r"US-(\d+)-", b.get("billId") or "")
+        # A bill in Congress carries its Congress in its ID; its last action can fall in the next one.
+        over = int(congress.group(1)) < current_congress(today) if congress else y and session_term(y, state) < session_term(year, state)
+        if not over:
+            continue
+        if b.get("isActive") == "Yes":
+            waiting = b.get("status") == "Passed Both Chambers" or _AT_THE_DESK.search(b.get("lastAction") or "")
+            if waiting and str(b.get("lastActionDate") or "") >= desk_since:
+                continue
+            b["isActive"] = "No"
+            closed += 1
+        b["sessionEnded"] = True
+    return closed
+
+
+def _bill_count_floor(fresh: list[dict], previous: list[dict], floor: float = 0.5) -> int:
+    """If this run has less than *floor* of the previous run's bills, put the missing ones back.
+
+    Guards against a search that "succeeds" with almost nothing. Returns how many were restored.
+    """
+    if not previous or len(fresh) >= floor * len(previous):
+        return 0
+    have = {b.get("billId") for b in fresh}
+    restored = [b for b in previous if isinstance(b, dict) and b.get("billId") and b["billId"] not in have]
+    fresh.extend(restored)
+    return len(restored)
+
+
+def _sources_line(sources: dict) -> str:
+    return "; ".join(f"{k} {v.get('status', 'ok')}" + (f" ({v['error']})" if v.get("error") else "")
+                     for k, v in sources.items())
+
+
+def _stance_overrides() -> dict:
+    """Saved decisions by bill ID, from data/stance-overrides.json. The crawler never writes that file:
+    {"overrides": {"<billId>": {"billType": "pro|anti|monitor", "note": "...", "reviewed_at": "..."}}}
     """
     path = DATA_DIR / "stance-overrides.json"
     if not path.exists():
-        return 0
+        return {}
     try:
-        overrides = json.loads(path.read_text()).get("overrides", {})
+        return json.loads(path.read_text()).get("overrides", {})
     except (OSError, ValueError) as exc:
         print(f"  WARNING: could not read stance overrides: {exc}")
-        return 0
+        return {}
+
+
+def _apply_stance_overrides(bills: list[dict]) -> int:
+    """Human review wins over every automated classification."""
+    overrides = _stance_overrides()
     stance_for = {"pro": "Support", "anti": "Oppose", "monitor": "Monitor"}
     applied = 0
     for b in bills:

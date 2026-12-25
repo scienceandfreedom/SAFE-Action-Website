@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:08:54.683142+00:00",
+  "generated_at": "2026-12-25T18:31:28.106556+00:00",
   "articles": [
     {
       "article_id": "dde35081f9f05004671d766b6984fb6c",
@@ -41,20 +41,6 @@
       "sentiment": "neutral",
       "topics": [
         "vaccine",
-        "legislation"
-      ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
-      "article_id": "9e6bd7a39618c9e81b96fca56a39d458",
-      "title": "The Supreme Court Should Review West Virginia’s Peculiar Vax Law - National Review",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMjVaSXFXNEVuVjRsYmoyNHltQnljN1EzYmxINmdoVEVtSC1nMk11Uml1ZnNSVk1RR1lzcjdpeUhrZUxwZmpSNmg1OGF6ZXBmSXdYU2lxM1pyMkhtMldzdDNTX2c1c3NNT3N2NmtiR1VqQ3BwUE1SMF9Wdzczd2RWNS00TFVhUW9fMGo1SEN3VDViWVBGMlZWcnFKMjNGZjhwT1RxWnNUbjlDSzg?oc=5",
-      "source": "National Review",
-      "date": "Mon, 21 Dec 2026 11:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMjVaSXFXNEVuVjRsYmoyNHltQnljN1EzYmxINmdoVEVtSC1nMk11Uml1ZnNSVk1RR1lzcjdpeUhrZUxwZmpSNmg1OGF6ZXBmSXdYU2lxM1pyMkhtMldzdDNTX2c1c3NNT3N2NmtiR1VqQ3BwUE1SMF9Wdzczd2RWNS00TFVhUW9fMGo1SEN3VDViWVBGMlZWcnFKMjNGZjhwT1RxWnNUbjlDSzg?oc=5\" target=\"_blank\">The Supreme Court Should Review West Virginia’s Peculiar Vax Law</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Review</font>",
-      "sentiment": "neutral",
-      "topics": [
         "legislation"
       ],
       "mentioned_names": [],
@@ -181,9 +167,19 @@
         "vaccine",
         "legislation"
       ],
-      "mentioned_names": [
-        "Lloyd Smucker"
-      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
+      "article_id": "0fd5df692fac6edb3c18f75b79fc607c",
+      "title": "New Executive Order Undermines Child Health – Center For Children and Families - Georgetown University",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNi1SbUhQcVB3ZnFSX25aVmxCM1lmSEpTV2F3bmlRTWFTX1U5TUlVbG9zdGM1OFlndEE2Si1lLTZHSHBVdG1xWFZ3RGpGZ0JhRy1oSEN6WHdpMUhzeEl5TUtuUnhBM0YzYmZlc1pmMHIxSTE5bnZXR0J0TGU3NXpZdW8wbWpGUUF5YlE?oc=5",
+      "source": "Georgetown University",
+      "date": "Thu, 13 Aug 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQNi1SbUhQcVB3ZnFSX25aVmxCM1lmSEpTV2F3bmlRTWFTX1U5TUlVbG9zdGM1OFlndEE2Si1lLTZHSHBVdG1xWFZ3RGpGZ0JhRy1oSEN6WHdpMUhzeEl5TUtuUnhBM0YzYmZlc1pmMHIxSTE5bnZXR0J0TGU3NXpZdW8wbWpGUUF5YlE?oc=5\" target=\"_blank\">New Executive Order Undermines Child Health – Center For Children and Families</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Georgetown University</font>",
+      "sentiment": "neutral",
+      "topics": [],
+      "mentioned_names": [],
       "legislator_ids": []
     },
     {
@@ -197,18 +193,6 @@
       "topics": [
         "legislation"
       ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
-      "article_id": "0fd5df692fac6edb3c18f75b79fc607c",
-      "title": "New Executive Order Undermines Child Health – Center For Children and Families - Georgetown University",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNi1SbUhQcVB3ZnFSX25aVmxCM1lmSEpTV2F3bmlRTWFTX1U5TUlVbG9zdGM1OFlndEE2Si1lLTZHSHBVdG1xWFZ3RGpGZ0JhRy1oSEN6WHdpMUhzeEl5TUtuUnhBM0YzYmZlc1pmMHIxSTE5bnZXR0J0TGU3NXpZdW8wbWpGUUF5YlE?oc=5",
-      "source": "Georgetown University",
-      "date": "Thu, 13 Aug 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQNi1SbUhQcVB3ZnFSX25aVmxCM1lmSEpTV2F3bmlRTWFTX1U5TUlVbG9zdGM1OFlndEE2Si1lLTZHSHBVdG1xWFZ3RGpGZ0JhRy1oSEN6WHdpMUhzeEl5TUtuUnhBM0YzYmZlc1pmMHIxSTE5bnZXR0J0TGU3NXpZdW8wbWpGUUF5YlE?oc=5\" target=\"_blank\">New Executive Order Undermines Child Health – Center For Children and Families</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Georgetown University</font>",
-      "sentiment": "neutral",
-      "topics": [],
       "mentioned_names": [],
       "legislator_ids": []
     },
@@ -258,6 +242,21 @@
       "legislator_ids": []
     },
     {
+      "article_id": "430258500f4fc4078f470ea6b88540cb",
+      "title": "Amish Families Pushed to Undo a Vaccine Law. Then Measles Arrived. - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWG5aS05MQ3V2eDdrN1BtbU51NnVjdFJPS0ZFM2VvcmhkYnFyNjVSeWhHT3pVTHpGNF81YTJackdCTlJVaV9SRVMtd29xVXVheXh2NXpuT0JwaHFJR2k5TVFLVmlXTTZ6VnBqQllQZzZBMkozMEJMU00yakl0a0FVLWxLQ1d6dzE0cUlyZzBWOGUxTlU?oc=5",
+      "source": "The New York Times",
+      "date": "Tue, 20 Oct 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQWG5aS05MQ3V2eDdrN1BtbU51NnVjdFJPS0ZFM2VvcmhkYnFyNjVSeWhHT3pVTHpGNF81YTJackdCTlJVaV9SRVMtd29xVXVheXh2NXpuT0JwaHFJR2k5TVFLVmlXTTZ6VnBqQllQZzZBMkozMEJMU00yakl0a0FVLWxLQ1d6dzE0cUlyZzBWOGUxTlU?oc=5\" target=\"_blank\">Amish Families Pushed to Undo a Vaccine Law. Then Measles Arrived.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
+      "sentiment": "neutral",
+      "topics": [
+        "vaccine",
+        "legislation"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
       "article_id": "e47a01acb276375bc1045577bc166dfd",
       "title": "How States Are Expanding Immunization Access Through Policy - Association of State and Territorial Health Officials | ASTHO",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ3NKcWZ0Wm5fcTY5d3EwbkNQMEFnc2JRaU45TnNLUXBKT2pSWEJVR1ZvWVRhYXAxTmsxQ3EzWDFwZEVtYnpYOTZGcGJ0VGVLTW11T2lfd3pVUHJGV2lDRHp1U0JaR18wYWppVFZ5SUFUVFZVbURlRzRaRU1VdFFrY3djQktwcU15clBGbV9leTRhMzYzUV9CUl9hOER1Vko2MVNzZ2ZZZzFGQjg?oc=5",
@@ -283,9 +282,7 @@
         "vaccine",
         "legislation"
       ],
-      "mentioned_names": [
-        "Lloyd Doggett"
-      ],
+      "mentioned_names": [],
       "legislator_ids": []
     },
     {
@@ -299,21 +296,6 @@
       "topics": [
         "vaccine",
         "public health",
-        "legislation"
-      ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
-      "article_id": "430258500f4fc4078f470ea6b88540cb",
-      "title": "Amish Families Pushed to Undo a Vaccine Law. Then Measles Arrived. - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWG5aS05MQ3V2eDdrN1BtbU51NnVjdFJPS0ZFM2VvcmhkYnFyNjVSeWhHT3pVTHpGNF81YTJackdCTlJVaV9SRVMtd29xVXVheXh2NXpuT0JwaHFJR2k5TVFLVmlXTTZ6VnBqQllQZzZBMkozMEJMU00yakl0a0FVLWxLQ1d6dzE0cUlyZzBWOGUxTlU?oc=5",
-      "source": "The New York Times",
-      "date": "Tue, 20 Oct 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQWG5aS05MQ3V2eDdrN1BtbU51NnVjdFJPS0ZFM2VvcmhkYnFyNjVSeWhHT3pVTHpGNF81YTJackdCTlJVaV9SRVMtd29xVXVheXh2NXpuT0JwaHFJR2k5TVFLVmlXTTZ6VnBqQllQZzZBMkozMEJMU00yakl0a0FVLWxLQ1d6dzE0cUlyZzBWOGUxTlU?oc=5\" target=\"_blank\">Amish Families Pushed to Undo a Vaccine Law. Then Measles Arrived.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
-      "sentiment": "neutral",
-      "topics": [
-        "vaccine",
         "legislation"
       ],
       "mentioned_names": [],
@@ -613,9 +595,7 @@
         "vaccine",
         "legislation"
       ],
-      "mentioned_names": [
-        "Bill Cassidy"
-      ],
+      "mentioned_names": [],
       "legislator_ids": []
     },
     {
@@ -630,9 +610,7 @@
         "vaccine",
         "legislation"
       ],
-      "mentioned_names": [
-        "Bill Cassidy"
-      ],
+      "mentioned_names": [],
       "legislator_ids": []
     },
     {
@@ -799,6 +777,20 @@
       "legislator_ids": []
     },
     {
+      "article_id": "891a9ef14a5fe72c23966f50e8b0eed0",
+      "title": "The State of US Vaccine Policy — Apr 16, 2026 - CIDRAP",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQXzltNHVpbWV1VV9xaWE1aTcyb2ljY3lWem9pWTZTSDBRVkdWWGpDdnJaSnpVcG40MXVSUWRBTWkzMFp6ZUZubGhacEx6NHpwNVozd2pyUU5mWl9YUGswWnFET3FleWNrdlI0bFk0QjBSRFJSM2xzeEJuc0ZLR1dCN3ZR?oc=5",
+      "source": "CIDRAP",
+      "date": "Thu, 16 Apr 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQXzltNHVpbWV1VV9xaWE1aTcyb2ljY3lWem9pWTZTSDBRVkdWWGpDdnJaSnpVcG40MXVSUWRBTWkzMFp6ZUZubGhacEx6NHpwNVozd2pyUU5mWl9YUGswWnFET3FleWNrdlI0bFk0QjBSRFJSM2xzeEJuc0ZLR1dCN3ZR?oc=5\" target=\"_blank\">The State of US Vaccine Policy — Apr 16, 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CIDRAP</font>",
+      "sentiment": "neutral",
+      "topics": [
+        "vaccine"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
       "article_id": "b0fd54cd2d4e27b4b3539db57e61bf1b",
       "title": "From deer hunting to cellphone bans in schools, hundreds of new laws are now in effect in Maryland - Maryland Matters",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUzV4TnlrV1MtVV9GTFE4Q1N3WFBCR2UxLVVMNkFqbGNSQU4yU2M0RDF6LVBuNEFWUmhhQkQ3cTMxMU9EVUptUlByM1Y4Q1NrVXozVDJpNDBiLVEtQlRpZm1HMmhfSWtuZ0RLZVdoOFd3UG1XYVJudXVWbmxMNlVKcFI4cHNQUWVvcllic0FWSUNDeldxcTZBMk5TM3pTbnRfRUhmdDJUaXMxRVVnWUhydGJTUnJFUUY3S1hKdHd4YTBpWkpOeXozZ21weUFqZw?oc=5",
@@ -809,20 +801,6 @@
       "topics": [
         "education",
         "legislation"
-      ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
-      "article_id": "891a9ef14a5fe72c23966f50e8b0eed0",
-      "title": "The State of US Vaccine Policy — Apr 16, 2026 - CIDRAP",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQXzltNHVpbWV1VV9xaWE1aTcyb2ljY3lWem9pWTZTSDBRVkdWWGpDdnJaSnpVcG40MXVSUWRBTWkzMFp6ZUZubGhacEx6NHpwNVozd2pyUU5mWl9YUGswWnFET3FleWNrdlI0bFk0QjBSRFJSM2xzeEJuc0ZLR1dCN3ZR?oc=5",
-      "source": "CIDRAP",
-      "date": "Thu, 16 Apr 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQXzltNHVpbWV1VV9xaWE1aTcyb2ljY3lWem9pWTZTSDBRVkdWWGpDdnJaSnpVcG40MXVSUWRBTWkzMFp6ZUZubGhacEx6NHpwNVozd2pyUU5mWl9YUGswWnFET3FleWNrdlI0bFk0QjBSRFJSM2xzeEJuc0ZLR1dCN3ZR?oc=5\" target=\"_blank\">The State of US Vaccine Policy — Apr 16, 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CIDRAP</font>",
-      "sentiment": "neutral",
-      "topics": [
-        "vaccine"
       ],
       "mentioned_names": [],
       "legislator_ids": []
@@ -902,16 +880,17 @@
       "legislator_ids": []
     },
     {
-      "article_id": "d13534d69446efb16c97eab5acf1c49d",
-      "title": "Florida Republicans Refuse to Take Up DeSantis Bill Loosening Vaccine Mandates - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaVc0M2dXV2JpUEZjTDQtbHkyeU5xdnNpMDZvOXVTcGFXUU12RG9uOURIejREY01YRDA3b21BUU1tQ1lWYXhWbUdmYm5YSGRYNUZ6V0tNZnhDSFFXOUtDUmphTmpaem1ZZ0JEQlM1Mkc0MDg5SEd6T0RCVHA2MzJMdTBfTllEX21zM3Jpcmpn?oc=5",
-      "source": "The New York Times",
-      "date": "Tue, 28 Apr 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQaVc0M2dXV2JpUEZjTDQtbHkyeU5xdnNpMDZvOXVTcGFXUU12RG9uOURIejREY01YRDA3b21BUU1tQ1lWYXhWbUdmYm5YSGRYNUZ6V0tNZnhDSFFXOUtDUmphTmpaem1ZZ0JEQlM1Mkc0MDg5SEd6T0RCVHA2MzJMdTBfTllEX21zM3Jpcmpn?oc=5\" target=\"_blank\">Florida Republicans Refuse to Take Up DeSantis Bill Loosening Vaccine Mandates</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
+      "article_id": "a721d814eb2ef278f9cf038fd45d41f2",
+      "title": "House lawmakers advance bill to end school vaccine requirements - Iowa Public Radio",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVkR0N01Ga3NGTm9sNFZ5ZzlHWU9xdlFsVVI1dy1BS0FFWDdNYzlYRWR2dmFIUWgyRi12RFVKYmdUYnB0c3NyQmJkT0RhOGNSMkYtb0lrVS00aFFJS1ZWUHFkWlE5dmI5V0gwYkxka2xEQTBYYmdpa3FuMzRta0pHbjZEQWNVMXFNTXVqMWZkVE1CQmZSRFJyT2ZkNzJ4OE01bFNGNk51M2lfLXJ1TlZWa2Mwa2duZXBLTU1ZajZzUzFWUVpsWVdtLXRXZWx0QQ?oc=5",
+      "source": "Iowa Public Radio",
+      "date": "Wed, 04 Feb 2026 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOVkR0N01Ga3NGTm9sNFZ5ZzlHWU9xdlFsVVI1dy1BS0FFWDdNYzlYRWR2dmFIUWgyRi12RFVKYmdUYnB0c3NyQmJkT0RhOGNSMkYtb0lrVS00aFFJS1ZWUHFkWlE5dmI5V0gwYkxka2xEQTBYYmdpa3FuMzRta0pHbjZEQWNVMXFNTXVqMWZkVE1CQmZSRFJyT2ZkNzJ4OE01bFNGNk51M2lfLXJ1TlZWa2Mwa2duZXBLTU1ZajZzUzFWUVpsWVdtLXRXZWx0QQ?oc=5\" target=\"_blank\">House lawmakers advance bill to end school vaccine requirements</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Iowa Public Radio</font>",
       "sentiment": "neutral",
       "topics": [
         "vaccine",
         "mandate",
+        "education",
         "legislation"
       ],
       "mentioned_names": [],
@@ -932,17 +911,16 @@
       "legislator_ids": []
     },
     {
-      "article_id": "a721d814eb2ef278f9cf038fd45d41f2",
-      "title": "House lawmakers advance bill to end school vaccine requirements - Iowa Public Radio",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVkR0N01Ga3NGTm9sNFZ5ZzlHWU9xdlFsVVI1dy1BS0FFWDdNYzlYRWR2dmFIUWgyRi12RFVKYmdUYnB0c3NyQmJkT0RhOGNSMkYtb0lrVS00aFFJS1ZWUHFkWlE5dmI5V0gwYkxka2xEQTBYYmdpa3FuMzRta0pHbjZEQWNVMXFNTXVqMWZkVE1CQmZSRFJyT2ZkNzJ4OE01bFNGNk51M2lfLXJ1TlZWa2Mwa2duZXBLTU1ZajZzUzFWUVpsWVdtLXRXZWx0QQ?oc=5",
-      "source": "Iowa Public Radio",
-      "date": "Wed, 04 Feb 2026 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOVkR0N01Ga3NGTm9sNFZ5ZzlHWU9xdlFsVVI1dy1BS0FFWDdNYzlYRWR2dmFIUWgyRi12RFVKYmdUYnB0c3NyQmJkT0RhOGNSMkYtb0lrVS00aFFJS1ZWUHFkWlE5dmI5V0gwYkxka2xEQTBYYmdpa3FuMzRta0pHbjZEQWNVMXFNTXVqMWZkVE1CQmZSRFJyT2ZkNzJ4OE01bFNGNk51M2lfLXJ1TlZWa2Mwa2duZXBLTU1ZajZzUzFWUVpsWVdtLXRXZWx0QQ?oc=5\" target=\"_blank\">House lawmakers advance bill to end school vaccine requirements</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Iowa Public Radio</font>",
+      "article_id": "d13534d69446efb16c97eab5acf1c49d",
+      "title": "Florida Republicans Refuse to Take Up DeSantis Bill Loosening Vaccine Mandates - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaVc0M2dXV2JpUEZjTDQtbHkyeU5xdnNpMDZvOXVTcGFXUU12RG9uOURIejREY01YRDA3b21BUU1tQ1lWYXhWbUdmYm5YSGRYNUZ6V0tNZnhDSFFXOUtDUmphTmpaem1ZZ0JEQlM1Mkc0MDg5SEd6T0RCVHA2MzJMdTBfTllEX21zM3Jpcmpn?oc=5",
+      "source": "The New York Times",
+      "date": "Tue, 28 Apr 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQaVc0M2dXV2JpUEZjTDQtbHkyeU5xdnNpMDZvOXVTcGFXUU12RG9uOURIejREY01YRDA3b21BUU1tQ1lWYXhWbUdmYm5YSGRYNUZ6V0tNZnhDSFFXOUtDUmphTmpaem1ZZ0JEQlM1Mkc0MDg5SEd6T0RCVHA2MzJMdTBfTllEX21zM3Jpcmpn?oc=5\" target=\"_blank\">Florida Republicans Refuse to Take Up DeSantis Bill Loosening Vaccine Mandates</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
       "sentiment": "neutral",
       "topics": [
         "vaccine",
         "mandate",
-        "education",
         "legislation"
       ],
       "mentioned_names": [],
@@ -963,6 +941,20 @@
       "legislator_ids": []
     },
     {
+      "article_id": "fe7c6bbb6fbcdcdf2a2113bbcc379dd1",
+      "title": "Immunization Information Systems: Policy Trends and Opportunities - Association of State and Territorial Health Officials | ASTHO",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONnBMOXhtblRzZ0JjU1NRZ3MtZ2czSkVnVDRjNjhQSGFKY25waVlrOGNaVFFFZUhUWlp6NVpNQUxTSWJqSzFfbC13VGFOaG1mM3FoaGV6c3JkcHpXdnVHT1VIN0FDWHcwVlNvVUp1alJZR2FSV2RRdVpoZnk0aXhDZWk1emNmdmN2cDg4TXR0THNBeTlubVZXSS05UzdwejY4R29xY1g1VE81N2xMVTZ5dDJR?oc=5",
+      "source": "Association of State and Territorial Health Officials | ASTHO",
+      "date": "Mon, 27 Apr 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxONnBMOXhtblRzZ0JjU1NRZ3MtZ2czSkVnVDRjNjhQSGFKY25waVlrOGNaVFFFZUhUWlp6NVpNQUxTSWJqSzFfbC13VGFOaG1mM3FoaGV6c3JkcHpXdnVHT1VIN0FDWHcwVlNvVUp1alJZR2FSV2RRdVpoZnk0aXhDZWk1emNmdmN2cDg4TXR0THNBeTlubVZXSS05UzdwejY4R29xY1g1VE81N2xMVTZ5dDJR?oc=5\" target=\"_blank\">Immunization Information Systems: Policy Trends and Opportunities</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Association of State and Territorial Health Officials | ASTHO</font>",
+      "sentiment": "neutral",
+      "topics": [
+        "vaccine"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
       "article_id": "be33cfcf9ce95b49c1ea53e8cc5d35b5",
       "title": "Senator Mayer and Assemblywoman Paulin Introduce Bill to Protect Childhood Vaccine Standards - The New York State Senate (.gov)",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNalUteTc3MEkxTXF5cUVRZm1uRDNNQld1dFlvdi1NR1k2VUpqQmgtaWQ0cDhCbm1RWlV6NGRnR3hJUkRQWmNYZERwaS1WUEVJZU9kQUVSZ2ZONHE4UkZDbkRxR2FsaHRBSEdBVU5ZX2NscDAyeUs5RWF1bDFXWWUzaDBfWGlST2x4ZTJrenlGWjBkVmh2aF90dEI3dDBTT3R0QVJWM3Rqd2dXVC1YYWh6RllOYVc2anF3RTBzRg?oc=5",
@@ -973,20 +965,6 @@
       "topics": [
         "vaccine",
         "legislation"
-      ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
-      "article_id": "fe7c6bbb6fbcdcdf2a2113bbcc379dd1",
-      "title": "Immunization Information Systems: Policy Trends and Opportunities - Association of State and Territorial Health Officials | ASTHO",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONnBMOXhtblRzZ0JjU1NRZ3MtZ2czSkVnVDRjNjhQSGFKY25waVlrOGNaVFFFZUhUWlp6NVpNQUxTSWJqSzFfbC13VGFOaG1mM3FoaGV6c3JkcHpXdnVHT1VIN0FDWHcwVlNvVUp1alJZR2FSV2RRdVpoZnk0aXhDZWk1emNmdmN2cDg4TXR0THNBeTlubVZXSS05UzdwejY4R29xY1g1VE81N2xMVTZ5dDJR?oc=5",
-      "source": "Association of State and Territorial Health Officials | ASTHO",
-      "date": "Mon, 27 Apr 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxONnBMOXhtblRzZ0JjU1NRZ3MtZ2czSkVnVDRjNjhQSGFKY25waVlrOGNaVFFFZUhUWlp6NVpNQUxTSWJqSzFfbC13VGFOaG1mM3FoaGV6c3JkcHpXdnVHT1VIN0FDWHcwVlNvVUp1alJZR2FSV2RRdVpoZnk0aXhDZWk1emNmdmN2cDg4TXR0THNBeTlubVZXSS05UzdwejY4R29xY1g1VE81N2xMVTZ5dDJR?oc=5\" target=\"_blank\">Immunization Information Systems: Policy Trends and Opportunities</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Association of State and Territorial Health Officials | ASTHO</font>",
-      "sentiment": "neutral",
-      "topics": [
-        "vaccine"
       ],
       "mentioned_names": [],
       "legislator_ids": []
@@ -1023,22 +1001,6 @@
       "legislator_ids": []
     },
     {
-      "article_id": "d9751d1785274df7c50a85deff3ae80d",
-      "title": "Bill to end vaccine mandates pits personal choice against community health - New Hampshire Public Radio",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWmxwNXAxajVPQWl0UC1ic1gzdjAxUUtXQW9oWjEtQkdmRzBGYXJqb2RxWGVXUDhJU0xBd0tSZzNXQkNWWXhkWWsxTS1lVTQ5SV9kcWhaMTJPZi1pZmlOdE1mMzBBWTEyd2U3Uk9RVmNsZFNKQkVBYW9UclBfWkoyYkQtUEpROEc5NzkyVTl5ckpPcWhMYTYwaHlZYWkyYXdYbzdBeA?oc=5",
-      "source": "New Hampshire Public Radio",
-      "date": "Thu, 05 Feb 2026 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQWmxwNXAxajVPQWl0UC1ic1gzdjAxUUtXQW9oWjEtQkdmRzBGYXJqb2RxWGVXUDhJU0xBd0tSZzNXQkNWWXhkWWsxTS1lVTQ5SV9kcWhaMTJPZi1pZmlOdE1mMzBBWTEyd2U3Uk9RVmNsZFNKQkVBYW9UclBfWkoyYkQtUEpROEc5NzkyVTl5ckpPcWhMYTYwaHlZYWkyYXdYbzdBeA?oc=5\" target=\"_blank\">Bill to end vaccine mandates pits personal choice against community health</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">New Hampshire Public Radio</font>",
-      "sentiment": "neutral",
-      "topics": [
-        "vaccine",
-        "mandate",
-        "legislation"
-      ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
       "article_id": "71f18f476fbf4eec6bf37fb3f37cfd01",
       "title": "Colorado Legislature passes bill aimed an increasing vaccine access for children - Colorado Newsline",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYUdRUHBpNUI2cXBZQlZhZmFZYWhwM1loaHQ2aFlCZG01TVh3M2JnTFJ6TXp1a3JyUk1lVEg2MVlVZEZrUVExOVNDLUI2eUtrVU5fWUNDOTE5c2U0a2NOVjJ5R0pLWVlxblhfSUZxeUNIdUI3VTFpZDk0LS1WVE9ZTXpTY0g?oc=5",
@@ -1054,15 +1016,17 @@
       "legislator_ids": []
     },
     {
-      "article_id": "b5ded76a47a3798b711b27d258152444",
-      "title": "Massive crowd expected at CT Capitol Wednesday on vaccine issue. Opponents claim ‘freedom’ at stake. - Hartford Courant",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRUJuWG9fWVBCVnFoR1QxZFRaOEE1LXV6NDB3aXYwUktDako1RHJvaEdVa192cWhiN0trQXE0YkRFdm5NRnJLUms5YTA3dFZFSFVKRk9HUGNCYzFhUnVnSTZXRmZZS2xqblA1VThwTzRUZ3llNlRIZkxSLWNjWV9Pemh5Y1VCTlBCcmljMUZBbS1ENEs3cUZjR2VtNkxEUVhIWVBiWnhkZGRuaF92TzlzRGd6T3c1MDhZZHVjTkN3UmRLcDBkaTVDTG4zT08?oc=5",
-      "source": "Hartford Courant",
-      "date": "Wed, 11 Mar 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPRUJuWG9fWVBCVnFoR1QxZFRaOEE1LXV6NDB3aXYwUktDako1RHJvaEdVa192cWhiN0trQXE0YkRFdm5NRnJLUms5YTA3dFZFSFVKRk9HUGNCYzFhUnVnSTZXRmZZS2xqblA1VThwTzRUZ3llNlRIZkxSLWNjWV9Pemh5Y1VCTlBCcmljMUZBbS1ENEs3cUZjR2VtNkxEUVhIWVBiWnhkZGRuaF92TzlzRGd6T3c1MDhZZHVjTkN3UmRLcDBkaTVDTG4zT08?oc=5\" target=\"_blank\">Massive crowd expected at CT Capitol Wednesday on vaccine issue. Opponents claim ‘freedom’ at stake.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Hartford Coura",
+      "article_id": "d9751d1785274df7c50a85deff3ae80d",
+      "title": "Bill to end vaccine mandates pits personal choice against community health - New Hampshire Public Radio",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWmxwNXAxajVPQWl0UC1ic1gzdjAxUUtXQW9oWjEtQkdmRzBGYXJqb2RxWGVXUDhJU0xBd0tSZzNXQkNWWXhkWWsxTS1lVTQ5SV9kcWhaMTJPZi1pZmlOdE1mMzBBWTEyd2U3Uk9RVmNsZFNKQkVBYW9UclBfWkoyYkQtUEpROEc5NzkyVTl5ckpPcWhMYTYwaHlZYWkyYXdYbzdBeA?oc=5",
+      "source": "New Hampshire Public Radio",
+      "date": "Thu, 05 Feb 2026 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQWmxwNXAxajVPQWl0UC1ic1gzdjAxUUtXQW9oWjEtQkdmRzBGYXJqb2RxWGVXUDhJU0xBd0tSZzNXQkNWWXhkWWsxTS1lVTQ5SV9kcWhaMTJPZi1pZmlOdE1mMzBBWTEyd2U3Uk9RVmNsZFNKQkVBYW9UclBfWkoyYkQtUEpROEc5NzkyVTl5ckpPcWhMYTYwaHlZYWkyYXdYbzdBeA?oc=5\" target=\"_blank\">Bill to end vaccine mandates pits personal choice against community health</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">New Hampshire Public Radio</font>",
       "sentiment": "neutral",
       "topics": [
-        "vaccine"
+        "vaccine",
+        "mandate",
+        "legislation"
       ],
       "mentioned_names": [],
       "legislator_ids": []
@@ -1122,6 +1086,20 @@
       "topics": [
         "vaccine",
         "legislation"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
+      "article_id": "b5ded76a47a3798b711b27d258152444",
+      "title": "Massive crowd expected at CT Capitol Wednesday on vaccine issue. Opponents claim ‘freedom’ at stake. - Hartford Courant",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRUJuWG9fWVBCVnFoR1QxZFRaOEE1LXV6NDB3aXYwUktDako1RHJvaEdVa192cWhiN0trQXE0YkRFdm5NRnJLUms5YTA3dFZFSFVKRk9HUGNCYzFhUnVnSTZXRmZZS2xqblA1VThwTzRUZ3llNlRIZkxSLWNjWV9Pemh5Y1VCTlBCcmljMUZBbS1ENEs3cUZjR2VtNkxEUVhIWVBiWnhkZGRuaF92TzlzRGd6T3c1MDhZZHVjTkN3UmRLcDBkaTVDTG4zT08?oc=5",
+      "source": "Hartford Courant",
+      "date": "Wed, 11 Mar 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPRUJuWG9fWVBCVnFoR1QxZFRaOEE1LXV6NDB3aXYwUktDako1RHJvaEdVa192cWhiN0trQXE0YkRFdm5NRnJLUms5YTA3dFZFSFVKRk9HUGNCYzFhUnVnSTZXRmZZS2xqblA1VThwTzRUZ3llNlRIZkxSLWNjWV9Pemh5Y1VCTlBCcmljMUZBbS1ENEs3cUZjR2VtNkxEUVhIWVBiWnhkZGRuaF92TzlzRGd6T3c1MDhZZHVjTkN3UmRLcDBkaTVDTG4zT08?oc=5\" target=\"_blank\">Massive crowd expected at CT Capitol Wednesday on vaccine issue. Opponents claim ‘freedom’ at stake.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Hartford Coura",
+      "sentiment": "neutral",
+      "topics": [
+        "vaccine"
       ],
       "mentioned_names": [],
       "legislator_ids": []
@@ -1498,6 +1476,22 @@
       "legislator_ids": []
     },
     {
+      "article_id": "5ff2222632a000e4fdc097aa8cb4d5ff",
+      "title": "New Hampshire Senate rejects vaccine exemption bill - Valley News",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMTUNvNV9BYXBtQXVJLWlGdlFFcU5rRGZVUTBVb2MxcGFHdG9LdHBKcmMxMnhLQ0hsV09BMVQ4aGdCUjB4OFVTaUJ2b2k3Wk5wbWRBTE12WndYd2U5Y01mVkJJb1JodmNtajB2Q2JWUXRGMkZG?oc=5",
+      "source": "Valley News",
+      "date": "Mon, 18 May 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBMTUNvNV9BYXBtQXVJLWlGdlFFcU5rRGZVUTBVb2MxcGFHdG9LdHBKcmMxMnhLQ0hsV09BMVQ4aGdCUjB4OFVTaUJ2b2k3Wk5wbWRBTE12WndYd2U5Y01mVkJJb1JodmNtajB2Q2JWUXRGMkZG?oc=5\" target=\"_blank\">New Hampshire Senate rejects vaccine exemption bill</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Valley News</font>",
+      "sentiment": "negative",
+      "topics": [
+        "vaccine",
+        "exemption",
+        "legislation"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
       "article_id": "20d6b484ffea2b1b28e723156686a32b",
       "title": "One crucial detail about anti-vaccine bills revealed in new study - Newsweek",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTmY0TUtQNThOMTZmejJTNDV3eEJudzNub1VXQkkwTExFTjVnVmtjYVNNN09aa0xfc3Qtcl9vZU1DVHA1SG1jRWc1Nk82T1BCMFNXSjRXOHR2SEFGLTF0U3EwajNLU0dNU1o5NDVSVDJOY3lpUlJ1eXZ2QTAyNEhHa3Q1SWE5RkpBRmlRWVdVdjFTbmdrTHlDSmJPYjJLZw?oc=5",
@@ -1644,6 +1638,20 @@
       "legislator_ids": []
     },
     {
+      "article_id": "276d6d43f449890b663c261bfb66830c",
+      "title": "Anti-Science Bills Are Being Considered In State Legislatures : 1A - NPR",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ1l2T3E3OFBqN0RWRkN4UFFmbXRtYzJscENENFRJbmgyNmJZNXFyMmpPaXBsNk1tdXJzcVhiZHZWX3Z4Rkg4Y2dIYXRxZ0prMHJQT3RCbTlCN1lBb3lybjFqcDRwNHNUanB1LTFhcFhhOWsyb3JjV0hCdHRZcVpWUG5BOW5hQmstcE5DMnBvRVRhLVFoSUhreGc0Nm1LZTdsYUNYejlBcndDQQ?oc=5",
+      "source": "NPR",
+      "date": "Wed, 29 Oct 2025 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ1l2T3E3OFBqN0RWRkN4UFFmbXRtYzJscENENFRJbmgyNmJZNXFyMmpPaXBsNk1tdXJzcVhiZHZWX3Z4Rkg4Y2dIYXRxZ0prMHJQT3RCbTlCN1lBb3lybjFqcDRwNHNUanB1LTFhcFhhOWsyb3JjV0hCdHRZcVpWUG5BOW5hQmstcE5DMnBvRVRhLVFoSUhreGc0Nm1LZTdsYUNYejlBcndDQQ?oc=5\" target=\"_blank\">Anti-Science Bills Are Being Considered In State Legislatures : 1A</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NPR</font>",
+      "sentiment": "negative",
+      "topics": [
+        "legislation"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
       "article_id": "6e4cc28c02ecd8dddc623e899d8b2039",
       "title": "Washington And Oregon Lawmakers Consider Ending Vaccine Exemptions - Oregon Public Broadcasting - OPB",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb2hBaUdzVmdhWGhjbjdNVXdjbkI4YjZMVnBhSHg0THA3RTk1REdHZjRFQkF2SF9JZC1qd1pxZGdwcnN4NmdmWi0wUGNYRUlrVWNQSmlVc0Q2ZDVGZzg2Y1VQb0VFUEprcjZkcmxSV2NaRG9OWU93NzRqQ1haTWRjS1ZaZXhFblZYandNQWx3?oc=5",
@@ -1654,20 +1662,6 @@
       "topics": [
         "vaccine",
         "exemption",
-        "legislation"
-      ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
-      "article_id": "276d6d43f449890b663c261bfb66830c",
-      "title": "Anti-Science Bills Are Being Considered In State Legislatures : 1A - NPR",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ1l2T3E3OFBqN0RWRkN4UFFmbXRtYzJscENENFRJbmgyNmJZNXFyMmpPaXBsNk1tdXJzcVhiZHZWX3Z4Rkg4Y2dIYXRxZ0prMHJQT3RCbTlCN1lBb3lybjFqcDRwNHNUanB1LTFhcFhhOWsyb3JjV0hCdHRZcVpWUG5BOW5hQmstcE5DMnBvRVRhLVFoSUhreGc0Nm1LZTdsYUNYejlBcndDQQ?oc=5",
-      "source": "NPR",
-      "date": "Wed, 29 Oct 2025 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ1l2T3E3OFBqN0RWRkN4UFFmbXRtYzJscENENFRJbmgyNmJZNXFyMmpPaXBsNk1tdXJzcVhiZHZWX3Z4Rkg4Y2dIYXRxZ0prMHJQT3RCbTlCN1lBb3lybjFqcDRwNHNUanB1LTFhcFhhOWsyb3JjV0hCdHRZcVpWUG5BOW5hQmstcE5DMnBvRVRhLVFoSUhreGc0Nm1LZTdsYUNYejlBcndDQQ?oc=5\" target=\"_blank\">Anti-Science Bills Are Being Considered In State Legislatures : 1A</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NPR</font>",
-      "sentiment": "negative",
-      "topics": [
         "legislation"
       ],
       "mentioned_names": [],
@@ -1861,23 +1855,6 @@
       "topics": [
         "legislation"
       ],
-      "mentioned_names": [
-        "Bill Cassidy"
-      ],
-      "legislator_ids": []
-    },
-    {
-      "article_id": "05770dc874f6b0e79a894d73a4104970",
-      "title": "Vaccines for teens without parental consent? Not this year, as bill is pulled - CalMatters",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVM3VXMDZQbGFla2I4cTN2elBJQ3dGeENBN25MdHRtUW40VmdwUXdkaXMzcHNnUFo1SXFhMXM4cXI4aEd2blE0S3dWSlVqVGpCeXRwajhDbTN3ZVVyMFJqa3B6VnBia0NS?oc=5",
-      "source": "CalMatters",
-      "date": "Thu, 01 Sep 2022 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVM3VXMDZQbGFla2I4cTN2elBJQ3dGeENBN25MdHRtUW40VmdwUXdkaXMzcHNnUFo1SXFhMXM4cXI4aEd2blE0S3dWSlVqVGpCeXRwajhDbTN3ZVVyMFJqa3B6VnBia0NS?oc=5\" target=\"_blank\">Vaccines for teens without parental consent? Not this year, as bill is pulled</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CalMatters</font>",
-      "sentiment": "neutral",
-      "topics": [
-        "vaccine",
-        "legislation"
-      ],
       "mentioned_names": [],
       "legislator_ids": []
     },
@@ -1893,6 +1870,21 @@
         "vaccine",
         "mandate",
         "education",
+        "legislation"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
+      "article_id": "05770dc874f6b0e79a894d73a4104970",
+      "title": "Vaccines for teens without parental consent? Not this year, as bill is pulled - CalMatters",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVM3VXMDZQbGFla2I4cTN2elBJQ3dGeENBN25MdHRtUW40VmdwUXdkaXMzcHNnUFo1SXFhMXM4cXI4aEd2blE0S3dWSlVqVGpCeXRwajhDbTN3ZVVyMFJqa3B6VnBia0NS?oc=5",
+      "source": "CalMatters",
+      "date": "Thu, 01 Sep 2022 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVM3VXMDZQbGFla2I4cTN2elBJQ3dGeENBN25MdHRtUW40VmdwUXdkaXMzcHNnUFo1SXFhMXM4cXI4aEd2blE0S3dWSlVqVGpCeXRwajhDbTN3ZVVyMFJqa3B6VnBia0NS?oc=5\" target=\"_blank\">Vaccines for teens without parental consent? Not this year, as bill is pulled</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CalMatters</font>",
+      "sentiment": "neutral",
+      "topics": [
+        "vaccine",
         "legislation"
       ],
       "mentioned_names": [],
@@ -2005,21 +1997,6 @@
       "legislator_ids": []
     },
     {
-      "article_id": "554f0d44466a76f9cab7313048366efd",
-      "title": "Anti-vaxxers celebrate victory in NJ as pro-vaccine bill falls apart - Ars Technica",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU0dqMEpZdER0c1pwOUR3V2p1THp4c1phSDREV3dHMjF3OEg2T2gxTjA5Q3kxRDNHeHhyVEQtcTdZRlJydzBjT2lDcTMxSkdMZ1ZIck13R1dvbTdib2xOY3NqcXJzM1FVRm9KRWp5U29mMF8tb0ZkbDBWQkltX093M0dsT21iUWhyeVdhbmVLX2FFY3Q3eUJaUkJBQy01Z1FsbjYteWVCRDNRdTA2RkE?oc=5",
-      "source": "Ars Technica",
-      "date": "Tue, 14 Jan 2020 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQU0dqMEpZdER0c1pwOUR3V2p1THp4c1phSDREV3dHMjF3OEg2T2gxTjA5Q3kxRDNHeHhyVEQtcTdZRlJydzBjT2lDcTMxSkdMZ1ZIck13R1dvbTdib2xOY3NqcXJzM1FVRm9KRWp5U29mMF8tb0ZkbDBWQkltX093M0dsT21iUWhyeVdhbmVLX2FFY3Q3eUJaUkJBQy01Z1FsbjYteWVCRDNRdTA2RkE?oc=5\" target=\"_blank\">Anti-vaxxers celebrate victory in NJ as pro-vaccine bill falls apart</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ars Technica</font>",
-      "sentiment": "neutral",
-      "topics": [
-        "vaccine",
-        "legislation"
-      ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
       "article_id": "3110efa0a1532831cf46b8c7858b37c4",
       "title": "West Virginia House rejects vaccine exemption bill, a priority for Morrisey - West Virginia Watch",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSjNxT3JSWTBISlVxUl8wQ2tSWDVPQ3ZtaHZqMW1pNXJIN2hqMmdwdmVkRXZ3QUxBalRtekZOT0FDRzBhOUthZDNBY1dFb1JnNmVibFdzbENXeEcybmtUd0RYWUJJTFhxNHljNHdyRl80Zjh0eldYSUpyOEJSSjZoZzd6Qk5NSjVBYm5VSnVqaFpBalBSdHBzVEw5RzRLV1gyeHpXUVp5eTFlenJCZElxSC1QNUIySms?oc=5",
@@ -2065,6 +2042,21 @@
       "legislator_ids": []
     },
     {
+      "article_id": "e2ec106a1e4f11cc16cfc19471f34bc9",
+      "title": "Anti-vaccine Parents Crowd Colorado Capital Rotunda in Protest of Senate Bill 20-163 - Ark Valley Voice",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTc0VzF2ZjBEOWpiUHU2bm16U0Q3XzZuMHRyUHZXa0RCN0MxdkMwbzhfTmpValFzRm5ydEw2cnBXQUFmZDRycHpoVjJOeHpKYWdaeW1LbmFNS0hzamh6ZzhaOWJWU2haSG1pQ0haSXZaZUZoRnRfVDNjZHYwMXoydVU4anNtUEZMX2t3VTNsdGdQWWdJNU94VEl6UEpTRElwMlRfTGhtZjViSXo0R09UZURn?oc=5",
+      "source": "Ark Valley Voice",
+      "date": "Thu, 05 Mar 2020 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTc0VzF2ZjBEOWpiUHU2bm16U0Q3XzZuMHRyUHZXa0RCN0MxdkMwbzhfTmpValFzRm5ydEw2cnBXQUFmZDRycHpoVjJOeHpKYWdaeW1LbmFNS0hzamh6ZzhaOWJWU2haSG1pQ0haSXZaZUZoRnRfVDNjZHYwMXoydVU4anNtUEZMX2t3VTNsdGdQWWdJNU94VEl6UEpTRElwMlRfTGhtZjViSXo0R09UZURn?oc=5\" target=\"_blank\">Anti-vaccine Parents Crowd Colorado Capital Rotunda in Protest of Senate Bill 20-163</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ark Valley Voice</font>",
+      "sentiment": "negative",
+      "topics": [
+        "vaccine",
+        "legislation"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
       "article_id": "1a5d013f2d09665ee234c92480811b34",
       "title": "Anti-vaccine ideology gains ground as lawmakers seek to erode rules for kids’ shots - Salon.com",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ240QW85bEFTY2RiY3E0TEpSWXE3THZiQWZoZjltbjd3SWtyeHRlY19UVUYyZnV1ZGJVcDdhaTJieC0yU1daQVpESjRIcFRYVkZRUkszdkd4LWZZakY5OE1FaXFMRmtsbFRWRU9FUllJMGRsR2F2QWFtbG5heDl1bWdwVGItWC1oR0laM0dGeGJfQ0JyblBzTkVuSlhkN3YtREZ3WFBpdXM0Tk5RVWF5ajI5ekJqT0hEOWpERmdnQVRhZw?oc=5",
@@ -2074,6 +2066,21 @@
       "sentiment": "negative",
       "topics": [
         "vaccine",
+        "legislation"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
+      "article_id": "c205b4755b0946152780f4e7b8a442b9",
+      "title": "Anti-Exemption MMR Bill Passes Washington State House Amid Measles Outbreak, Heads To Rules Committee - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZWw5NV92bnUzV1g1Q2t2V3EwU2V4SmFOYmNFX0JZUlZrcGhjN2tpVzNWbU9uRHpYQk45QW8xODg2bTNwR2ZhcUtEVlc4YTJVdC1sTHZFZ1hsQ3Y5SFhESWRSaDNoaFlONjZ0SkF4dWdjTjN5MFJ3UGp4M21nMkg2ZmhtQ05zTFlWQXdnbXJLRHdTcGk0YndaTHJLOXdNbzNpQ2dF?oc=5",
+      "source": "Newsweek",
+      "date": "Sat, 16 Feb 2019 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOZWw5NV92bnUzV1g1Q2t2V3EwU2V4SmFOYmNFX0JZUlZrcGhjN2tpVzNWbU9uRHpYQk45QW8xODg2bTNwR2ZhcUtEVlc4YTJVdC1sTHZFZ1hsQ3Y5SFhESWRSaDNoaFlONjZ0SkF4dWdjTjN5MFJ3UGp4M21nMkg2ZmhtQ05zTFlWQXdnbXJLRHdTcGk0YndaTHJLOXdNbzNpQ2dF?oc=5\" target=\"_blank\">Anti-Exemption MMR Bill Passes Washington State House Amid Measles Outbreak, Heads To Rules Committee</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Newsweek</font>",
+      "sentiment": "neutral",
+      "topics": [
+        "exemption",
         "legislation"
       ],
       "mentioned_names": [],
@@ -2102,21 +2109,6 @@
       "topics": [
         "vaccine",
         "public health",
-        "legislation"
-      ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
-      "article_id": "c205b4755b0946152780f4e7b8a442b9",
-      "title": "Anti-Exemption MMR Bill Passes Washington State House Amid Measles Outbreak, Heads To Rules Committee - Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZWw5NV92bnUzV1g1Q2t2V3EwU2V4SmFOYmNFX0JZUlZrcGhjN2tpVzNWbU9uRHpYQk45QW8xODg2bTNwR2ZhcUtEVlc4YTJVdC1sTHZFZ1hsQ3Y5SFhESWRSaDNoaFlONjZ0SkF4dWdjTjN5MFJ3UGp4M21nMkg2ZmhtQ05zTFlWQXdnbXJLRHdTcGk0YndaTHJLOXdNbzNpQ2dF?oc=5",
-      "source": "Newsweek",
-      "date": "Sat, 16 Feb 2019 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOZWw5NV92bnUzV1g1Q2t2V3EwU2V4SmFOYmNFX0JZUlZrcGhjN2tpVzNWbU9uRHpYQk45QW8xODg2bTNwR2ZhcUtEVlc4YTJVdC1sTHZFZ1hsQ3Y5SFhESWRSaDNoaFlONjZ0SkF4dWdjTjN5MFJ3UGp4M21nMkg2ZmhtQ05zTFlWQXdnbXJLRHdTcGk0YndaTHJLOXdNbzNpQ2dF?oc=5\" target=\"_blank\">Anti-Exemption MMR Bill Passes Washington State House Amid Measles Outbreak, Heads To Rules Committee</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Newsweek</font>",
-      "sentiment": "neutral",
-      "topics": [
-        "exemption",
         "legislation"
       ],
       "mentioned_names": [],
@@ -2277,18 +2269,6 @@
       "legislator_ids": []
     },
     {
-      "article_id": "18f87cd93ef957419276a5f19b97d42d",
-      "title": "Anti-vaxxers face backlash as measles cases surge - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWEVPbWtfcGM2Y3JlQXlGcHBkQldvWWV2R2Q0bUVtQXA5eXptQWR2LWZLTV9xMzhvdTI3TjctZ2VodFp5SU10Vm16aVhfQVBkT21TRTNSNm5XMUMyS2lkbUVkbXJmQnZrVDdDRHZFUEo4WjBDMjZpWFN1TzlEMnhMUWZXQU9TeTdyT0QwTG83ajF4UHJTcE5ZaWhnUmNBSnVBbS12a3dRdHdFcDNpYi14RGEzOVNZLU9rSjdOQm82ZTdwOXAxYXFLdWdIemZLR1dHTHc5S2Z6RjdFa0xodmY4NXJmQm1hdUJyeWhnWnFuN21jd1FKSVE?oc=5",
-      "source": "The Washington Post",
-      "date": "Mon, 25 Feb 2019 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWEVPbWtfcGM2Y3JlQXlGcHBkQldvWWV2R2Q0bUVtQXA5eXptQWR2LWZLTV9xMzhvdTI3TjctZ2VodFp5SU10Vm16aVhfQVBkT21TRTNSNm5XMUMyS2lkbUVkbXJmQnZrVDdDRHZFUEo4WjBDMjZpWFN1TzlEMnhMUWZXQU9TeTdyT0QwTG83ajF4UHJTcE5ZaWhnUmNBSnVBbS12a3dRdHdFcDNpYi14RGEzOVNZLU9rSjdOQm82ZTdwOXAxYXFLdWdIemZLR1dHTHc5S2Z6RjdFa0xodmY4NXJmQm1hdUJyeWhnWnFuN21jd1FKSVE?oc=5\" target=\"_blank\">Anti-vaxxers face backlash as measles cases surge</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Washi",
-      "sentiment": "neutral",
-      "topics": [],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
       "article_id": "811b3cc8d9065c1e852c941a0be9e9d7",
       "title": "California limits vaccine medical exemptions as protests disrupt Legislature - San Francisco Chronicle",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM0RoN0t5Mmt2ZV8tbGw2amhRRUxXQ25CWWp1Wlo3OUVOSFlYWjE3eU1feTJKbWZsdmdzNUNnblBiOXJzNTdzNV9aTjM5Zzd6M0Y5WlRQNkdFOTE5ZEZ0MEJuNUJRRkVBNHdaWkM3bzVScEpYU2R4T2NLTDFvRHctMVF4eVJoTDRxem9FbEM0X0RwVEltbGI2S0Z4Qnd0OV9NbnB2SXlFR1I?oc=5",
@@ -2300,6 +2280,18 @@
         "vaccine",
         "exemption"
       ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
+      "article_id": "18f87cd93ef957419276a5f19b97d42d",
+      "title": "Anti-vaxxers face backlash as measles cases surge - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWEVPbWtfcGM2Y3JlQXlGcHBkQldvWWV2R2Q0bUVtQXA5eXptQWR2LWZLTV9xMzhvdTI3TjctZ2VodFp5SU10Vm16aVhfQVBkT21TRTNSNm5XMUMyS2lkbUVkbXJmQnZrVDdDRHZFUEo4WjBDMjZpWFN1TzlEMnhMUWZXQU9TeTdyT0QwTG83ajF4UHJTcE5ZaWhnUmNBSnVBbS12a3dRdHdFcDNpYi14RGEzOVNZLU9rSjdOQm82ZTdwOXAxYXFLdWdIemZLR1dHTHc5S2Z6RjdFa0xodmY4NXJmQm1hdUJyeWhnWnFuN21jd1FKSVE?oc=5",
+      "source": "The Washington Post",
+      "date": "Mon, 25 Feb 2019 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWEVPbWtfcGM2Y3JlQXlGcHBkQldvWWV2R2Q0bUVtQXA5eXptQWR2LWZLTV9xMzhvdTI3TjctZ2VodFp5SU10Vm16aVhfQVBkT21TRTNSNm5XMUMyS2lkbUVkbXJmQnZrVDdDRHZFUEo4WjBDMjZpWFN1TzlEMnhMUWZXQU9TeTdyT0QwTG83ajF4UHJTcE5ZaWhnUmNBSnVBbS12a3dRdHdFcDNpYi14RGEzOVNZLU9rSjdOQm82ZTdwOXAxYXFLdWdIemZLR1dHTHc5S2Z6RjdFa0xodmY4NXJmQm1hdUJyeWhnWnFuN21jd1FKSVE?oc=5\" target=\"_blank\">Anti-vaxxers face backlash as measles cases surge</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Washi",
+      "sentiment": "neutral",
+      "topics": [],
       "mentioned_names": [],
       "legislator_ids": []
     },
@@ -2409,21 +2401,6 @@
       "legislator_ids": []
     },
     {
-      "article_id": "e2ec106a1e4f11cc16cfc19471f34bc9",
-      "title": "Anti-vaccine Parents Crowd Colorado Capital Rotunda in Protest of Senate Bill 20-163 - Ark Valley Voice",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTc0VzF2ZjBEOWpiUHU2bm16U0Q3XzZuMHRyUHZXa0RCN0MxdkMwbzhfTmpValFzRm5ydEw2cnBXQUFmZDRycHpoVjJOeHpKYWdaeW1LbmFNS0hzamh6ZzhaOWJWU2haSG1pQ0haSXZaZUZoRnRfVDNjZHYwMXoydVU4anNtUEZMX2t3VTNsdGdQWWdJNU94VEl6UEpTRElwMlRfTGhtZjViSXo0R09UZURn?oc=5",
-      "source": "Ark Valley Voice",
-      "date": "Thu, 05 Mar 2020 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTc0VzF2ZjBEOWpiUHU2bm16U0Q3XzZuMHRyUHZXa0RCN0MxdkMwbzhfTmpValFzRm5ydEw2cnBXQUFmZDRycHpoVjJOeHpKYWdaeW1LbmFNS0hzamh6ZzhaOWJWU2haSG1pQ0haSXZaZUZoRnRfVDNjZHYwMXoydVU4anNtUEZMX2t3VTNsdGdQWWdJNU94VEl6UEpTRElwMlRfTGhtZjViSXo0R09UZURn?oc=5\" target=\"_blank\">Anti-vaccine Parents Crowd Colorado Capital Rotunda in Protest of Senate Bill 20-163</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ark Valley Voice</font>",
-      "sentiment": "negative",
-      "topics": [
-        "vaccine",
-        "legislation"
-      ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
       "article_id": "735ca9d576b3f47cc14a635fb966a893",
       "title": "Those harming Ohioans’ safety through anti-vaccine votes don’t deserve to stay in office: Beth Liston - Cleveland.com",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVmVHUlJhZ3pkOXBiX2NDT1ZDMy1WWGI5V1RUMGxpa3JZTnVJenRybFFZSUJBSHJ1Qy1XZENlRVZ1Q2xjUGEzTXA5aVBfSkF2bHBaaldDejFLa3F3WGlHeGd6Uy1JeURqSGFsZGNBc0FFQ1RiY01iY05hb0xYTWEzS0xXbG5YVlMtRDJ2VWN0cVVkU1lGTUZhUy1qSTVYOC03Y3haa180OV8waXFaWC1TaEpfdVNlZzZXc3hZOVM4TVBlakg1TVN4cWZqRkdXTWE3LUdERXpSaE5RdkJIM3c?oc=5",
@@ -2433,23 +2410,6 @@
       "sentiment": "negative",
       "topics": [
         "vaccine"
-      ],
-      "mentioned_names": [
-        "Beth Liston"
-      ],
-      "legislator_ids": []
-    },
-    {
-      "article_id": "5a277bd51fcf82e74fa16aa1d054d59e",
-      "title": "Anti-Vaccine Activists Take Offense at Texas Rep’s Tweet About Playboy Bunnies - The Texas Tribune",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeXJINjRjcFJOSHVWMHhuSm9oVkpIbmRlX0s1RnhuYU5xWnJLNG5DQ3M3NlJyVjB1U2RHZmFCYkRCc1luSDVzZjVxZm1Pd2Q3aDZ2ekJvX0pkRmFzZVItdDlkVzhhSl9EcUUwa1kwS081c2RyYklUWDZ4QjNQZEtyZzB0a3JleVFaSkdCbERzZy1nTjlqbkE?oc=5",
-      "source": "The Texas Tribune",
-      "date": "Fri, 09 Sep 2016 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNeXJINjRjcFJOSHVWMHhuSm9oVkpIbmRlX0s1RnhuYU5xWnJLNG5DQ3M3NlJyVjB1U2RHZmFCYkRCc1luSDVzZjVxZm1Pd2Q3aDZ2ekJvX0pkRmFzZVItdDlkVzhhSl9EcUUwa1kwS081c2RyYklUWDZ4QjNQZEtyZzB0a3JleVFaSkdCbERzZy1nTjlqbkE?oc=5\" target=\"_blank\">Anti-Vaccine Activists Take Offense at Texas Rep’s Tweet About Playboy Bunnies</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Texas Tribune</font>",
-      "sentiment": "negative",
-      "topics": [
-        "vaccine",
-        "legislation"
       ],
       "mentioned_names": [],
       "legislator_ids": []
@@ -2481,6 +2441,21 @@
       "legislator_ids": []
     },
     {
+      "article_id": "5a277bd51fcf82e74fa16aa1d054d59e",
+      "title": "Anti-Vaccine Activists Take Offense at Texas Rep’s Tweet About Playboy Bunnies - The Texas Tribune",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeXJINjRjcFJOSHVWMHhuSm9oVkpIbmRlX0s1RnhuYU5xWnJLNG5DQ3M3NlJyVjB1U2RHZmFCYkRCc1luSDVzZjVxZm1Pd2Q3aDZ2ekJvX0pkRmFzZVItdDlkVzhhSl9EcUUwa1kwS081c2RyYklUWDZ4QjNQZEtyZzB0a3JleVFaSkdCbERzZy1nTjlqbkE?oc=5",
+      "source": "The Texas Tribune",
+      "date": "Fri, 09 Sep 2016 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNeXJINjRjcFJOSHVWMHhuSm9oVkpIbmRlX0s1RnhuYU5xWnJLNG5DQ3M3NlJyVjB1U2RHZmFCYkRCc1luSDVzZjVxZm1Pd2Q3aDZ2ekJvX0pkRmFzZVItdDlkVzhhSl9EcUUwa1kwS081c2RyYklUWDZ4QjNQZEtyZzB0a3JleVFaSkdCbERzZy1nTjlqbkE?oc=5\" target=\"_blank\">Anti-Vaccine Activists Take Offense at Texas Rep’s Tweet About Playboy Bunnies</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Texas Tribune</font>",
+      "sentiment": "negative",
+      "topics": [
+        "vaccine",
+        "legislation"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
       "article_id": "f1fc2401bc8c66c71006526962bbd6a2",
       "title": "California kids 12 and older could receive COVID-19 vaccine without parent’s OK - Los Angeles Times",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR1pWTTlFLTExY0Y3M1ZmZFo5OTJqN3VlRldsQ3VDSGdqOXRNSnJ0MVVuMlZyM1VOazhEMEdldm9nSlBnbWFsR0tNYzZKeWJNMi0wRFlnaGdybFNpelJibHA1MmNvVlFuSUZoU2x4ODZkUDMxUnl0b2ZvSXd6bXN4RFFSLVhGeWJabm03WFJqZXpRSnNvUzVsOG50blhUb0IyZXI3RlM4MDFUcGNjazN6d3Q5VUdBSG1FZkJ3V0s5N1MzM3J6dzg4bVZ3?oc=5",
@@ -2490,6 +2465,21 @@
       "sentiment": "neutral",
       "topics": [
         "vaccine"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
+      "article_id": "554f0d44466a76f9cab7313048366efd",
+      "title": "Anti-vaxxers celebrate victory in NJ as pro-vaccine bill falls apart - Ars Technica",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU0dqMEpZdER0c1pwOUR3V2p1THp4c1phSDREV3dHMjF3OEg2T2gxTjA5Q3kxRDNHeHhyVEQtcTdZRlJydzBjT2lDcTMxSkdMZ1ZIck13R1dvbTdib2xOY3NqcXJzM1FVRm9KRWp5U29mMF8tb0ZkbDBWQkltX093M0dsT21iUWhyeVdhbmVLX2FFY3Q3eUJaUkJBQy01Z1FsbjYteWVCRDNRdTA2RkE?oc=5",
+      "source": "Ars Technica",
+      "date": "Tue, 14 Jan 2020 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQU0dqMEpZdER0c1pwOUR3V2p1THp4c1phSDREV3dHMjF3OEg2T2gxTjA5Q3kxRDNHeHhyVEQtcTdZRlJydzBjT2lDcTMxSkdMZ1ZIck13R1dvbTdib2xOY3NqcXJzM1FVRm9KRWp5U29mMF8tb0ZkbDBWQkltX093M0dsT21iUWhyeVdhbmVLX2FFY3Q3eUJaUkJBQy01Z1FsbjYteWVCRDNRdTA2RkE?oc=5\" target=\"_blank\">Anti-vaxxers celebrate victory in NJ as pro-vaccine bill falls apart</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ars Technica</font>",
+      "sentiment": "neutral",
+      "topics": [
+        "vaccine",
+        "legislation"
       ],
       "mentioned_names": [],
       "legislator_ids": []
@@ -2675,20 +2665,6 @@
       "legislator_ids": []
     },
     {
-      "article_id": "082b60d4be6de777ee2906c6676e499c",
-      "title": "Jessica Biel's Vaccine Lobbying Draws Ire From California Legislators - The Hollywood Reporter",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM1Y2VkdrRGVmNVRkQ2pPemM5SW1DMHduWDJoY0VQSE04XzBRaGd4VGFPRmRkTEl0QWJ1algwZ0tZTlI0ZEstdkkwckR5NFl4dHVhdnJ0WDh5Q21TQndyUVJLaFlOMGh5dnNOTngtTk8zdEV0SmtyLVdkRWVsT0dSQUE5TjVNTl80aFpWRzI1aHRua083OTMxNWVOWkt2eUVkWG9OUjUtYnVqbS1tOTY3WC1zTkpwZ2VHNHB5MzBHS2FDUQ?oc=5",
-      "source": "The Hollywood Reporter",
-      "date": "Thu, 13 Jun 2019 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM1Y2VkdrRGVmNVRkQ2pPemM5SW1DMHduWDJoY0VQSE04XzBRaGd4VGFPRmRkTEl0QWJ1algwZ0tZTlI0ZEstdkkwckR5NFl4dHVhdnJ0WDh5Q21TQndyUVJLaFlOMGh5dnNOTngtTk8zdEV0SmtyLVdkRWVsT0dSQUE5TjVNTl80aFpWRzI1aHRua083OTMxNWVOWkt2eUVkWG9OUjUtYnVqbS1tOTY3WC1zTkpwZ2VHNHB5MzBHS2FDUQ?oc=5\" target=\"_blank\">Jessica Biel's Vaccine Lobbying Draws Ire From California Legislators</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hollywood Reporter</font>",
-      "sentiment": "neutral",
-      "topics": [
-        "vaccine"
-      ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
       "article_id": "32663ee9bcaed4bdf21a6a284838065a",
       "title": "Is Jessica Biel Really an Anti-Vaxxer? - Newsweek",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYjJBX3pLbkZfRlBpMk9YU2dsQ2dWX0VZZmE3U1A4MnhTRTBOYTFVNm1OUlJORkppM2wyT0JMdHBqMHdMdzN3Z0VmeFFlUy1sd1J1ZXFWbW5XWXNScHNyVmU4XzdXNDV1eGhlaEFOVEVCd203clZNWF9VRzhhcFEteHlhZExzQkJmbmFqSEc5ZFB1d09vRzhhVnVwUE9YS3JTaXFuSWxuZWR5dkN2eDV4RVN3SnBqQU0wbUltOGg1WUNuSUJX?oc=5",
@@ -2806,6 +2782,20 @@
       "legislator_ids": []
     },
     {
+      "article_id": "24047e2e889ee391f8419cf0620b83d4",
+      "title": "Jessica Biel Lobbies Lawmakers With Anti-Vaxx Activist - The Daily Beast",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYW1MWlFyMVZ4NUR2M2RZUDFac0xjTTdMN3RicVFaWlJOeDNaei1Xb25NTnpxUGtQSm5sUmFRRE5NemJUVFMzbGVUeF9qeUtaRnpHbFVFZE9uNVdER05mNHdZNVBnVE92SlZRM0xHbkVNdlVuenBlSktpazZ6akZDbkstS3hZWGxEOFZHV2J5WVo3bV9uR29nV1BRanN1b3RzeHhyYjVldjR1bzJZQzlzY3l6MGRCYjRsYko0TzJNX2psRjgzZXJpUUVKeUhKd2YtTjlZ?oc=5",
+      "source": "The Daily Beast",
+      "date": "Wed, 12 Jun 2019 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYW1MWlFyMVZ4NUR2M2RZUDFac0xjTTdMN3RicVFaWlJOeDNaei1Xb25NTnpxUGtQSm5sUmFRRE5NemJUVFMzbGVUeF9qeUtaRnpHbFVFZE9uNVdER05mNHdZNVBnVE92SlZRM0xHbkVNdlVuenBlSktpazZ6akZDbkstS3hZWGxEOFZHV2J5WVo3bV9uR29nV1BRanN1b3RzeHhyYjVldjR1bzJZQzlzY3l6MGRCYjRsYko0TzJNX2psRjgzZXJpUUVKeUhKd2YtTjlZ?oc=5\" target=\"_blank\">Jessica Biel Lobbies Lawmakers With Anti-Vaxx Activist</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Daily Beast</font>",
+      "sentiment": "neutral",
+      "topics": [
+        "legislation"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
       "article_id": "3706e9f094ba43fb0f9c7bb48079591c",
       "title": "Ohio GOP lawmakers want to end rule excluding students not vaccinated against measles - Ohio Capital Journal",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcHlkQW5mcE44VWhHQ2I2NHlGWXlEcDllRk5XekhlcV9CdjBZRk5IQ1ZfVHJiT2pJR2RUY3I2S0ZoMGNFS1JQOHR6TkZ0d29WekxnR0c3M1ljdG5YT1FwT01RSGpCQkpKNEhrLU45RjJTM0dRMGVDQzh4amRLenowUS1pWlp0alZwTEtfZUxhVkFJbXYyZm43RUp0cVlZNUN5bEpJQTVZWjV1ZVB5NUE4aURUYVo2TG1uTGtZX1JVNHRldUpaQnV4TkpnZ3A1ZGdVZEpnMVp2eUR6aERmbk9mZ3FRN0N2WUNYQzBXTjZ3?oc=5",
@@ -2830,9 +2820,7 @@
       "topics": [
         "public health"
       ],
-      "mentioned_names": [
-        "Patty Murray"
-      ],
+      "mentioned_names": [],
       "legislator_ids": []
     },
     {
@@ -2981,6 +2969,20 @@
       "legislator_ids": []
     },
     {
+      "article_id": "7245eeeff86ad2116c1b8e06e0f55e9d",
+      "title": "Public health advocates express concern about nominee to lead the FDA - CIDRAP",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRmhULXByeVZkMENxbHhpV1lnVWlKZE1nQ0d3RUcydzdqQzhfNzF6a0F3Slo5blFaX1RXV1RyQlIyMHV5aTZ3Z0JRN0RkSi1XNXIwbm5kTTVtWnR4aWNNbGRjQUJmbFpOclFjQ0sxWXhxV3Z2Q1JaNms3aTJaazM4Vms0VzBnc2hqZnRMSFlreUpBN2Z2VXFGSUZuNTJPTUhyQ0I4UFNOYmRLUi1Q?oc=5",
+      "source": "CIDRAP",
+      "date": "Fri, 25 Sep 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNRmhULXByeVZkMENxbHhpV1lnVWlKZE1nQ0d3RUcydzdqQzhfNzF6a0F3Slo5blFaX1RXV1RyQlIyMHV5aTZ3Z0JRN0RkSi1XNXIwbm5kTTVtWnR4aWNNbGRjQUJmbFpOclFjQ0sxWXhxV3Z2Q1JaNms3aTJaazM4Vms0VzBnc2hqZnRMSFlreUpBN2Z2VXFGSUZuNTJPTUhyQ0I4UFNOYmRLUi1Q?oc=5\" target=\"_blank\">Public health advocates express concern about nominee to lead the FDA</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CIDRAP</font>",
+      "sentiment": "neutral",
+      "topics": [
+        "public health"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
       "article_id": "66edf90ff470292d6d7a7fbf00cd7e7f",
       "title": "Chairman Cassidy Delivers Remarks During Confirmation Hearing on Nominations for HHS, CDC - Senate Committee on Health, Education, Labor and Pensions (.gov)",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYWptbXpkQWt1aEgzME9kNGhXa0RENjZTWXB2ZE5sdVp0Z1hPXzdpWldMNzgzRmxPSTBPWVQ3Z09JNl9HMGdxNTI5RG5CSUJQWnRJZkloLXpWNldRSklwZzlZU1JvblJOZnpaRlV0WDVQbl8xNEttN0twQTFtc2V4YktsWTUyXzNNNF9NdXQ4T09NRXZlQVA3VzZJemdEVnI0NWFVRUJQYWIwSTFlMVQ4SmJDNjFIUFNNTWZwZDBOR2FHU2gtNWRUam1jbVY5cmJJ?oc=5",
@@ -2991,20 +2993,6 @@
       "topics": [
         "public health",
         "education"
-      ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
-      "article_id": "7245eeeff86ad2116c1b8e06e0f55e9d",
-      "title": "Public health advocates express concern about nominee to lead the FDA - CIDRAP",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRmhULXByeVZkMENxbHhpV1lnVWlKZE1nQ0d3RUcydzdqQzhfNzF6a0F3Slo5blFaX1RXV1RyQlIyMHV5aTZ3Z0JRN0RkSi1XNXIwbm5kTTVtWnR4aWNNbGRjQUJmbFpOclFjQ0sxWXhxV3Z2Q1JaNms3aTJaazM4Vms0VzBnc2hqZnRMSFlreUpBN2Z2VXFGSUZuNTJPTUhyQ0I4UFNOYmRLUi1Q?oc=5",
-      "source": "CIDRAP",
-      "date": "Fri, 25 Sep 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNRmhULXByeVZkMENxbHhpV1lnVWlKZE1nQ0d3RUcydzdqQzhfNzF6a0F3Slo5blFaX1RXV1RyQlIyMHV5aTZ3Z0JRN0RkSi1XNXIwbm5kTTVtWnR4aWNNbGRjQUJmbFpOclFjQ0sxWXhxV3Z2Q1JaNms3aTJaazM4Vms0VzBnc2hqZnRMSFlreUpBN2Z2VXFGSUZuNTJPTUhyQ0I4UFNOYmRLUi1Q?oc=5\" target=\"_blank\">Public health advocates express concern about nominee to lead the FDA</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CIDRAP</font>",
-      "sentiment": "neutral",
-      "topics": [
-        "public health"
       ],
       "mentioned_names": [],
       "legislator_ids": []
@@ -3061,9 +3049,7 @@
       "topics": [
         "public health"
       ],
-      "mentioned_names": [
-        "Erica Schwartz"
-      ],
+      "mentioned_names": [],
       "legislator_ids": []
     },
     {
@@ -3077,9 +3063,7 @@
       "topics": [
         "public health"
       ],
-      "mentioned_names": [
-        "Erica Schwartz"
-      ],
+      "mentioned_names": [],
       "legislator_ids": []
     },
     {
@@ -3105,9 +3089,7 @@
       "topics": [
         "public health"
       ],
-      "mentioned_names": [
-        "Erica Schwartz"
-      ],
+      "mentioned_names": [],
       "legislator_ids": []
     },
     {
@@ -3123,18 +3105,6 @@
       "legislator_ids": []
     },
     {
-      "article_id": "b98cf0185bf3d4e4684e6781505ff050",
-      "title": "Senate HELP panel to holds hearing on HHS deputy, surgeon general, mental health nominees - WRGB",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdktHVERPVlNDYVpmVVpDSU5nc0ltUnZ6WVNfOFRxekxPV01tc2RSWmpVSFFxdGNiTzJOWVNiMHd0UmYtVlhCTVNCQjZyUUV1MEZXbTVkanJHVEk2WGJlNlUzS3Fva0hxeHBJdmMxWkFremJ5UjI2MG1UUGRIYU1pX3gxV1RiMkpkZkViMEM4THh6aEVKeU9CUVNYTDJscF8zYWsxZVZQN1pUUW9jS0F1UG5qMld6aEFKSlJ2V2tQUktpN1ZMNGc?oc=5",
-      "source": "WRGB",
-      "date": "Wed, 16 Sep 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOdktHVERPVlNDYVpmVVpDSU5nc0ltUnZ6WVNfOFRxekxPV01tc2RSWmpVSFFxdGNiTzJOWVNiMHd0UmYtVlhCTVNCQjZyUUV1MEZXbTVkanJHVEk2WGJlNlUzS3Fva0hxeHBJdmMxWkFremJ5UjI2MG1UUGRIYU1pX3gxV1RiMkpkZkViMEM4THh6aEVKeU9CUVNYTDJscF8zYWsxZVZQN1pUUW9jS0F1UG5qMld6aEFKSlJ2V2tQUktpN1ZMNGc?oc=5\" target=\"_blank\">Senate HELP panel to holds hearing on HHS deputy, surgeon general, mental health nominees</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WRGB</font>",
-      "sentiment": "neutral",
-      "topics": [],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
       "article_id": "0c72d83aa82a2018bdc4c643fce739d4",
       "title": "WATCH: Erica Schwartz testifies in confirmation hearing for CDC director - PBS",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVkJod0hUM0t1NlFzWl9WT0ZiamxvOEdubERGcno5cmJVSVhQNjVMbDFtaWJUYWJnMjdxbXFpTnB3QnNPWWstQUdibTlnR1RfeEFzME1SR2FBSlN2ZFAwQS1ISTRxeklOMV9ONmhVX2ZscFF4b194MlFPZGo2dmh1bjNmYlozTE1PN0hDYmh1TmQ3Vk1qd1l0RF94WmNOUE1EeVlJbkhiNHZ1d2pxRHc?oc=5",
@@ -3144,22 +3114,6 @@
       "sentiment": "neutral",
       "topics": [
         "public health"
-      ],
-      "mentioned_names": [
-        "Erica Schwartz"
-      ],
-      "legislator_ids": []
-    },
-    {
-      "article_id": "d41ed03a4a1d967d8883c8a5b1a718ac",
-      "title": "Trump's Surgeon General Pick Grilled Over Vaccine Stance - MedPage Today",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BTUpITVRLV3hpcm9JckJRbWxnQWl1Q0puSWk1Tmt2N2VydW1JQTdXdklNbG5QNlIwWnVBdmJXbWkxaE1vemdRX0lTNXpmNlZIZmFxcXVqV0t4MlgzSThaVXZYOGwtTFpaR2lBNEV4MDV3cmhMYU15bw?oc=5",
-      "source": "MedPage Today",
-      "date": "Wed, 16 Sep 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1BTUpITVRLV3hpcm9JckJRbWxnQWl1Q0puSWk1Tmt2N2VydW1JQTdXdklNbG5QNlIwWnVBdmJXbWkxaE1vemdRX0lTNXpmNlZIZmFxcXVqV0t4MlgzSThaVXZYOGwtTFpaR2lBNEV4MDV3cmhMYU15bw?oc=5\" target=\"_blank\">Trump's Surgeon General Pick Grilled Over Vaccine Stance</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MedPage Today</font>",
-      "sentiment": "neutral",
-      "topics": [
-        "vaccine"
       ],
       "mentioned_names": [],
       "legislator_ids": []
@@ -3213,20 +3167,6 @@
       "topics": [
         "public health"
       ],
-      "mentioned_names": [
-        "Erica Schwartz"
-      ],
-      "legislator_ids": []
-    },
-    {
-      "article_id": "25a9468f2498d30aabf5d7151f1f1288",
-      "title": "Senators question Trump's picks for top health positions, including surgeon general - NPR",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT3BIaElhZ0FkWDhzUkEzcnVuTkQ0a2xpX3duSHRnYUU5elRWeEtGZ1hDWS1uNEk0ZTRHUGhXX045dm45a2dBS09KelRabm9DYlZWem5ueDlaUEVWYnJBQU1KOHFsT1BSei1nbVg0ZWg4eXY2dmsyTUNjSlFoOGtOWVhQRXRrdEtRd2p6Q3BzYlpVUDdPcnc?oc=5",
-      "source": "NPR",
-      "date": "Wed, 16 Sep 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQT3BIaElhZ0FkWDhzUkEzcnVuTkQ0a2xpX3duSHRnYUU5elRWeEtGZ1hDWS1uNEk0ZTRHUGhXX045dm45a2dBS09KelRabm9DYlZWem5ueDlaUEVWYnJBQU1KOHFsT1BSei1nbVg0ZWg4eXY2dmsyTUNjSlFoOGtOWVhQRXRrdEtRd2p6Q3BzYlpVUDdPcnc?oc=5\" target=\"_blank\">Senators question Trump's picks for top health positions, including surgeon general</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NPR</font>",
-      "sentiment": "neutral",
-      "topics": [],
       "mentioned_names": [],
       "legislator_ids": []
     },
@@ -3270,9 +3210,7 @@
         "public health",
         "legislation"
       ],
-      "mentioned_names": [
-        "Erica Schwartz"
-      ],
+      "mentioned_names": [],
       "legislator_ids": []
     },
     {
@@ -3313,9 +3251,7 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE9zSkotZHlaZVR4MzROcFFhM1dEQnBuUXpteG16NkFkT1cxRktndjRfUkNfek9yMThSWjZ4V090RkpZQUhlcnBzVThMdlFUclhfalI5OFd4VUJZWXQ4bjhHR3pqcG1XZ1pOU09hTEFSV2ZtOFU?oc=5\" target=\"_blank\">Senate Confirms Dr. Erica Schwartz as C.D.C. Director</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
       "sentiment": "neutral",
       "topics": [],
-      "mentioned_names": [
-        "Erica Schwartz"
-      ],
+      "mentioned_names": [],
       "legislator_ids": []
     },
     {
@@ -3341,9 +3277,7 @@
       "topics": [
         "public health"
       ],
-      "mentioned_names": [
-        "Erica Schwartz"
-      ],
+      "mentioned_names": [],
       "legislator_ids": []
     },
     {
@@ -3373,9 +3307,7 @@
         "vaccine",
         "public health"
       ],
-      "mentioned_names": [
-        "Erica Schwartz"
-      ],
+      "mentioned_names": [],
       "legislator_ids": []
     },
     {
@@ -3445,9 +3377,7 @@
         "public health",
         "legislation"
       ],
-      "mentioned_names": [
-        "Bill Cassidy"
-      ],
+      "mentioned_names": [],
       "legislator_ids": []
     },
     {
@@ -3457,6 +3387,20 @@
       "source": "STAT",
       "date": "Wed, 15 Jul 2026 07:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQbDVFakJBRmk0a3FSUkYtRWIzbHpxRHo4Mk1OdWpyZDI3TzJncmFKM1dMdW9QaWl6d0d3UXduamFuSC1RX1NaRmJJYXVrQXFFZElaMnAxS1hBWWNxSFRjdG9tWXM4Y1JURDJCNXo0TkRBSFh5MzZOanZDZC1jbDBia1JSeWt2UF91ajhJbGo0YXh3ejlxNGV5TXB3bw?oc=5\" target=\"_blank\">At key hearing, Kennedy’s ouster of former CDC director looms over nominee to replace her</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">STAT</font>",
+      "sentiment": "neutral",
+      "topics": [
+        "public health"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
+      "article_id": "c1cc97c514022d4993e6a9209e002dab",
+      "title": "Trump Nominees Leave HELP Committee Wanting and Alarmed: Public Health Project Newsletter - Protect Our Care",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVVVHZGVMUTUxRXV6VnJVb0dHTzMtWmg4RWVqX0NJZUQ1ZlFqVDFaYjVfdWE0TmVBdzdzM0VWTUx0Z3pLaVhoUW5RMlk1cTcxenpJSGc4YlBfc2Q0LTF6aUp6b0dRTnllVXd2dW5Tb2RqdzJ1U0FUYWtJMnBXTldfS3dJTWVZMDU4cF9zbl9TMDBoR0FXSzVYUUN5djlMamxzMVdtVk9LakxCY2FXdVVrdFluUjl1OUNQVUdhNA?oc=5",
+      "source": "Protect Our Care",
+      "date": "Fri, 17 Jul 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPVVVHZGVMUTUxRXV6VnJVb0dHTzMtWmg4RWVqX0NJZUQ1ZlFqVDFaYjVfdWE0TmVBdzdzM0VWTUx0Z3pLaVhoUW5RMlk1cTcxenpJSGc4YlBfc2Q0LTF6aUp6b0dRTnllVXd2dW5Tb2RqdzJ1U0FUYWtJMnBXTldfS3dJTWVZMDU4cF9zbl9TMDBoR0FXSzVYUUN5djlMamxzMVdtVk9LakxCY2FXdVVrdFluUjl1OUNQVUdhNA?oc=5\" target=\"_blank\">Trump Nominees Leave HELP Committee Wanting and Alarmed: Public Health Project Newsletter</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Protect Our Care</font>",
       "sentiment": "neutral",
       "topics": [
         "public health"
@@ -3480,34 +3424,18 @@
       "legislator_ids": []
     },
     {
-      "article_id": "c1cc97c514022d4993e6a9209e002dab",
-      "title": "Trump Nominees Leave HELP Committee Wanting and Alarmed: Public Health Project Newsletter - Protect Our Care",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVVVHZGVMUTUxRXV6VnJVb0dHTzMtWmg4RWVqX0NJZUQ1ZlFqVDFaYjVfdWE0TmVBdzdzM0VWTUx0Z3pLaVhoUW5RMlk1cTcxenpJSGc4YlBfc2Q0LTF6aUp6b0dRTnllVXd2dW5Tb2RqdzJ1U0FUYWtJMnBXTldfS3dJTWVZMDU4cF9zbl9TMDBoR0FXSzVYUUN5djlMamxzMVdtVk9LakxCY2FXdVVrdFluUjl1OUNQVUdhNA?oc=5",
-      "source": "Protect Our Care",
-      "date": "Fri, 17 Jul 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPVVVHZGVMUTUxRXV6VnJVb0dHTzMtWmg4RWVqX0NJZUQ1ZlFqVDFaYjVfdWE0TmVBdzdzM0VWTUx0Z3pLaVhoUW5RMlk1cTcxenpJSGc4YlBfc2Q0LTF6aUp6b0dRTnllVXd2dW5Tb2RqdzJ1U0FUYWtJMnBXTldfS3dJTWVZMDU4cF9zbl9TMDBoR0FXSzVYUUN5djlMamxzMVdtVk9LakxCY2FXdVVrdFluUjl1OUNQVUdhNA?oc=5\" target=\"_blank\">Trump Nominees Leave HELP Committee Wanting and Alarmed: Public Health Project Newsletter</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Protect Our Care</font>",
-      "sentiment": "neutral",
-      "topics": [
-        "public health"
-      ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
       "article_id": "2896884a974b069e25833231e0fa8e37",
       "title": "Dr. Erica Schwartz faces questions about vaccines at CDC director confirmation hearing - ABC News - Breaking News, Latest News and Videos",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVVZCdDlKbnFfZDBva0c0UG9GWWRPcXFiay1oQmpXUndyX2ZYOGtjODJQVERSemF4RWtKYWs5dzd0b3FzNHBQUVpFajZXRlo0cU1xd21QblN6djF2SjJCN1JkNEx2d05DNHZnRm9SVGRybExtNWNFZTljUlFYZ0NrU1AzSDJZd1RSUWdUVXJOUElsS1JGR2JQMUt5VXRjbFI0MGlZRm5DUkvSAa4BQVVfeXFMT3pNczd1YVd0OWkxck9sM3lVQ0V3MXlCcXhvOF91TzZMY1Zzc0hOUzRtTEl4SjV5MzJnNFdHNlBQVGhQby1sYVdRUE5GSGRjRGk1dkx1bTlsQ0tiUmFDNW9fdXVHMXh1SEV1LVNQU05xeEVZUTZIT3kzY01rS3B4MTV0Umhxdkg0OG1ZQXhKYjRkT1lHdDVDNUE5SkpBbE1lWUNpT1dSdmZKNUlHcEh3?oc=5",
       "source": "ABC News - Breaking News, Latest News and Videos",
-      "date": "Wed, 15 Jul 2026 09:14:41 GMT",
+      "date": "Wed, 15 Jul 2026 07:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVVZCdDlKbnFfZDBva0c0UG9GWWRPcXFiay1oQmpXUndyX2ZYOGtjODJQVERSemF4RWtKYWs5dzd0b3FzNHBQUVpFajZXRlo0cU1xd21QblN6djF2SjJCN1JkNEx2d05DNHZnRm9SVGRybExtNWNFZTljUlFYZ0NrU1AzSDJZd1RSUWdUVXJOUElsS1JGR2JQMUt5VXRjbFI0MGlZRm5DUkvSAa4BQVVfeXFMT3pNczd1YVd0OWkxck9sM3lVQ0V3MXlCcXhvOF91TzZMY1Zzc0hOUzRtTEl4SjV5MzJnNFdHNlBQVGhQby1sYVdRUE5GSGRjRGk1dkx1bTlsQ0tiUmFDNW9fdXVHMXh1SEV1LVNQU05xeEVZUTZIT3kzY01rS3B4MTV0Umhxdkg0OG1ZQXhKYjRkT1lHdDVDNUE5SkpBbE1lWUNpT1",
       "sentiment": "neutral",
       "topics": [
         "vaccine",
         "public health"
       ],
-      "mentioned_names": [
-        "Erica Schwartz"
-      ],
+      "mentioned_names": [],
       "legislator_ids": []
     },
     {
@@ -3537,9 +3465,7 @@
         "vaccine",
         "public health"
       ],
-      "mentioned_names": [
-        "Erica Schwartz"
-      ],
+      "mentioned_names": [],
       "legislator_ids": []
     },
     {
@@ -3551,6 +3477,20 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgJBVV95cUxPZGZzbVF6aTR0bENnbTg5d0R3emxFeUVCUng3QXRqcU1EdFV3dTdKTHdDaDR4czZVbUZjOGdTbjd0ODdJVkF0M3JhWE1EUERuaUxVT1VqWmYzcTdkelVuWmVkSlVPb0UwQWllMUt1d3hKc0ZaWDdBZkJNcmZzN3lZMV9nc1RXMjBlR2tfWmliSER3NDVndVFWUkN4WjZZcFBpTVY4aDBhckZSMzFBbWkxRHhqVzZLM2RIalhGamZhQW9FekpwRTgxdlpoamNxdXoyalFpM2RkYml4djVsdmFqb21rRVF6V0Z4bEU2dXdXZWVKQjNYRVJ2WFdUbWdVMVZKZmVkcDVn?oc=5\" target=\"_blank\">'Why would you repeat the damn lies?' Cassidy questions health response nom",
       "sentiment": "neutral",
       "topics": [],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
+      "article_id": "89e17fd7c6602fa20b2340e0ee8777ed",
+      "title": "Cassidy to Trump public health nominee: ‘Why would you repeat those damn lies?’ - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOXM1T1psczc1eHVyQ216U1RjTVMxRkl0TEVINVlMcDhSVEhEcDgxeFFWY1hTUi1vaWtwSVdKeXpzdnlFbEFrLUZ0SXJNZHY2RTRaNlJ5bjZRd25IejJkdlNkeHFsWERvdy1IQnhMZk1maG1wRThzMUh3RTMyVVdNMGtzUFhTa1Vnc00xZWlReVVPQVd0RllfYdIBngFBVV95cUxNRUd6OFFXay1wR0RPYVlRSDJtZThnUnJrd1VDOWJJbms4bXdjOVpUU192bEJZeHJEaGhDM2t4M1ZhQWZ0dmt3dHpCcUxsRXNJczZVOUYtcERiUHZwMk5vX01USGNYc1hHbzdtS1BqNnVhaXlsdXdWNUdIcGt4THJwRFlxV1hQamk1aENKUVZYVDd4ZUZhMWNHbldZN3BNUQ?oc=5",
+      "source": "The Hill",
+      "date": "Wed, 15 Jul 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQOXM1T1psczc1eHVyQ216U1RjTVMxRkl0TEVINVlMcDhSVEhEcDgxeFFWY1hTUi1vaWtwSVdKeXpzdnlFbEFrLUZ0SXJNZHY2RTRaNlJ5bjZRd25IejJkdlNkeHFsWERvdy1IQnhMZk1maG1wRThzMUh3RTMyVVdNMGtzUFhTa1Vnc00xZWlReVVPQVd0RllfYdIBngFBVV95cUxNRUd6OFFXay1wR0RPYVlRSDJtZThnUnJrd1VDOWJJbms4bXdjOVpUU192bEJZeHJEaGhDM2t4M1ZhQWZ0dmt3dHpCcUxsRXNJczZVOUYtcERiUHZwMk5vX01USGNYc1hHbzdtS1BqNnVhaXlsdXdWNUdIcGt4THJwRFlxV1hQamk1aENKUVZYVDd4ZUZhMWNHbldZN3BNUQ?oc=5\" target=\"_blank\">Cassi",
+      "sentiment": "neutral",
+      "topics": [
+        "public health"
+      ],
       "mentioned_names": [],
       "legislator_ids": []
     },
@@ -3579,9 +3519,7 @@
       "topics": [
         "public health"
       ],
-      "mentioned_names": [
-        "Erica Schwartz"
-      ],
+      "mentioned_names": [],
       "legislator_ids": []
     },
     {
@@ -3613,6 +3551,18 @@
       "legislator_ids": []
     },
     {
+      "article_id": "e7b1f8417b7abd027d776465af3ab6e8",
+      "title": "4 takeaways from Health Secretary RFK Jr.'s gauntlet of congressional hearings - PBS",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbDFqOFNQZUh5dGxFdEYwSnVnRzFxQjRIb25LNzhkVjhGelpTMGNlLWhheW9ZejBQelJKX2F5T25tcERmZEZpZ2Vrc3ZhVlZrT3JTaVJqdl9ES21RZGloaDVXY3l2VmR1UVByR0RjVnV0cDJjSkFvYkFwdVd5eGMwMUJHdXktZFFPb296aDZvbWJIdm15eVBrYVJHSTlSSm03T3AxNFBlaVVWYXZiYmRDaXgxQ1RMQQ?oc=5",
+      "source": "PBS",
+      "date": "Wed, 22 Apr 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPbDFqOFNQZUh5dGxFdEYwSnVnRzFxQjRIb25LNzhkVjhGelpTMGNlLWhheW9ZejBQelJKX2F5T25tcERmZEZpZ2Vrc3ZhVlZrT3JTaVJqdl9ES21RZGloaDVXY3l2VmR1UVByR0RjVnV0cDJjSkFvYkFwdVd5eGMwMUJHdXktZFFPb296aDZvbWJIdm15eVBrYVJHSTlSSm03T3AxNFBlaVVWYXZiYmRDaXgxQ1RMQQ?oc=5\" target=\"_blank\">4 takeaways from Health Secretary RFK Jr.'s gauntlet of congressional hearings</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PBS</font>",
+      "sentiment": "neutral",
+      "topics": [],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
       "article_id": "f02ffdd9fa98bf08d81de0d2a570edf1",
       "title": "Senators grill RFK Jr. on vaccines, drug prices and more at hearing - NPR",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUVZsUEdORHcwd2NVcDE0WXFEMlN0SktfZFFHYV85OTRyekN5SjBkeGRyb21uWWh4OVZ4aHRPbFJPXzh5ME13ZkdGdG1sTUVFUHFVSXRFM29mRWtmNENDRlg2Q3ctdmo0ZUpjcFZkSl9nUWpZQUhRenRnLTRBYld3T0N4eGpuQ0czRVM3aUtJak1IREFwNmhBYXIxc2dVNEo3Skpabw?oc=5",
@@ -3623,18 +3573,6 @@
       "topics": [
         "vaccine"
       ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
-      "article_id": "e7b1f8417b7abd027d776465af3ab6e8",
-      "title": "4 takeaways from Health Secretary RFK Jr.'s gauntlet of congressional hearings - PBS",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbDFqOFNQZUh5dGxFdEYwSnVnRzFxQjRIb25LNzhkVjhGelpTMGNlLWhheW9ZejBQelJKX2F5T25tcERmZEZpZ2Vrc3ZhVlZrT3JTaVJqdl9ES21RZGloaDVXY3l2VmR1UVByR0RjVnV0cDJjSkFvYkFwdVd5eGMwMUJHdXktZFFPb296aDZvbWJIdm15eVBrYVJHSTlSSm03T3AxNFBlaVVWYXZiYmRDaXgxQ1RMQQ?oc=5",
-      "source": "PBS",
-      "date": "Wed, 22 Apr 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPbDFqOFNQZUh5dGxFdEYwSnVnRzFxQjRIb25LNzhkVjhGelpTMGNlLWhheW9ZejBQelJKX2F5T25tcERmZEZpZ2Vrc3ZhVlZrT3JTaVJqdl9ES21RZGloaDVXY3l2VmR1UVByR0RjVnV0cDJjSkFvYkFwdVd5eGMwMUJHdXktZFFPb296aDZvbWJIdm15eVBrYVJHSTlSSm03T3AxNFBlaVVWYXZiYmRDaXgxQ1RMQQ?oc=5\" target=\"_blank\">4 takeaways from Health Secretary RFK Jr.'s gauntlet of congressional hearings</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PBS</font>",
-      "sentiment": "neutral",
-      "topics": [],
       "mentioned_names": [],
       "legislator_ids": []
     },
@@ -3657,7 +3595,7 @@
       "title": "WATCH: Health Secretary RFK Jr. testifies about HHS priorities and budget at House hearings - PBS",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeE5TMGk5SExRM0xJeDJDbnJqZmotZnYzcmx6LVJPZ0JKekZBR1pKeUNPb2dnekxiWXBvQlFMYmZZQTQ3NkNjYTFndTMyTExWSTdZQUhpOW00YnE3YWtlS1BtN0lDaTY4RXZOYXphakdEMGotUXp0MWM5cGpFdXUwMzQ4RE1weWdfQ1R5UlRGOEpsaVRHNFBkSE9OVFk2bGRCdWt5eExEMXdyWUE1a2xzS3d2cGVnRGFLRnlDcA?oc=5",
       "source": "PBS",
-      "date": "Thu, 16 Apr 2026 07:00:00 GMT",
+      "date": "Wed, 15 Apr 2026 07:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQeE5TMGk5SExRM0xJeDJDbnJqZmotZnYzcmx6LVJPZ0JKekZBR1pKeUNPb2dnekxiWXBvQlFMYmZZQTQ3NkNjYTFndTMyTExWSTdZQUhpOW00YnE3YWtlS1BtN0lDaTY4RXZOYXphakdEMGotUXp0MWM5cGpFdXUwMzQ4RE1weWdfQ1R5UlRGOEpsaVRHNFBkSE9OVFk2bGRCdWt5eExEMXdyWUE1a2xzS3d2cGVnRGFLRnlDcA?oc=5\" target=\"_blank\">WATCH: Health Secretary RFK Jr. testifies about HHS priorities and budget at House hearings</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PBS</font>",
       "sentiment": "neutral",
       "topics": [
@@ -4043,18 +3981,6 @@
       "legislator_ids": []
     },
     {
-      "article_id": "f09500e43362b2b20d1b9d8059f124c5",
-      "title": "Casey Means' surgeon general nomination is stalled - PBS",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdmNEcHg0TnJzWFFFNW9CZmJiMjlXSHh2bG1PbnFwdDRKT1p5T1BMX3phakI1Sm9hREl4U0F5RXMtSWllbmVjV1pTb1ZyRFFyeTFSdFZ0S2xqZzlXZWhycm1SZDFKdXk1OUdHMkpSSlZkM0ozQ2xWbWM5ZzA0Z0Z4Z1g1VG1HV183NmVQT0o3Zko?oc=5",
-      "source": "PBS",
-      "date": "Wed, 25 Mar 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPdmNEcHg0TnJzWFFFNW9CZmJiMjlXSHh2bG1PbnFwdDRKT1p5T1BMX3phakI1Sm9hREl4U0F5RXMtSWllbmVjV1pTb1ZyRFFyeTFSdFZ0S2xqZzlXZWhycm1SZDFKdXk1OUdHMkpSSlZkM0ozQ2xWbWM5ZzA0Z0Z4Z1g1VG1HV183NmVQT0o3Zko?oc=5\" target=\"_blank\">Casey Means' surgeon general nomination is stalled</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PBS</font>",
-      "sentiment": "neutral",
-      "topics": [],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
       "article_id": "69ef6cb56c423d9f418c12d46a1507d4",
       "title": "Takeaways from hearing to confirm surgeon general nominee Casey Means - BBC",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54S3dBaWM2Z0JsMEpseXpJcVBwd2J0VjlPbGUwNXM5OFRqOGk3S0VSUDdYTEU1elRGeWU4VXZ2TGltM21wNFQ4TG9LUEtNWHRISG9iZklib2M1Zw?oc=5",
@@ -4077,6 +4003,18 @@
       "topics": [
         "vaccine"
       ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
+      "article_id": "f09500e43362b2b20d1b9d8059f124c5",
+      "title": "Casey Means' surgeon general nomination is stalled - PBS",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdmNEcHg0TnJzWFFFNW9CZmJiMjlXSHh2bG1PbnFwdDRKT1p5T1BMX3phakI1Sm9hREl4U0F5RXMtSWllbmVjV1pTb1ZyRFFyeTFSdFZ0S2xqZzlXZWhycm1SZDFKdXk1OUdHMkpSSlZkM0ozQ2xWbWM5ZzA0Z0Z4Z1g1VG1HV183NmVQT0o3Zko?oc=5",
+      "source": "PBS",
+      "date": "Wed, 25 Mar 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPdmNEcHg0TnJzWFFFNW9CZmJiMjlXSHh2bG1PbnFwdDRKT1p5T1BMX3phakI1Sm9hREl4U0F5RXMtSWllbmVjV1pTb1ZyRFFyeTFSdFZ0S2xqZzlXZWhycm1SZDFKdXk1OUdHMkpSSlZkM0ozQ2xWbWM5ZzA0Z0Z4Z1g1VG1HV183NmVQT0o3Zko?oc=5\" target=\"_blank\">Casey Means' surgeon general nomination is stalled</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PBS</font>",
+      "sentiment": "neutral",
+      "topics": [],
       "mentioned_names": [],
       "legislator_ids": []
     },
@@ -4113,6 +4051,30 @@
       "source": "MedPage Today",
       "date": "Wed, 25 Feb 2026 08:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBERnhWckZHbGQyZGNXZDM0RjR1NGlscW1DcFNBaS1XV1hRbW1idTdfRWpEa0ltSkhxUVBETVJfOTd5MTk3MWs5dzRyamh2OHdlUnZ5azNqZTEwMzFtT1lxMHhmNHRFRVRVVktMTGo4aVJLV2FacFE?oc=5\" target=\"_blank\">Surgeon General Nominee Faces Tough Questions From Senate Panel</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MedPage Today</font>",
+      "sentiment": "neutral",
+      "topics": [],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
+      "article_id": "d54512fc24c9744e5b8df700952cc6bf",
+      "title": "RFK Jr. Made Promises in Order To Become Health Secretary. He’s Broken Many of Them. - KFF Health News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTVl5YVlDX3o5d1Z4MndkRWNiMmJUYUtTSUk0a3pvbDlNQTg1TlNxd01idWRQQU1HUFhlalNjeWlCV0lxUklfUTZteHloTmVQWjNnZ1lDbzgwMTl6S1UwWF9QZm54NEg0R05GX0g0VjNIZlMtMGlieS1hNF9IWjFnMWlvc0RsdWZDNl8weFkwMVhFem1WSVRUMTg5dHBUX0VfcHN4b3dfSFRTZw?oc=5",
+      "source": "KFF Health News",
+      "date": "Fri, 13 Feb 2026 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTVl5YVlDX3o5d1Z4MndkRWNiMmJUYUtTSUk0a3pvbDlNQTg1TlNxd01idWRQQU1HUFhlalNjeWlCV0lxUklfUTZteHloTmVQWjNnZ1lDbzgwMTl6S1UwWF9QZm54NEg0R05GX0g0VjNIZlMtMGlieS1hNF9IWjFnMWlvc0RsdWZDNl8weFkwMVhFem1WSVRUMTg5dHBUX0VfcHN4b3dfSFRTZw?oc=5\" target=\"_blank\">RFK Jr. Made Promises in Order To Become Health Secretary. He’s Broken Many of Them.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KFF Health News</font>",
+      "sentiment": "neutral",
+      "topics": [],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
+      "article_id": "581b98f8904b5344d135c972795b5e5a",
+      "title": "Casey Means faces Senate health committee in con­fir­mation hearing to be U.S. surgeon general - Spectrum News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOalB5aW16MTJNbExtMm9YRmlFVmx6SGJyanNvNnBKNG5LNlVJbUg3T2pDQ2MyV2lnYThYRnRWVHRfck9wdDVZQ3JRck5TeWNjbUJneFZmM2ZTeTdsRGxFaU53d3ZqQ3hmb1dxbEhVWC1yd0VpRTJRbnVfandrVlJrRk9vSl8weklPNFJYTzNDemVhTDRfNXptdjg3YkpTNnNOUFBEMC12RlhyTjdjNWdsTXBrVi0?oc=5",
+      "source": "Spectrum News",
+      "date": "Wed, 25 Feb 2026 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOalB5aW16MTJNbExtMm9YRmlFVmx6SGJyanNvNnBKNG5LNlVJbUg3T2pDQ2MyV2lnYThYRnRWVHRfck9wdDVZQ3JRck5TeWNjbUJneFZmM2ZTeTdsRGxFaU53d3ZqQ3hmb1dxbEhVWC1yd0VpRTJRbnVfandrVlJrRk9vSl8weklPNFJYTzNDemVhTDRfNXptdjg3YkpTNnNOUFBEMC12RlhyTjdjNWdsTXBrVi0?oc=5\" target=\"_blank\">Casey Means faces Senate health committee in con­fir­mation hearing to be U.S. surgeon general</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Spectrum News</font>",
       "sentiment": "neutral",
       "topics": [],
       "mentioned_names": [],
@@ -4270,20 +4232,6 @@
       "legislator_ids": []
     },
     {
-      "article_id": "587e9ea45f324f9d483ab9d6aa9f8243",
-      "title": "DeSantis criticizes House for not passing ‘medical freedom’ bill - Orlando Sentinel",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeGozTVdXb3JjSkp1RGNCd01STkoxYlNqLV9hRGxwWG9DTG1FMmt3cXFqaUJNOGF4WC0wOWNOeHVlOWNnYTd6MTdTSUs1R3JFUXNLN2N1TlRkTWJyMkhjeFA1VDAwTGJIeFNZMzhmczhGSnBNUFdqaHBzZldFd3FxZWpsc19PMURaaTRCc3oxUXRSOTFfbEFGcndkN2ExeldKMFNNYkJ5d2p1Zw?oc=5",
-      "source": "Orlando Sentinel",
-      "date": "Fri, 13 Mar 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeGozTVdXb3JjSkp1RGNCd01STkoxYlNqLV9hRGxwWG9DTG1FMmt3cXFqaUJNOGF4WC0wOWNOeHVlOWNnYTd6MTdTSUs1R3JFUXNLN2N1TlRkTWJyMkhjeFA1VDAwTGJIeFNZMzhmczhGSnBNUFdqaHBzZldFd3FxZWpsc19PMURaaTRCc3oxUXRSOTFfbEFGcndkN2ExeldKMFNNYkJ5d2p1Zw?oc=5\" target=\"_blank\">DeSantis criticizes House for not passing ‘medical freedom’ bill</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Orlando Sentinel</font>",
-      "sentiment": "neutral",
-      "topics": [
-        "legislation"
-      ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
       "article_id": "d1332a47113af7c9a9e8f0c19836377e",
       "title": "Responding to veto, Legislature passes new ‘medical freedom’ bill - Idaho Public Television",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc3JqWDlqWlFlZ1RYWW02VE93QS1qR2MwVGQ2ckRLQldKNnA0OXNtXzlLN185RVQ2WmlHME5Gd2F3QlVqSmVRU3Y0SVY5RzhxYkhqc2o2XzY4a0RxYms2M3ZVUFVyVkZZNjdNclI1Y2NfSUNIczhwQ3VEeno3M3FLU3RxMlRTWTRBMU9yMFFVNkM4cnRES1J2TW02TEt6UGZ0T1pla010QnpuVVd2VFVrNXpFb9IBuAFBVV95cUxNb055ZUtFZGk5ZGwxZ2lHVVJXQVN2WTI4MUUtT3A4c1FPMVVjV29fMXVOY2x6bjlBWjF6ajV6MkVlMzdKdno2Yk1uMFpsVU5DMTFLandLMEI2Vm8zNkVKZTBQT3NfcDRfbjVVbGRiVTZCOER4WXFLZjFRMDhNYTB0MFdiSkRpc3pZNy1Ldy1pSVJHRzNOX1JjUGtRVUdXZGE0dnQxMTBrTUJRU2UxMWtaU3UxZUpFcjJH?oc=5",
@@ -4293,6 +4241,20 @@
       "sentiment": "positive",
       "topics": [
         "legislation"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
+      "article_id": "d72484ca1b73ab2a16e189ed407e121b",
+      "title": "DeSantis’ resolve to pass his vaccine policies strengthens as measles cases continue to rise - Florida Phoenix",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcjQtNzRrLVctekI2U0gzclpjXzEyUnZuYzhEUF9iWjZ0WERJMkt3Ukkyb25fUno2d291YndadHdhVGVnZzhWa203My1YckdZTVNZZUl2NDZock9XX282MFhSbW1DbzFBMEtxRVlkaTBDVGVrSzNPWUU3emJXSTkxY2tIRzMzQXdGTk5NRk5VbXhNZU55T3VERmZxTGRZWDJKSWhvSWotTkNId1lnVy1iVVA0bnBDSkdMYUY1b3VLUUV3TnliaUdGQzZ3?oc=5",
+      "source": "Florida Phoenix",
+      "date": "Mon, 16 Mar 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNcjQtNzRrLVctekI2U0gzclpjXzEyUnZuYzhEUF9iWjZ0WERJMkt3Ukkyb25fUno2d291YndadHdhVGVnZzhWa203My1YckdZTVNZZUl2NDZock9XX282MFhSbW1DbzFBMEtxRVlkaTBDVGVrSzNPWUU3emJXSTkxY2tIRzMzQXdGTk5NRk5VbXhNZU55T3VERmZxTGRZWDJKSWhvSWotTkNId1lnVy1iVVA0bnBDSkdMYUY1b3VLUUV3TnliaUdGQzZ3?oc=5\" target=\"_blank\">DeSantis’ resolve to pass his vaccine policies strengthens as measles cases continue to rise</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Florida Phoenix</font>",
+      "sentiment": "neutral",
+      "topics": [
+        "vaccine"
       ],
       "mentioned_names": [],
       "legislator_ids": []
@@ -4363,22 +4325,6 @@
       "topics": [
         "legislation"
       ],
-      "mentioned_names": [
-        "Clay Yarborough"
-      ],
-      "legislator_ids": []
-    },
-    {
-      "article_id": "d72484ca1b73ab2a16e189ed407e121b",
-      "title": "DeSantis’ resolve to pass his vaccine policies strengthens as measles cases continue to rise - Florida Phoenix",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcjQtNzRrLVctekI2U0gzclpjXzEyUnZuYzhEUF9iWjZ0WERJMkt3Ukkyb25fUno2d291YndadHdhVGVnZzhWa203My1YckdZTVNZZUl2NDZock9XX282MFhSbW1DbzFBMEtxRVlkaTBDVGVrSzNPWUU3emJXSTkxY2tIRzMzQXdGTk5NRk5VbXhNZU55T3VERmZxTGRZWDJKSWhvSWotTkNId1lnVy1iVVA0bnBDSkdMYUY1b3VLUUV3TnliaUdGQzZ3?oc=5",
-      "source": "Florida Phoenix",
-      "date": "Mon, 16 Mar 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNcjQtNzRrLVctekI2U0gzclpjXzEyUnZuYzhEUF9iWjZ0WERJMkt3Ukkyb25fUno2d291YndadHdhVGVnZzhWa203My1YckdZTVNZZUl2NDZock9XX282MFhSbW1DbzFBMEtxRVlkaTBDVGVrSzNPWUU3emJXSTkxY2tIRzMzQXdGTk5NRk5VbXhNZU55T3VERmZxTGRZWDJKSWhvSWotTkNId1lnVy1iVVA0bnBDSkdMYUY1b3VLUUV3TnliaUdGQzZ3?oc=5\" target=\"_blank\">DeSantis’ resolve to pass his vaccine policies strengthens as measles cases continue to rise</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Florida Phoenix</font>",
-      "sentiment": "neutral",
-      "topics": [
-        "vaccine"
-      ],
       "mentioned_names": [],
       "legislator_ids": []
     },
@@ -4393,9 +4339,7 @@
       "topics": [
         "legislation"
       ],
-      "mentioned_names": [
-        "Clay Yarborough"
-      ],
+      "mentioned_names": [],
       "legislator_ids": []
     },
     {
@@ -4552,6 +4496,20 @@
       "legislator_ids": []
     },
     {
+      "article_id": "d2bfadff2e5a86a2ba96d4bad3ce4d82",
+      "title": "DeSantis criticizes House for not passing ‘medical freedom’ bill - Sun Sentinel",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNmlNbE01ZVNURmVRaXZlaEZaaF9UcjA0Vm8wbk43LTdMV185VlViOTRFSU55czN1MGcwQTdJeDJwcW1oUXM5UWNoUmV4V3R6RVV3cnZrcndiMWFYSWkwNUYxc1J2X2hOZnRGRzhmdVVaaHlqTUVLQjN0dm4wRHJpWGd1OFZ4dWM2by1rRUczVTRMb3hDNFhWdHJPdm1sZUpJdjE5eVdR?oc=5",
+      "source": "Sun Sentinel",
+      "date": "Fri, 13 Mar 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNNmlNbE01ZVNURmVRaXZlaEZaaF9UcjA0Vm8wbk43LTdMV185VlViOTRFSU55czN1MGcwQTdJeDJwcW1oUXM5UWNoUmV4V3R6RVV3cnZrcndiMWFYSWkwNUYxc1J2X2hOZnRGRzhmdVVaaHlqTUVLQjN0dm4wRHJpWGd1OFZ4dWM2by1rRUczVTRMb3hDNFhWdHJPdm1sZUpJdjE5eVdR?oc=5\" target=\"_blank\">DeSantis criticizes House for not passing ‘medical freedom’ bill</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sun Sentinel</font>",
+      "sentiment": "neutral",
+      "topics": [
+        "legislation"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
       "article_id": "d9d02e9fb7983d072e276f21137fba73",
       "title": "‘Unconstitutional’: Idaho parents, day care sue over Medical Freedom Act - Idaho Statesman",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbWcwaUthd3kwTGhCcVNTbnhZSTVMWEMxS0xjZkxrQkZfUy1HaXFvc2VPNVE0X1NyNm9uTmxUbUVSazBreEtKdmFpaXJSbXB1ZWJoV1lpa0hyYk1ZM1Q3dU13UlVna0JLbFdqMnc5dGNBcmZvN3hMNHhhNnVuWHpqcDk0TktydHQtdWNGeHRyN2dUbURuTW5n0gGXAUFVX3lxTFBmQ1lGd2hnQUhwRlJiS0hsUXZJa2tvdmV1NXZKbGFHYXVNdDNMVHZoNXNMSXZFdDFZZEZJd3hwdnVnNVBSVW5nYlJ3VlJVc1hIOGxXS2FEa3RiVFJVaTB1dGE4eTlZRDlXbkFLLXZSZWc2WFg1bml6S0d1bVFtRk1VR0NvYmo5UFVRUHBWVmZkX3JCb3FnOE0?oc=5",
@@ -4609,6 +4567,20 @@
       "legislator_ids": []
     },
     {
+      "article_id": "5ae513d179621b22cf012cc8f3679097",
+      "title": "SC senators pass medical 'freedom' bill opposed by LGBTQ advocates - Post and Courier",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWkg4NGxjaC1Lc2lhUXF4WmJhQk9UaF9qMVVQelZiRm9hek5FREtRMjU2c1JMYzM0eDN3RE9UNTVKX2Zkck5TQTF1Y0pyTFNiR0NNWWlfcHA1LWttdWQtcUF4RzdWWjV2aEUyX2FXV09tU3REMDBoVkI3M2lwdTRxRXBQbEJ3bnB2SHk5WG9yV3BCR0V3OTN0WUxUa1BHY2JsV0RPYml5UjdIc1liWUpCNU1VN1dHaEtpY2h1Y2d4eC1RSF9PMmlYYkpkRllwSE04MGlqTzh3SEwwZEhycmdjbloyVzQ1a3gydWc?oc=5",
+      "source": "Post and Courier",
+      "date": "Tue, 10 May 2022 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWkg4NGxjaC1Lc2lhUXF4WmJhQk9UaF9qMVVQelZiRm9hek5FREtRMjU2c1JMYzM0eDN3RE9UNTVKX2Zkck5TQTF1Y0pyTFNiR0NNWWlfcHA1LWttdWQtcUF4RzdWWjV2aEUyX2FXV09tU3REMDBoVkI3M2lwdTRxRXBQbEJ3bnB2SHk5WG9yV3BCR0V3OTN0WUxUa1BHY2JsV0RPYml5UjdIc1liWUpCNU1VN1dHaEtpY2h1Y2d4eC1RSF9PMmlYYkpkRllwSE04MGlqTzh3SEwwZEhycmdjbloyVzQ1a3gydWc?oc=5\" target=\"_blank\">SC senators pass medical 'freedom' bill opposed by LGBTQ advocates</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Post and",
+      "sentiment": "neutral",
+      "topics": [
+        "legislation"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
       "article_id": "5ebbb77f3c2f89fcde1dde1680e41aab",
       "title": "As measles spreads in South Carolina, RFK Jr’s allies work to gut vaccine laws - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVFNsZ3lWODFvY2hQMjdvX0tIYU1qNkxOdU9KVGF6SmIwaE1ZWGZlUFptNWE0NHBUYVFjb2lSV1RtYUhDSGxCQUxCMGdNVkhJQkRCTXExNGFwWmw0MXdiZnNlRDhxYlhnYi1PMHJ3S0xxQzZRY2RZX1hUMzZwdUZ0WXl6eG13TkhyOEp2SWZFZ3lSdGxM?oc=5",
@@ -4618,20 +4590,6 @@
       "sentiment": "neutral",
       "topics": [
         "vaccine",
-        "legislation"
-      ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
-      "article_id": "5ae513d179621b22cf012cc8f3679097",
-      "title": "SC senators pass medical 'freedom' bill opposed by LGBTQ advocates - Post and Courier",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWkg4NGxjaC1Lc2lhUXF4WmJhQk9UaF9qMVVQelZiRm9hek5FREtRMjU2c1JMYzM0eDN3RE9UNTVKX2Zkck5TQTF1Y0pyTFNiR0NNWWlfcHA1LWttdWQtcUF4RzdWWjV2aEUyX2FXV09tU3REMDBoVkI3M2lwdTRxRXBQbEJ3bnB2SHk5WG9yV3BCR0V3OTN0WUxUa1BHY2JsV0RPYml5UjdIc1liWUpCNU1VN1dHaEtpY2h1Y2d4eC1RSF9PMmlYYkpkRllwSE04MGlqTzh3SEwwZEhycmdjbloyVzQ1a3gydWc?oc=5",
-      "source": "Post and Courier",
-      "date": "Tue, 10 May 2022 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWkg4NGxjaC1Lc2lhUXF4WmJhQk9UaF9qMVVQelZiRm9hek5FREtRMjU2c1JMYzM0eDN3RE9UNTVKX2Zkck5TQTF1Y0pyTFNiR0NNWWlfcHA1LWttdWQtcUF4RzdWWjV2aEUyX2FXV09tU3REMDBoVkI3M2lwdTRxRXBQbEJ3bnB2SHk5WG9yV3BCR0V3OTN0WUxUa1BHY2JsV0RPYml5UjdIc1liWUpCNU1VN1dHaEtpY2h1Y2d4eC1RSF9PMmlYYkpkRllwSE04MGlqTzh3SEwwZEhycmdjbloyVzQ1a3gydWc?oc=5\" target=\"_blank\">SC senators pass medical 'freedom' bill opposed by LGBTQ advocates</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Post and",
-      "sentiment": "neutral",
-      "topics": [
         "legislation"
       ],
       "mentioned_names": [],
@@ -4796,6 +4754,21 @@
       "legislator_ids": []
     },
     {
+      "article_id": "296d4393213b884af3d31e490df28ebc",
+      "title": "Can Idaho lawmakers bar children, pregnant women from getting COVID-19 vaccine? - Idaho Statesman",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNem83SWF5REhMRk8tZGNxUHhyQ2lsQTFDUnRoaDUwRGJtX1p2Zjc3NjFVVzJicFlndXI2TktMOV9qWHF6ZU1rWFpDbW94Rl85SEcxM2w5RTB2Y24zWjdnTzhrZGxHRWE1SHBkVjJpVDVCZXhjMFJfZjRiRWt1ZVpmREpqa2Y3LVdsbWJieXNVYUxodldYSGhV0gGXAUFVX3lxTE8wTzVWYkVoU2ozNW1RMnRHRVU5dlkzRzdHQUF3YzZTcEFyWXNlVDl1VGxHd2hTaWNibmk3TGJSSUZhU2JfOGJON3NqUS1EOURCbjdCejlTUHlpaWlRZDZHZjV1aTFCZWM4OWZWbDVuaU5HeUU5cmt4RVVfSnRQZmwzR1ZQUXYtRXJOeG02LUFLdzdHRDRlWDQ?oc=5",
+      "source": "Idaho Statesman",
+      "date": "Thu, 05 Mar 2026 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNem83SWF5REhMRk8tZGNxUHhyQ2lsQTFDUnRoaDUwRGJtX1p2Zjc3NjFVVzJicFlndXI2TktMOV9qWHF6ZU1rWFpDbW94Rl85SEcxM2w5RTB2Y24zWjdnTzhrZGxHRWE1SHBkVjJpVDVCZXhjMFJfZjRiRWt1ZVpmREpqa2Y3LVdsbWJieXNVYUxodldYSGhV0gGXAUFVX3lxTE8wTzVWYkVoU2ozNW1RMnRHRVU5dlkzRzdHQUF3YzZTcEFyWXNlVDl1VGxHd2hTaWNibmk3TGJSSUZhU2JfOGJON3NqUS1EOURCbjdCejlTUHlpaWlRZDZHZjV1aTFCZWM4OWZWbDVuaU5HeUU5cmt4RVVfSnRQZmwzR1ZQUXYtRXJOeG02LUFLdzdHRDRlWDQ?oc=5\" target=\"_blank\">Can Idaho lawmak",
+      "sentiment": "neutral",
+      "topics": [
+        "vaccine",
+        "legislation"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
       "article_id": "23a6a25b8a88e6aaea4c2678dec1f536",
       "title": "House Bill 945 — AI medical services (-6) - Idaho Freedom",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UeVJSYzBtbkh1X21XOUdONVd2YTdDQnFycWNNYlJTSVhNeGx4dXgybnE4bGNqN1Z6ZEdWeXc1NHNiR1ByX21JZE04Q2dOMWx2a1ZvdUVwRTh2NnctQ0xVUkNiMkFtN1p5Q1J1aw?oc=5",
@@ -4810,15 +4783,14 @@
       "legislator_ids": []
     },
     {
-      "article_id": "296d4393213b884af3d31e490df28ebc",
-      "title": "Can Idaho lawmakers bar children, pregnant women from getting COVID-19 vaccine? - Idaho Statesman",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNem83SWF5REhMRk8tZGNxUHhyQ2lsQTFDUnRoaDUwRGJtX1p2Zjc3NjFVVzJicFlndXI2TktMOV9qWHF6ZU1rWFpDbW94Rl85SEcxM2w5RTB2Y24zWjdnTzhrZGxHRWE1SHBkVjJpVDVCZXhjMFJfZjRiRWt1ZVpmREpqa2Y3LVdsbWJieXNVYUxodldYSGhV0gGXAUFVX3lxTE8wTzVWYkVoU2ozNW1RMnRHRVU5dlkzRzdHQUF3YzZTcEFyWXNlVDl1VGxHd2hTaWNibmk3TGJSSUZhU2JfOGJON3NqUS1EOURCbjdCejlTUHlpaWlRZDZHZjV1aTFCZWM4OWZWbDVuaU5HeUU5cmt4RVVfSnRQZmwzR1ZQUXYtRXJOeG02LUFLdzdHRDRlWDQ?oc=5",
-      "source": "Idaho Statesman",
-      "date": "Thu, 05 Mar 2026 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNem83SWF5REhMRk8tZGNxUHhyQ2lsQTFDUnRoaDUwRGJtX1p2Zjc3NjFVVzJicFlndXI2TktMOV9qWHF6ZU1rWFpDbW94Rl85SEcxM2w5RTB2Y24zWjdnTzhrZGxHRWE1SHBkVjJpVDVCZXhjMFJfZjRiRWt1ZVpmREpqa2Y3LVdsbWJieXNVYUxodldYSGhV0gGXAUFVX3lxTE8wTzVWYkVoU2ozNW1RMnRHRVU5dlkzRzdHQUF3YzZTcEFyWXNlVDl1VGxHd2hTaWNibmk3TGJSSUZhU2JfOGJON3NqUS1EOURCbjdCejlTUHlpaWlRZDZHZjV1aTFCZWM4OWZWbDVuaU5HeUU5cmt4RVVfSnRQZmwzR1ZQUXYtRXJOeG02LUFLdzdHRDRlWDQ?oc=5\" target=\"_blank\">Can Idaho lawmak",
+      "article_id": "76a38606846c07289cfce82e7ffa11a0",
+      "title": "DeSantis is championing medical freedom. GOP state lawmakers like what they see. - Politico",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORXc2em1TVThpdVBBejZOLS1LaHU4QjVRMXQ0aVhFVkZsaXRpaENRczlUUEtoU3NVRFhZS2NJV2dLX290V2VCWkF1VENjTzdUaDk0OGJxeFIwbHZPQ0R3Wlh4ZGdXcVJheXFwRGxwYWNyTUZKRHBUUGR2ZTdub2hRQ1ItTmlEbWtDM2dxLS1TVQ?oc=5",
+      "source": "Politico",
+      "date": "Wed, 01 Mar 2023 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxORXc2em1TVThpdVBBejZOLS1LaHU4QjVRMXQ0aVhFVkZsaXRpaENRczlUUEtoU3NVRFhZS2NJV2dLX290V2VCWkF1VENjTzdUaDk0OGJxeFIwbHZPQ0R3Wlh4ZGdXcVJheXFwRGxwYWNyTUZKRHBUUGR2ZTdub2hRQ1ItTmlEbWtDM2dxLS1TVQ?oc=5\" target=\"_blank\">DeSantis is championing medical freedom. GOP state lawmakers like what they see.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Politico</font>",
       "sentiment": "neutral",
       "topics": [
-        "vaccine",
         "legislation"
       ],
       "mentioned_names": [],
@@ -4841,40 +4813,12 @@
       "legislator_ids": []
     },
     {
-      "article_id": "76a38606846c07289cfce82e7ffa11a0",
-      "title": "DeSantis is championing medical freedom. GOP state lawmakers like what they see. - Politico",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORXc2em1TVThpdVBBejZOLS1LaHU4QjVRMXQ0aVhFVkZsaXRpaENRczlUUEtoU3NVRFhZS2NJV2dLX290V2VCWkF1VENjTzdUaDk0OGJxeFIwbHZPQ0R3Wlh4ZGdXcVJheXFwRGxwYWNyTUZKRHBUUGR2ZTdub2hRQ1ItTmlEbWtDM2dxLS1TVQ?oc=5",
-      "source": "Politico",
-      "date": "Wed, 01 Mar 2023 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxORXc2em1TVThpdVBBejZOLS1LaHU4QjVRMXQ0aVhFVkZsaXRpaENRczlUUEtoU3NVRFhZS2NJV2dLX290V2VCWkF1VENjTzdUaDk0OGJxeFIwbHZPQ0R3Wlh4ZGdXcVJheXFwRGxwYWNyTUZKRHBUUGR2ZTdub2hRQ1ItTmlEbWtDM2dxLS1TVQ?oc=5\" target=\"_blank\">DeSantis is championing medical freedom. GOP state lawmakers like what they see.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Politico</font>",
-      "sentiment": "neutral",
-      "topics": [
-        "legislation"
-      ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
       "article_id": "b6c08ae74c1befc7d2c7922e3084a215",
       "title": "These new Florida bills are now ready for Gov. Ron DeSantis’ signature - WKMG",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVWlUb1dqTGRSOUk4UTFRYVMtaVcxSXVTRmw5Q0ltM0JaNjJ2RW9XZV9nU0xFQnFOWXRScEswcjFXbmZVb0huSnAtNTBSdzFRMWx0YklpNjlaRVdrQ0VJNG9QR0FXSVpicEhONVZkWVNyUy0xYU51UDJWRFVRaVlxVUE1ZHNUcGpObEE5UGdkSndNUEJ4d25zNGZZT194Qmp5VTVSUlMtV3ZCWldhaFYwWVJsd0VkM0ZfbUlDbDRZN1o?oc=5",
       "source": "WKMG",
       "date": "Thu, 12 Mar 2026 07:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVWlUb1dqTGRSOUk4UTFRYVMtaVcxSXVTRmw5Q0ltM0JaNjJ2RW9XZV9nU0xFQnFOWXRScEswcjFXbmZVb0huSnAtNTBSdzFRMWx0YklpNjlaRVdrQ0VJNG9QR0FXSVpicEhONVZkWVNyUy0xYU51UDJWRFVRaVlxVUE1ZHNUcGpObEE5UGdkSndNUEJ4d25zNGZZT194Qmp5VTVSUlMtV3ZCWldhaFYwWVJsd0VkM0ZfbUlDbDRZN1o?oc=5\" target=\"_blank\">These new Florida bills are now ready for Gov. Ron DeSantis’ signature</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WKMG</font>",
-      "sentiment": "neutral",
-      "topics": [
-        "legislation"
-      ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
-      "article_id": "6c8b474e8016f732080fca956b80d760",
-      "title": "'Medical freedom': Republican bill requires pharmacies to fill prescriptions for unauthorized drugs - WKOW",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOTFpwRkI1T1VJN3lpekdTdl93UkJJcU1SUXlxTmFZYTBXOW0wUjMwalU5a3Y1Sjh6ZWIwMy1ZZ2o4UDJyUklwRlhCSVJkN3BuZkxFYVJXRnVFSVp0bjV4Nkx3MFpXTFFySGxJcjRsalNrR1REUFFpWWlJVGQ0amVvMmtNUWJIMmhxWkV6S2g5N2ptSGtTQm9obDY4d1hJSFdwT01fQzBkYmlQbXZDUmlDNmlyMVFUMmVwYmRSTVVVX085QjhtMS1BaW1JVmRMYXdQUWFjZV84T2ZzcU0xcERnbzB6ckx2UkJRT0hZMkFDSkhCRWx6RVhPdWNRNmRrYjh0UktjcFhIdmR1Rjg?oc=5",
-      "source": "WKOW",
-      "date": "Wed, 02 Feb 2022 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwJBVV95cUxOTFpwRkI1T1VJN3lpekdTdl93UkJJcU1SUXlxTmFZYTBXOW0wUjMwalU5a3Y1Sjh6ZWIwMy1ZZ2o4UDJyUklwRlhCSVJkN3BuZkxFYVJXRnVFSVp0bjV4Nkx3MFpXTFFySGxJcjRsalNrR1REUFFpWWlJVGQ0amVvMmtNUWJIMmhxWkV6S2g5N2ptSGtTQm9obDY4d1hJSFdwT01fQzBkYmlQbXZDUmlDNmlyMVFUMmVwYmRSTVVVX085QjhtMS1BaW1JVmRMYXdQUWFjZV84T2ZzcU0xcERnbzB6ckx2UkJRT0hZMkFDSkhCRWx6RVhPdWNRNmRrYjh0UktjcFhIdmR1Rjg?oc=5\" target=\"_blank\">'Medical freedom': Republican bill requires pharmacies to fill presc",
       "sentiment": "neutral",
       "topics": [
         "legislation"
@@ -5080,6 +5024,18 @@
       "legislator_ids": []
     },
     {
+      "article_id": "fc5ab8b3ab9057d1b1903746e4eb8aed",
+      "title": "Op Ed: Why Doctors Oppose ‘Medical Freedom’ - Urban Milwaukee",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSE53d2xUY05pbGNsTFY2eTRzbTdrUDhMcEZsX3BCWGZabEhvMVp5Mzl4WHVhVlpWQ2tHdVNVc0dvLUlrUTEteVRoUks4Wkg2THRsR0lQUHVzMWJILTlBaS1SOWliV0o5VFNXaXpnOTEyV0wzamFqMmdPUGJLczI1TG0zSl81QQ?oc=5",
+      "source": "Urban Milwaukee",
+      "date": "Sun, 06 Feb 2022 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQSE53d2xUY05pbGNsTFY2eTRzbTdrUDhMcEZsX3BCWGZabEhvMVp5Mzl4WHVhVlpWQ2tHdVNVc0dvLUlrUTEteVRoUks4Wkg2THRsR0lQUHVzMWJILTlBaS1SOWliV0o5VFNXaXpnOTEyV0wzamFqMmdPUGJLczI1TG0zSl81QQ?oc=5\" target=\"_blank\">Op Ed: Why Doctors Oppose ‘Medical Freedom’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Urban Milwaukee</font>",
+      "sentiment": "neutral",
+      "topics": [],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
       "article_id": "99e006ddf3f798bb2145f3a37f317bcf",
       "title": "Texas House, Senate advance bill to make ivermectin available without a prescription - KVUE",
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVk11TEJFd2p2YTF4QXQ1YlFKX2ZjbzZfS1RrekRnVi05Z1F5eEU5d3BnT3FPUk9ab0FSR3c1QnhFMmVwbFV2T3NENnQ5bEpia29UZnRnSFhtaFVjMXZxb0pMMU5HN3piX1NYYUxkamVDYkE5elhvN2JRaUJmSkE4bTYtTy1GVlRLaVV0RXYxQ1dnZUVIeDMyZ0RHQm9nVHhram1OSnk5VEpnVHZieS1IV3RnbllaOFQ4RW9FeWZUSDNVbTB3a3pxcWVncHhOLUJEVl9vNmNGQUFTZllieHp3ZFZBeEJZQkJhMmlXN182a1V5NVZabEVNM3RmQQ?oc=5",
@@ -5094,18 +5050,6 @@
       "legislator_ids": []
     },
     {
-      "article_id": "fc5ab8b3ab9057d1b1903746e4eb8aed",
-      "title": "Op Ed: Why Doctors Oppose ‘Medical Freedom’ - Urban Milwaukee",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSE53d2xUY05pbGNsTFY2eTRzbTdrUDhMcEZsX3BCWGZabEhvMVp5Mzl4WHVhVlpWQ2tHdVNVc0dvLUlrUTEteVRoUks4Wkg2THRsR0lQUHVzMWJILTlBaS1SOWliV0o5VFNXaXpnOTEyV0wzamFqMmdPUGJLczI1TG0zSl81QQ?oc=5",
-      "source": "Urban Milwaukee",
-      "date": "Sun, 06 Feb 2022 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQSE53d2xUY05pbGNsTFY2eTRzbTdrUDhMcEZsX3BCWGZabEhvMVp5Mzl4WHVhVlpWQ2tHdVNVc0dvLUlrUTEteVRoUks4Wkg2THRsR0lQUHVzMWJILTlBaS1SOWliV0o5VFNXaXpnOTEyV0wzamFqMmdPUGJLczI1TG0zSl81QQ?oc=5\" target=\"_blank\">Op Ed: Why Doctors Oppose ‘Medical Freedom’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Urban Milwaukee</font>",
-      "sentiment": "neutral",
-      "topics": [],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
       "article_id": "3e3c126965d5d1ef7376c5c44d64b662",
       "title": "The Stem Cell Freedom Act: Your Stem Cells, For Your Treatment - Cowboy State Daily",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWmZGOXBtTzJJaVUycEEwRmRmcDBzWTZQVHg4bW05UTBtcllydGF2bmRJM050bFlzQ1lIUVJZQnVuZFhOTVhqRTlFSjlwVm1ZS1ZaaG9fM0lzaW5RRHZhUFZ2VFp1MVJQUWFpd0JJNmVZNHdneWV4S2RxRno4enNCYUdrMkFFUGx4LW1LSS1wemFiTGdGR3BZUlZVdW1Ydy1tazV6VWNXTnM2NnpqZXFkcw?oc=5",
@@ -5114,6 +5058,34 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQWmZGOXBtTzJJaVUycEEwRmRmcDBzWTZQVHg4bW05UTBtcllydGF2bmRJM050bFlzQ1lIUVJZQnVuZFhOTVhqRTlFSjlwVm1ZS1ZaaG9fM0lzaW5RRHZhUFZ2VFp1MVJQUWFpd0JJNmVZNHdneWV4S2RxRno4enNCYUdrMkFFUGx4LW1LSS1wemFiTGdGR3BZUlZVdW1Ydy1tazV6VWNXTnM2NnpqZXFkcw?oc=5\" target=\"_blank\">The Stem Cell Freedom Act: Your Stem Cells, For Your Treatment</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cowboy State Daily</font>",
       "sentiment": "neutral",
       "topics": [
+        "legislation"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
+      "article_id": "d222137fcfc25b8c504b8d4d1ee07096",
+      "title": "Ohio governor vetoes medical free speech clause he says would gut state's regulatory power - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNakQ5ZHNoVkRRT0ZzaFJFVXpqck5rd3RYYktqbElvTWZaNkxXN0g0dHRIYmxIUVF6SGVHMy1QaVdhRnYzZlJpVGJ4ZjBNUjBuNXIzaE5tUzRmUDRpdDYxSGxSOWtpc2Y5S3BoTm5udU9MbzRRUzIzT0lQOU42S3RydDdlRkdrMjRNcmNOeF9fM0lWUQ?oc=5",
+      "source": "CBS News",
+      "date": "Sat, 04 Jan 2025 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNakQ5ZHNoVkRRT0ZzaFJFVXpqck5rd3RYYktqbElvTWZaNkxXN0g0dHRIYmxIUVF6SGVHMy1QaVdhRnYzZlJpVGJ4ZjBNUjBuNXIzaE5tUzRmUDRpdDYxSGxSOWtpc2Y5S3BoTm5udU9MbzRRUzIzT0lQOU42S3RydDdlRkdrMjRNcmNOeF9fM0lWUQ?oc=5\" target=\"_blank\">Ohio governor vetoes medical free speech clause he says would gut state's regulatory power</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBS News</font>",
+      "sentiment": "neutral",
+      "topics": [],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
+      "article_id": "434239db5229ac6f07fa47ccfea8e2f8",
+      "title": "PHOTOS: Vaccine exemption restriction bill draws protestors to Salem - Statesman Journal",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRmM0SVJ6R0laTVJFOGdFcXQ5aWF1dk9ZYUx1RlhZYW5Qb3hiMWVNLTRjdTlrYlg3aTFEYkcwcjg4VFRGUTNuYlVtZ0RDZVoxY1phbHYxaENMOGRRSlFfUXMwU0lFWU4yRzMxalhXX3NLd2lhN09SVWJWNF92TEhrTHVRc0hyQ1hrcW94aWQycUk0U3V2RGxCTFcwbHY3ZkhIMU9mTVdhMDE1UXhoOXZIZWV3YlpCZXpjU1ZDZUJSdnRtaFdLV3hQNFJNQ0FxMmlFVWFvVjhkc05DWVFIN1p3Tw?oc=5",
+      "source": "Statesman Journal",
+      "date": "Sat, 30 Mar 2019 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRmM0SVJ6R0laTVJFOGdFcXQ5aWF1dk9ZYUx1RlhZYW5Qb3hiMWVNLTRjdTlrYlg3aTFEYkcwcjg4VFRGUTNuYlVtZ0RDZVoxY1phbHYxaENMOGRRSlFfUXMwU0lFWU4yRzMxalhXX3NLd2lhN09SVWJWNF92TEhrTHVRc0hyQ1hrcW94aWQycUk0U3V2RGxCTFcwbHY3ZkhIMU9mTVdhMDE1UXhoOXZIZWV3YlpCZXpjU1ZDZUJSdnRtaFdLV3hQNFJNQ0FxMmlFVWFvVjhkc05DWVFIN1p3Tw?oc=5\" target=\"_blank\">PHOTOS: Vaccine exemption restriction bill draws protestors to Salem</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Statesman Journal</",
+      "sentiment": "negative",
+      "topics": [
+        "vaccine",
+        "exemption",
         "legislation"
       ],
       "mentioned_names": [],
@@ -5160,6 +5132,18 @@
       "legislator_ids": []
     },
     {
+      "article_id": "2a7b03c3e75d5e9d373f450cb7f18077",
+      "title": "Controversial ‘medical freedom’ movement under US spotlight - Medical Independent",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb1JnbWZLNlNsbjJIaVcxbFVuQXRqdHYxOV91NEc0NFVWOFZiTXhZeXJiQXVJcHBqLTZvcS1naDkzd1NxajVXWUI1V1AtSWh5cktUd25PeFhpbzB6UzF1R1gzVkVkbzVEYnhLTHlBQm8taTV6dk9CdS15SlBaN3VFUGstOVJCMjVqbmtnMzBDMEFRRzdkTFdhWlNoRHpiQkdsNGJCNTZJNHJxckJVNGdlaFlwQ3hiQQ?oc=5",
+      "source": "Medical Independent",
+      "date": "Sun, 13 Aug 2023 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNb1JnbWZLNlNsbjJIaVcxbFVuQXRqdHYxOV91NEc0NFVWOFZiTXhZeXJiQXVJcHBqLTZvcS1naDkzd1NxajVXWUI1V1AtSWh5cktUd25PeFhpbzB6UzF1R1gzVkVkbzVEYnhLTHlBQm8taTV6dk9CdS15SlBaN3VFUGstOVJCMjVqbmtnMzBDMEFRRzdkTFdhWlNoRHpiQkdsNGJCNTZJNHJxckJVNGdlaFlwQ3hiQQ?oc=5\" target=\"_blank\">Controversial ‘medical freedom’ movement under US spotlight</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Medical Independent</font>",
+      "sentiment": "neutral",
+      "topics": [],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
       "article_id": "fba7fdcff9a473911b44fd53a1435234",
       "title": "Ohio Governor Blocks Bill Allowing Doctors to Disagree with the Medical Opinions of State Officials - Latin Times",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVHJVSEhtMkZQbkVkcW1VeFRpa2h2RnBIQldWOXEyUHNrNWpxcWs3UlFDX0FxVTBzZmVKc2tlcnNwNVRMRU1rWV9Cd3ltWGp3Um53VUVYS1hoMC1YMUlpZ0hXX2JYTkR2RnlMRFJrQnhndTE0RE56VzN1SHc3Y1k0R1ZnZTFhajFFZl9za0liZ0RJWFktSzNuaGNZVHZwRG84bTlsZFdGajNsWjRDVXNXYm45TXRvRlhxMkE?oc=5",
@@ -5170,18 +5154,6 @@
       "topics": [
         "legislation"
       ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
-      "article_id": "2a7b03c3e75d5e9d373f450cb7f18077",
-      "title": "Controversial ‘medical freedom’ movement under US spotlight - Medical Independent",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb1JnbWZLNlNsbjJIaVcxbFVuQXRqdHYxOV91NEc0NFVWOFZiTXhZeXJiQXVJcHBqLTZvcS1naDkzd1NxajVXWUI1V1AtSWh5cktUd25PeFhpbzB6UzF1R1gzVkVkbzVEYnhLTHlBQm8taTV6dk9CdS15SlBaN3VFUGstOVJCMjVqbmtnMzBDMEFRRzdkTFdhWlNoRHpiQkdsNGJCNTZJNHJxckJVNGdlaFlwQ3hiQQ?oc=5",
-      "source": "Medical Independent",
-      "date": "Sun, 13 Aug 2023 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNb1JnbWZLNlNsbjJIaVcxbFVuQXRqdHYxOV91NEc0NFVWOFZiTXhZeXJiQXVJcHBqLTZvcS1naDkzd1NxajVXWUI1V1AtSWh5cktUd25PeFhpbzB6UzF1R1gzVkVkbzVEYnhLTHlBQm8taTV6dk9CdS15SlBaN3VFUGstOVJCMjVqbmtnMzBDMEFRRzdkTFdhWlNoRHpiQkdsNGJCNTZJNHJxckJVNGdlaFlwQ3hiQQ?oc=5\" target=\"_blank\">Controversial ‘medical freedom’ movement under US spotlight</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Medical Independent</font>",
-      "sentiment": "neutral",
-      "topics": [],
       "mentioned_names": [],
       "legislator_ids": []
     },
@@ -5200,18 +5172,6 @@
       "legislator_ids": []
     },
     {
-      "article_id": "7d22aec839160c9fa56f2c86597b161b",
-      "title": "A Doctor’s War Against the Right-Wing Medical-Freedom Movement - The New Republic",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbHZvemtrRjRRa2dhWnFGNjY2QkMwV1ZsTnJaWjZWeGV0ZTM1Q0xXcWcxcnBGejFUUC1Uc0s0bHMwc3d6TVYtUEM4RmU2Y3VCRURhMkZUaHFWSUUyU2tEYUVPZzVCc01TWjIwN1daS2ViMllpbTh2cGRKRUgxZXFtSENCeGFldVJVdkh6SHdxbw?oc=5",
-      "source": "The New Republic",
-      "date": "Tue, 28 Feb 2023 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNbHZvemtrRjRRa2dhWnFGNjY2QkMwV1ZsTnJaWjZWeGV0ZTM1Q0xXcWcxcnBGejFUUC1Uc0s0bHMwc3d6TVYtUEM4RmU2Y3VCRURhMkZUaHFWSUUyU2tEYUVPZzVCc01TWjIwN1daS2ViMllpbTh2cGRKRUgxZXFtSENCeGFldVJVdkh6SHdxbw?oc=5\" target=\"_blank\">A Doctor’s War Against the Right-Wing Medical-Freedom Movement</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New Republic</font>",
-      "sentiment": "neutral",
-      "topics": [],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
       "article_id": "8ef1130c20844ef3e8fc010f4eae56d2",
       "title": "GOP health bill pits freedom of choice against freedom from fear - USA Today",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbGVrWHJUVHQySElKTGQ5aTBvN2JiX0dYQm1LUjB1bTBLdHcxSlgwcVhnSDdUNlMzS3JEbDdxajRjVXptcGp1SWFvZTBqMnZpRm1TMmNmQlE0YWo4M3FIYWZHNm00b0I0VFJUZ0RGOHJlOGgzVnRkUGlYVFVrMFpsaDl4U1JjdENVeFcxUEdRb0drejlZRF9hTlpwTHBScUlMRFBsVEhsTkR4YUFhS3FoMmxJbG00dk4xb0FWWFFaV1lGSlpJZ1Y1bHhYSU1ESjQ?oc=5",
@@ -5222,6 +5182,18 @@
       "topics": [
         "legislation"
       ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
+      "article_id": "7d22aec839160c9fa56f2c86597b161b",
+      "title": "A Doctor’s War Against the Right-Wing Medical-Freedom Movement - The New Republic",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbHZvemtrRjRRa2dhWnFGNjY2QkMwV1ZsTnJaWjZWeGV0ZTM1Q0xXcWcxcnBGejFUUC1Uc0s0bHMwc3d6TVYtUEM4RmU2Y3VCRURhMkZUaHFWSUUyU2tEYUVPZzVCc01TWjIwN1daS2ViMllpbTh2cGRKRUgxZXFtSENCeGFldVJVdkh6SHdxbw?oc=5",
+      "source": "The New Republic",
+      "date": "Tue, 28 Feb 2023 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNbHZvemtrRjRRa2dhWnFGNjY2QkMwV1ZsTnJaWjZWeGV0ZTM1Q0xXcWcxcnBGejFUUC1Uc0s0bHMwc3d6TVYtUEM4RmU2Y3VCRURhMkZUaHFWSUUyU2tEYUVPZzVCc01TWjIwN1daS2ViMllpbTh2cGRKRUgxZXFtSENCeGFldVJVdkh6SHdxbw?oc=5\" target=\"_blank\">A Doctor’s War Against the Right-Wing Medical-Freedom Movement</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New Republic</font>",
+      "sentiment": "neutral",
+      "topics": [],
       "mentioned_names": [],
       "legislator_ids": []
     },
@@ -5430,13 +5402,13 @@
       "legislator_ids": []
     },
     {
-      "article_id": "56586c307905322a81ee6d0644e8ac9a",
-      "title": "California's climate literacy seal bill passes - National Center for Science Education",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lUHdPeTVBeE1JVWRwLVVSRkNSRmNGZW5RY2JkOWp5cU16WWs2bE1BbWpSeGI1WTFITlFzbmgyWk5NWjRucVBCckc2RHlUX0FUZ1poX3JwUDl0SHBBX2pzYXJMTF92WURvWjJMclBOQQ?oc=5",
+      "article_id": "93c41135499e17b78efa3b85005a79cf",
+      "title": "Climate change in a Michigan environmental literacy bill again - National Center for Science Education",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sd1RfSXdVT1ZiWmRIbjZlZ0dTOHBZQkFRWS14b1JvSUk1d21Uc3lJbVExUnNoRWhLNUk3aTdQa1pyWGhLYUNuVV9rTWtQMkNOWmV1anhUUGpXdU9kdTBqQ1YwZXBJWDJoclNEZlVhU3pHcmsta2UxMDJNaE9JZlU?oc=5",
       "source": "National Center for Science Education",
-      "date": "Fri, 28 Aug 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5lUHdPeTVBeE1JVWRwLVVSRkNSRmNGZW5RY2JkOWp5cU16WWs2bE1BbWpSeGI1WTFITlFzbmgyWk5NWjRucVBCckc2RHlUX0FUZ1poX3JwUDl0SHBBX2pzYXJMTF92WURvWjJMclBOQQ?oc=5\" target=\"_blank\">California's climate literacy seal bill passes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Center for Science Education</font>",
-      "sentiment": "positive",
+      "date": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1sd1RfSXdVT1ZiWmRIbjZlZ0dTOHBZQkFRWS14b1JvSUk1d21Uc3lJbVExUnNoRWhLNUk3aTdQa1pyWGhLYUNuVV9rTWtQMkNOWmV1anhUUGpXdU9kdTBqQ1YwZXBJWDJoclNEZlVhU3pHcmsta2UxMDJNaE9JZlU?oc=5\" target=\"_blank\">Climate change in a Michigan environmental literacy bill again</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Center for Science Education</font>",
+      "sentiment": "neutral",
       "topics": [
         "education",
         "legislation"
@@ -5459,12 +5431,12 @@
       "legislator_ids": []
     },
     {
-      "article_id": "93c41135499e17b78efa3b85005a79cf",
-      "title": "Climate change in a Michigan environmental literacy bill again - National Center for Science Education",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sd1RfSXdVT1ZiWmRIbjZlZ0dTOHBZQkFRWS14b1JvSUk1d21Uc3lJbVExUnNoRWhLNUk3aTdQa1pyWGhLYUNuVV9rTWtQMkNOWmV1anhUUGpXdU9kdTBqQ1YwZXBJWDJoclNEZlVhU3pHcmsta2UxMDJNaE9JZlU?oc=5",
+      "article_id": "6afa6d0fcc22956e4410485dcc38e82d",
+      "title": "\"Religious neutrality and freedom of conscience in public schools\" bill in Pennsylvania - National Center for Science Education",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWFF1UkZfRW1PMGxLZHFrS01ZMTFLRnVUQ21jOUQxOHJYVEdyMmFpZGd3R1VZRllKZU5Ud0x5SUZSbGlSZHdGMkVvbU5nS3lvZlF2Y2Q5Qlk1QkF1bUh5Nk9EUVV3MEllbFFySkRWX01hQ2hqajRVb011QUdRUXhnaEVwRTRzQ0FXT2p4amNDanJ3bmxDbzJKaA?oc=5",
       "source": "National Center for Science Education",
-      "date": "Fri, 13 Nov 2026 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1sd1RfSXdVT1ZiWmRIbjZlZ0dTOHBZQkFRWS14b1JvSUk1d21Uc3lJbVExUnNoRWhLNUk3aTdQa1pyWGhLYUNuVV9rTWtQMkNOWmV1anhUUGpXdU9kdTBqQ1YwZXBJWDJoclNEZlVhU3pHcmsta2UxMDJNaE9JZlU?oc=5\" target=\"_blank\">Climate change in a Michigan environmental literacy bill again</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Center for Science Education</font>",
+      "date": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQWFF1UkZfRW1PMGxLZHFrS01ZMTFLRnVUQ21jOUQxOHJYVEdyMmFpZGd3R1VZRllKZU5Ud0x5SUZSbGlSZHdGMkVvbU5nS3lvZlF2Y2Q5Qlk1QkF1bUh5Nk9EUVV3MEllbFFySkRWX01hQ2hqajRVb011QUdRUXhnaEVwRTRzQ0FXT2p4amNDanJ3bmxDbzJKaA?oc=5\" target=\"_blank\">\"Religious neutrality and freedom of conscience in public schools\" bill in Pennsylvania</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Center for Science Education</font>",
       "sentiment": "neutral",
       "topics": [
         "education",
@@ -5474,13 +5446,13 @@
       "legislator_ids": []
     },
     {
-      "article_id": "6afa6d0fcc22956e4410485dcc38e82d",
-      "title": "\"Religious neutrality and freedom of conscience in public schools\" bill in Pennsylvania - National Center for Science Education",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWFF1UkZfRW1PMGxLZHFrS01ZMTFLRnVUQ21jOUQxOHJYVEdyMmFpZGd3R1VZRllKZU5Ud0x5SUZSbGlSZHdGMkVvbU5nS3lvZlF2Y2Q5Qlk1QkF1bUh5Nk9EUVV3MEllbFFySkRWX01hQ2hqajRVb011QUdRUXhnaEVwRTRzQ0FXT2p4amNDanJ3bmxDbzJKaA?oc=5",
+      "article_id": "56586c307905322a81ee6d0644e8ac9a",
+      "title": "California's climate literacy seal bill passes - National Center for Science Education",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lUHdPeTVBeE1JVWRwLVVSRkNSRmNGZW5RY2JkOWp5cU16WWs2bE1BbWpSeGI1WTFITlFzbmgyWk5NWjRucVBCckc2RHlUX0FUZ1poX3JwUDl0SHBBX2pzYXJMTF92WURvWjJMclBOQQ?oc=5",
       "source": "National Center for Science Education",
-      "date": "Mon, 16 Nov 2026 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQWFF1UkZfRW1PMGxLZHFrS01ZMTFLRnVUQ21jOUQxOHJYVEdyMmFpZGd3R1VZRllKZU5Ud0x5SUZSbGlSZHdGMkVvbU5nS3lvZlF2Y2Q5Qlk1QkF1bUh5Nk9EUVV3MEllbFFySkRWX01hQ2hqajRVb011QUdRUXhnaEVwRTRzQ0FXT2p4amNDanJ3bmxDbzJKaA?oc=5\" target=\"_blank\">\"Religious neutrality and freedom of conscience in public schools\" bill in Pennsylvania</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Center for Science Education</font>",
-      "sentiment": "neutral",
+      "date": "Fri, 28 Aug 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5lUHdPeTVBeE1JVWRwLVVSRkNSRmNGZW5RY2JkOWp5cU16WWs2bE1BbWpSeGI1WTFITlFzbmgyWk5NWjRucVBCckc2RHlUX0FUZ1poX3JwUDl0SHBBX2pzYXJMTF92WURvWjJMclBOQQ?oc=5\" target=\"_blank\">California's climate literacy seal bill passes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Center for Science Education</font>",
+      "sentiment": "positive",
       "topics": [
         "education",
         "legislation"
@@ -5695,20 +5667,6 @@
       "legislator_ids": []
     },
     {
-      "article_id": "130c5a5b537fc85100be77f59995b754",
-      "title": "What Connecticut's New AI Law Means for K-12 and Higher Ed - GovTech",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU2w1YmRIYXliSHNPM2NTSWxmQzl3UTQwWDd3Rkl6Q3dBbHd0dF9mZW53UHRlamVvV0dQU1lQa2NXU0t5cy05VUkyUXBfYzByU3YtYUxHZmhTNG5NeUVHT0l1WWNkcnRoZUtKbTJ6bjNiblBPRE1NRXVFSjVOMFZoQWkzM3dhS0hxX1Q5eUt1a2NmSmpuc3c?oc=5",
-      "source": "GovTech",
-      "date": "Mon, 08 Jun 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNU2w1YmRIYXliSHNPM2NTSWxmQzl3UTQwWDd3Rkl6Q3dBbHd0dF9mZW53UHRlamVvV0dQU1lQa2NXU0t5cy05VUkyUXBfYzByU3YtYUxHZmhTNG5NeUVHT0l1WWNkcnRoZUtKbTJ6bjNiblBPRE1NRXVFSjVOMFZoQWkzM3dhS0hxX1Q5eUt1a2NmSmpuc3c?oc=5\" target=\"_blank\">What Connecticut's New AI Law Means for K-12 and Higher Ed</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GovTech</font>",
-      "sentiment": "neutral",
-      "topics": [
-        "legislation"
-      ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
       "article_id": "23fc621e2d9169ece9a7cfa666088403",
       "title": "Climate education legislation advances in Massachusetts - National Center for Science Education",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52bWJ0QlEzVG9SdnJKS0tKYUdmUmhYN08tT2NGa1JvSVJXZUZyV0sxQy1PbUJ0bmhpT3dmYWdjRXdtZWJPS1hIYUEwY2ZqVnpaNkdwNFN5OXVJN1lWSDNNU2kzS1RrV3FkVXFsNnUwLThDNE15eUduYw?oc=5",
@@ -5718,6 +5676,20 @@
       "sentiment": "neutral",
       "topics": [
         "education",
+        "legislation"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
+      "article_id": "130c5a5b537fc85100be77f59995b754",
+      "title": "What Connecticut's New AI Law Means for K-12 and Higher Ed - GovTech",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU2w1YmRIYXliSHNPM2NTSWxmQzl3UTQwWDd3Rkl6Q3dBbHd0dF9mZW53UHRlamVvV0dQU1lQa2NXU0t5cy05VUkyUXBfYzByU3YtYUxHZmhTNG5NeUVHT0l1WWNkcnRoZUtKbTJ6bjNiblBPRE1NRXVFSjVOMFZoQWkzM3dhS0hxX1Q5eUt1a2NmSmpuc3c?oc=5",
+      "source": "GovTech",
+      "date": "Mon, 08 Jun 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNU2w1YmRIYXliSHNPM2NTSWxmQzl3UTQwWDd3Rkl6Q3dBbHd0dF9mZW53UHRlamVvV0dQU1lQa2NXU0t5cy05VUkyUXBfYzByU3YtYUxHZmhTNG5NeUVHT0l1WWNkcnRoZUtKbTJ6bjNiblBPRE1NRXVFSjVOMFZoQWkzM3dhS0hxX1Q5eUt1a2NmSmpuc3c?oc=5\" target=\"_blank\">What Connecticut's New AI Law Means for K-12 and Higher Ed</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GovTech</font>",
+      "sentiment": "neutral",
+      "topics": [
         "legislation"
       ],
       "mentioned_names": [],
@@ -5749,9 +5721,7 @@
       "topics": [
         "legislation"
       ],
-      "mentioned_names": [
-        "Melanie Miller"
-      ],
+      "mentioned_names": [],
       "legislator_ids": []
     },
     {
@@ -5829,12 +5799,12 @@
       "legislator_ids": []
     },
     {
-      "article_id": "d38facb91104074a240216a328f59280",
-      "title": "Climate change education legislation in Wisconsin - National Center for Science Education",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DWU9SVHdURjVVV09ES3pqNElieFNSQ3lTOHlLWl9BbUNralU1RUthdVRxYXlvbkwycThmMy1pUk85LWQ1ZXBXMkh2M2lUTTVkU3ZaeHg1UUoweDRKTlNwWDN2Y0gwd3NDb1gzLWtTQjJQYlk?oc=5",
+      "article_id": "f1093629d349cc4d5ca5874b9b5b56a9",
+      "title": "A bill requiring climate change in New Jersey public higher education - National Center for Science Education",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNm1kaXk5REduZEVabEN3amZ5WW1kaXlsUkZtNnlrNTRpWTgzdGU4R0VUM0NPUmtlQ1NKd3VWTXVPbjNTS1NtUjJ0NVViaGE0cDZUeFVuV1dvMkR5SThidVpWWldmLUNnUU1Pc2sydlRBNDlsdXNiUGVGMVVieUFnREFhcDIzZEl3?oc=5",
       "source": "National Center for Science Education",
-      "date": "Fri, 15 Dec 2023 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE9DWU9SVHdURjVVV09ES3pqNElieFNSQ3lTOHlLWl9BbUNralU1RUthdVRxYXlvbkwycThmMy1pUk85LWQ1ZXBXMkh2M2lUTTVkU3ZaeHg1UUoweDRKTlNwWDN2Y0gwd3NDb1gzLWtTQjJQYlk?oc=5\" target=\"_blank\">Climate change education legislation in Wisconsin</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Center for Science Education</font>",
+      "date": "Fri, 07 Nov 2025 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNm1kaXk5REduZEVabEN3amZ5WW1kaXlsUkZtNnlrNTRpWTgzdGU4R0VUM0NPUmtlQ1NKd3VWTXVPbjNTS1NtUjJ0NVViaGE0cDZUeFVuV1dvMkR5SThidVpWWldmLUNnUU1Pc2sydlRBNDlsdXNiUGVGMVVieUFnREFhcDIzZEl3?oc=5\" target=\"_blank\">A bill requiring climate change in New Jersey public higher education</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Center for Science Education</font>",
       "sentiment": "neutral",
       "topics": [
         "education",
@@ -5859,21 +5829,6 @@
       "legislator_ids": []
     },
     {
-      "article_id": "f1093629d349cc4d5ca5874b9b5b56a9",
-      "title": "A bill requiring climate change in New Jersey public higher education - National Center for Science Education",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNm1kaXk5REduZEVabEN3amZ5WW1kaXlsUkZtNnlrNTRpWTgzdGU4R0VUM0NPUmtlQ1NKd3VWTXVPbjNTS1NtUjJ0NVViaGE0cDZUeFVuV1dvMkR5SThidVpWWldmLUNnUU1Pc2sydlRBNDlsdXNiUGVGMVVieUFnREFhcDIzZEl3?oc=5",
-      "source": "National Center for Science Education",
-      "date": "Fri, 07 Nov 2025 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNm1kaXk5REduZEVabEN3amZ5WW1kaXlsUkZtNnlrNTRpWTgzdGU4R0VUM0NPUmtlQ1NKd3VWTXVPbjNTS1NtUjJ0NVViaGE0cDZUeFVuV1dvMkR5SThidVpWWldmLUNnUU1Pc2sydlRBNDlsdXNiUGVGMVVieUFnREFhcDIzZEl3?oc=5\" target=\"_blank\">A bill requiring climate change in New Jersey public higher education</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Center for Science Education</font>",
-      "sentiment": "neutral",
-      "topics": [
-        "education",
-        "legislation"
-      ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
       "article_id": "fa2d9569a2a10a02af253be6674ee9d9",
       "title": "West Virginia opens the door to teaching intelligent design - Science | AAAS",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcmpjVEMwLTJoTTRXbkItcEQxdWQ5c2xHYnp6Q0c5dWV3bjBaNGlLZElLSGZYZHZRamZWSktaaGwwYWNhQWU1TUZHcGt1elpRYlVDRC1wQWl5UnBuMndDT1QyS1cyMFc1R2QwalBWaTJwZUs4dURFX2hGWWlrMklHcWw5RjJNeUpNc0tKSmFqZGFfenY3Wm9R?oc=5",
@@ -5883,21 +5838,6 @@
       "sentiment": "neutral",
       "topics": [
         "education"
-      ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
-      "article_id": "ec7aaf7c019fdf4da1a58f892ca79d5a",
-      "title": "Wisconsin legislation that threatens science education passes Senate - National Center for Science Education",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOGxTUE9wVC1FcW53VmVPYnBlT0RHYkcwZUlqSGhrc19vaDF2TGF1dW1WdVJBbmZqb1MzVDFxVnNVeUFzTThnVjVhVWJzVkx1MFhXTC1EblI2cEp6YnUwN3R1a1pMMkw4RDc2UDVnbDdWUENsdWYzMzJyaTlDaHd1VGdxY05IOW8?oc=5",
-      "source": "National Center for Science Education",
-      "date": "Fri, 23 Feb 2024 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQOGxTUE9wVC1FcW53VmVPYnBlT0RHYkcwZUlqSGhrc19vaDF2TGF1dW1WdVJBbmZqb1MzVDFxVnNVeUFzTThnVjVhVWJzVkx1MFhXTC1EblI2cEp6YnUwN3R1a1pMMkw4RDc2UDVnbDdWUENsdWYzMzJyaTlDaHd1VGdxY05IOW8?oc=5\" target=\"_blank\">Wisconsin legislation that threatens science education passes Senate</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Center for Science Education</font>",
-      "sentiment": "positive",
-      "topics": [
-        "education",
-        "legislation"
       ],
       "mentioned_names": [],
       "legislator_ids": []
@@ -6357,9 +6297,7 @@
       "topics": [
         "legislation"
       ],
-      "mentioned_names": [
-        "Melanie Miller"
-      ],
+      "mentioned_names": [],
       "legislator_ids": []
     },
     {
@@ -6479,12 +6417,42 @@
       "legislator_ids": []
     },
     {
+      "article_id": "d7699ab8bfe9d2ab36d34b8b6992d2b0",
+      "title": "Bill mandating computer science education comes up short - The FAMUAN",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMmdNOTdPZG4zYmtEdG9BbzY0bG9qOHg2aWZCc25qNHdsVUtQRko1NFBQSkZMdWI5ZVEzUVZUSkQtM01vU0NXYU45OXFZS2NWTmZ2SmlkcEh3eXh5Nk5lUF8zVmtEekhrZXg3RHkyeGJqVlh5WktSNS1yNS1vajk2WFNEQmh5bFVheVJSdTdOSnRnNnN1elF4QXpRamdpSVdFTEE?oc=5",
+      "source": "The FAMUAN",
+      "date": "Thu, 07 Mar 2024 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQMmdNOTdPZG4zYmtEdG9BbzY0bG9qOHg2aWZCc25qNHdsVUtQRko1NFBQSkZMdWI5ZVEzUVZUSkQtM01vU0NXYU45OXFZS2NWTmZ2SmlkcEh3eXh5Nk5lUF8zVmtEekhrZXg3RHkyeGJqVlh5WktSNS1yNS1vajk2WFNEQmh5bFVheVJSdTdOSnRnNnN1elF4QXpRamdpSVdFTEE?oc=5\" target=\"_blank\">Bill mandating computer science education comes up short</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The FAMUAN</font>",
+      "sentiment": "neutral",
+      "topics": [
+        "education",
+        "legislation"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
       "article_id": "143f09634fb81963dfa9a67304254a92",
       "title": "The Climate Change Education Act returns to the Senate again - National Center for Science Education",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBOZUcwakxfUFA1RnVrRVY2Njh0OWNBOXFYbjYxVUtWdzNKVzRwci03ajBka1VLRzk0bUVHbXhnNjFaODk2ZHlDNGcxSVNkVFJkajR1VEtJVHV4aEk5dW11OEVaQjA1RDF4Q2VqcjVqX3Nmem1O?oc=5",
       "source": "National Center for Science Education",
       "date": "Sun, 28 Mar 2021 07:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBOZUcwakxfUFA1RnVrRVY2Njh0OWNBOXFYbjYxVUtWdzNKVzRwci03ajBka1VLRzk0bUVHbXhnNjFaODk2ZHlDNGcxSVNkVFJkajR1VEtJVHV4aEk5dW11OEVaQjA1RDF4Q2VqcjVqX3Nmem1O?oc=5\" target=\"_blank\">The Climate Change Education Act returns to the Senate again</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">National Center for Science Education</font>",
+      "sentiment": "neutral",
+      "topics": [
+        "education",
+        "legislation"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
+      "article_id": "c7bdb44971ac88eb2fe51a48ea55ed71",
+      "title": "Why Some Teachers’ Unions Oppose ‘Science of Reading’ Legislation - Education Week",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdXpoV1NyVV9rT3VqZ3pfRGtjazJyelJmVXF1RllYcDdyc1hGMUx0cUZsb0htZHdaRHlDRWh6MV9INVk0bkQ3dTVmVndJMG40SENQMElCdmdORVRfTGlJSFhyNnRFVFVSQlBLUFJCN0RMSVI4bE1JS0VkVkhaNjhwLUpOTFdLSEQzMnNiOFByMkVqem1ldTIxOVRIMDZMekR3VXkxbHJmZklGNzZpaGY3dw?oc=5",
+      "source": "Education Week",
+      "date": "Tue, 28 Mar 2023 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOdXpoV1NyVV9rT3VqZ3pfRGtjazJyelJmVXF1RllYcDdyc1hGMUx0cUZsb0htZHdaRHlDRWh6MV9INVk0bkQ3dTVmVndJMG40SENQMElCdmdORVRfTGlJSFhyNnRFVFVSQlBLUFJCN0RMSVI4bE1JS0VkVkhaNjhwLUpOTFdLSEQzMnNiOFByMkVqem1ldTIxOVRIMDZMekR3VXkxbHJmZklGNzZpaGY3dw?oc=5\" target=\"_blank\">Why Some Teachers’ Unions Oppose ‘Science of Reading’ Legislation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Education Week</font>",
       "sentiment": "neutral",
       "topics": [
         "education",
@@ -6516,21 +6484,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeTlUT1hVSGxNa3cyLU42OS1ycFd1bDQwLTNyOVEtX0pSWVZoWlBOYkp6R1pqa2JRRXBEZTEwZ011TDgtYUVJZ0tDbnpQMXZ0NTRRTDl4OWItNTNTX1pqeXNPYXhWTjhzMnRDU2xkRk44c01sbUFjRV82eFI5ZDZxbHhNVk9Ka0FTNDc0Ukt5MVpOZ05iMG1DOV9pNk5JbENyZkIwVFRsNFNOX0xMbDJSb1NLUjBieDNOWXRXcFJfQThrRDZqWTZwb09NcnNsdDZ0akMzVTFDN09WNEY1cGFyQ09oY3Jhdw?oc=5\" target=\"_blank\">Children Win with Gov. Whitmer’s Signature of Historic Literacy/Dyslexia Law</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sta",
       "sentiment": "neutral",
       "topics": [
-        "legislation"
-      ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
-      "article_id": "d7699ab8bfe9d2ab36d34b8b6992d2b0",
-      "title": "Bill mandating computer science education comes up short - The FAMUAN",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMmdNOTdPZG4zYmtEdG9BbzY0bG9qOHg2aWZCc25qNHdsVUtQRko1NFBQSkZMdWI5ZVEzUVZUSkQtM01vU0NXYU45OXFZS2NWTmZ2SmlkcEh3eXh5Nk5lUF8zVmtEekhrZXg3RHkyeGJqVlh5WktSNS1yNS1vajk2WFNEQmh5bFVheVJSdTdOSnRnNnN1elF4QXpRamdpSVdFTEE?oc=5",
-      "source": "The FAMUAN",
-      "date": "Thu, 07 Mar 2024 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQMmdNOTdPZG4zYmtEdG9BbzY0bG9qOHg2aWZCc25qNHdsVUtQRko1NFBQSkZMdWI5ZVEzUVZUSkQtM01vU0NXYU45OXFZS2NWTmZ2SmlkcEh3eXh5Nk5lUF8zVmtEekhrZXg3RHkyeGJqVlh5WktSNS1yNS1vajk2WFNEQmh5bFVheVJSdTdOSnRnNnN1elF4QXpRamdpSVdFTEE?oc=5\" target=\"_blank\">Bill mandating computer science education comes up short</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The FAMUAN</font>",
-      "sentiment": "neutral",
-      "topics": [
-        "education",
         "legislation"
       ],
       "mentioned_names": [],
@@ -6594,6 +6547,20 @@
       "legislator_ids": []
     },
     {
+      "article_id": "a6cc53906b692dd67a99a8b4883dc071",
+      "title": "Bill Nye on his 'codebreaker' mom and how science teachers can change the world - PBS",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdnh1YzNnSVVBNExYcUtWalFJb3JsWVRZTDN0by14X3FtU3pLY1BpWHlBdE5UeU9CT2lpdUhCV290M29fY25rSGMxa0U2T2ZzMmZqMkg0b294QU5aOVFoX2huRzFhOTU0WHRHdmRmN0VzMTJzMXJ0a1hRcWVmOVVleV8xaVZjcFdVWDJQcnR6SmxoaWVvWHlmMi14MNIBoAFBVV95cUxNQXc3R0RPM0x0Q29hMURoUW1RZXBWWEZfNVpCRFFSRUVHa3RTQVBkbGw5UXprZUtxTlNObnY0bU1ORnZSdWRRMjlWb0R3bWduOUNleUtiTk1VVkdFX29ZOWU1RF9SX1YzYVBQdFJGRDQ3c1BPd0tOWjQwaGZycTdTT0VMbXJHT1VEVVNKd3UxOVVFUjBrZjR3cmlIZHBlMXM0?oc=5",
+      "source": "PBS",
+      "date": "Mon, 03 Apr 2017 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPdnh1YzNnSVVBNExYcUtWalFJb3JsWVRZTDN0by14X3FtU3pLY1BpWHlBdE5UeU9CT2lpdUhCV290M29fY25rSGMxa0U2T2ZzMmZqMkg0b294QU5aOVFoX2huRzFhOTU0WHRHdmRmN0VzMTJzMXJ0a1hRcWVmOVVleV8xaVZjcFdVWDJQcnR6SmxoaWVvWHlmMi14MNIBoAFBVV95cUxNQXc3R0RPM0x0Q29hMURoUW1RZXBWWEZfNVpCRFFSRUVHa3RTQVBkbGw5UXprZUtxTlNObnY0bU1ORnZSdWRRMjlWb0R3bWduOUNleUtiTk1VVkdFX29ZOWU1RF9SX1YzYVBQdFJGRDQ3c1BPd0tOWjQwaGZycTdTT0VMbXJHT1VEVVNKd3UxOVVFUjBrZjR3cmlIZHBlMXM0?oc=5\" target=\"_blank\"",
+      "sentiment": "neutral",
+      "topics": [
+        "legislation"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
       "article_id": "01d399be0343f3ab84641739819b70bc",
       "title": "\"One Hundred Years of Anti-Evolution Legislation Are More Than Enough\" - National Center for Science Education",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMVpNZnAtTmhzcDFDSTZ4bi1mVDhmeVNRa2pYS3N0Umx6SFBLQTM3QW5wWGt1ZmdTVW1tMzl5aFJhTk1SakpPQ0xwcGp4alRjMnpHcDZGbFhpV3dJZjFXSXJEbnJTdVJPTFhESnZsYXQ0RVRjVU5tblpTRXpQZFVyb1NLdw?oc=5",
@@ -6603,20 +6570,6 @@
       "sentiment": "neutral",
       "topics": [
         "education",
-        "legislation"
-      ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
-      "article_id": "a6cc53906b692dd67a99a8b4883dc071",
-      "title": "Bill Nye on his 'codebreaker' mom and how science teachers can change the world - PBS",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdnh1YzNnSVVBNExYcUtWalFJb3JsWVRZTDN0by14X3FtU3pLY1BpWHlBdE5UeU9CT2lpdUhCV290M29fY25rSGMxa0U2T2ZzMmZqMkg0b294QU5aOVFoX2huRzFhOTU0WHRHdmRmN0VzMTJzMXJ0a1hRcWVmOVVleV8xaVZjcFdVWDJQcnR6SmxoaWVvWHlmMi14MNIBoAFBVV95cUxNQXc3R0RPM0x0Q29hMURoUW1RZXBWWEZfNVpCRFFSRUVHa3RTQVBkbGw5UXprZUtxTlNObnY0bU1ORnZSdWRRMjlWb0R3bWduOUNleUtiTk1VVkdFX29ZOWU1RF9SX1YzYVBQdFJGRDQ3c1BPd0tOWjQwaGZycTdTT0VMbXJHT1VEVVNKd3UxOVVFUjBrZjR3cmlIZHBlMXM0?oc=5",
-      "source": "PBS",
-      "date": "Mon, 03 Apr 2017 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPdnh1YzNnSVVBNExYcUtWalFJb3JsWVRZTDN0by14X3FtU3pLY1BpWHlBdE5UeU9CT2lpdUhCV290M29fY25rSGMxa0U2T2ZzMmZqMkg0b294QU5aOVFoX2huRzFhOTU0WHRHdmRmN0VzMTJzMXJ0a1hRcWVmOVVleV8xaVZjcFdVWDJQcnR6SmxoaWVvWHlmMi14MNIBoAFBVV95cUxNQXc3R0RPM0x0Q29hMURoUW1RZXBWWEZfNVpCRFFSRUVHa3RTQVBkbGw5UXprZUtxTlNObnY0bU1ORnZSdWRRMjlWb0R3bWduOUNleUtiTk1VVkdFX29ZOWU1RF9SX1YzYVBQdFJGRDQ3c1BPd0tOWjQwaGZycTdTT0VMbXJHT1VEVVNKd3UxOVVFUjBrZjR3cmlIZHBlMXM0?oc=5\" target=\"_blank\"",
-      "sentiment": "neutral",
-      "topics": [
         "legislation"
       ],
       "mentioned_names": [],
@@ -6709,6 +6662,20 @@
       "legislator_ids": []
     },
     {
+      "article_id": "9f9895d3fe9073c94a491a6f4471924c",
+      "title": "Biologist Receives National Award for Innovation in Science Education - CSUF News",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUkZVVDFaM3ljakhuNWlpWFNIMnVXZ3ZMVnRWS0h5cU5ULVNVSC1Qb244NjJFdHBIY0RWY0lQRDE3TWpJNmgtZC1fclJaUHlWaFY0MHlsQ21GbFprYUtXcWJLSUc1dmsxdEE?oc=5",
+      "source": "CSUF News",
+      "date": "Wed, 31 Jan 2018 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUkZVVDFaM3ljakhuNWlpWFNIMnVXZ3ZMVnRWS0h5cU5ULVNVSC1Qb244NjJFdHBIY0RWY0lQRDE3TWpJNmgtZC1fclJaUHlWaFY0MHlsQ21GbFprYUtXcWJLSUc1dmsxdEE?oc=5\" target=\"_blank\">Biologist Receives National Award for Innovation in Science Education</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSUF News</font>",
+      "sentiment": "neutral",
+      "topics": [
+        "education"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
       "article_id": "9d2bab38c53a89d7ad56bb7c2429ff36",
       "title": "New York expands vaccine requirements for children who go to summer camps - Baltimore Sun",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMnp4RF9QSENPaUdoTzVGQ0wyUzludWxPYWxlaFdjZ2dGb0p1RFpFc0lmWEFTOGZNc1BFR3IyQlBidTBXNDlleF83dWh1dGhLN3puQV82XzNtM2oxSEN6SWJIRDFGMERsMEdhS2tVOTUzZjkyb2pnVVlNNVhLT1EyeEp0Y0VHUlgwb2szR3dFa3NzNkR3Y0tPcnBZQUY5Q3FZWUllUGx1ckZqWG1rbXZjbXdZRlA?oc=5",
@@ -6751,9 +6718,7 @@
         "mandate",
         "legislation"
       ],
-      "mentioned_names": [
-        "Tom Barrett"
-      ],
+      "mentioned_names": [],
       "legislator_ids": []
     },
     {
@@ -6784,6 +6749,23 @@
         "vaccine",
         "mandate",
         "education",
+        "legislation"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
+      "article_id": "8a1aef3150db18a560e84ebb2187f237",
+      "title": "Florida bill would expand vaccine exemptions but keep mandates in law - Miami Herald",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YT3hKckRHa2k5c3ZTS1NSeG5OLUI0UW5kdnU0bmw0U19oVVZyeGZhMDhMeXdObnZxVmZsNzdySm1ESDRwMHhycFNxc3pqQThzX1YzeWJTLW1yVk5sdTRodjZfaHZ2aFl2bTZPdmozUXBOaHBqLU84YUdKaGYxTmfSAX9BVV95cUxPaWU2QTdndjRtRFR6OUh1TncteEZrcjQ5a3VWbEF4ZE9DbWhRajR3TjhMVHNFT1Y5b3FiU0YxamxFbWhuN0FrcmJaSEhNZVlfbmhuYXNYYXJFV1lSVjZqeEpITXRZUU50SWUtaVlYOUZJMzM4c0lReVZ0XzhPQ1E4?oc=5",
+      "source": "Miami Herald",
+      "date": "Mon, 26 Jan 2026 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5YT3hKckRHa2k5c3ZTS1NSeG5OLUI0UW5kdnU0bmw0U19oVVZyeGZhMDhMeXdObnZxVmZsNzdySm1ESDRwMHhycFNxc3pqQThzX1YzeWJTLW1yVk5sdTRodjZfaHZ2aFl2bTZPdmozUXBOaHBqLU84YUdKaGYxTmfSAX9BVV95cUxPaWU2QTdndjRtRFR6OUh1TncteEZrcjQ5a3VWbEF4ZE9DbWhRajR3TjhMVHNFT1Y5b3FiU0YxamxFbWhuN0FrcmJaSEhNZVlfbmhuYXNYYXJFV1lSVjZqeEpITXRZUU50SWUtaVlYOUZJMzM4c0lReVZ0XzhPQ1E4?oc=5\" target=\"_blank\">Florida bill would expand vaccine exemptions but keep mandates in law</a>&nbsp;&nbs",
+      "sentiment": "negative",
+      "topics": [
+        "vaccine",
+        "mandate",
+        "exemption",
         "legislation"
       ],
       "mentioned_names": [],
@@ -7212,6 +7194,21 @@
       "legislator_ids": []
     },
     {
+      "article_id": "f045820deb357f8faf3c69beeafeba98",
+      "title": "DeSantis' redistricting map in Florida session; AI, vaccine bills dropped - Tallahassee Democrat",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZjJlMjNTWlRIQk5CNjNQd3pEWEVRaGJNVmtJUHprU0hrX0RKVzljU3RuOURWSjFrX0UwTTdlQlEtM3BMd01lUFFwVkREeDZUakN3c0JqX2g1cGJzbnl0dGZSUDVYSGRUZ2Izc2NIS2VsakJBRzByRjJ1VHpyUVR5bklJcWZ5UWE4N0ZxTldFUVlvRFRWWUs2eXBGLWxUQWl3b01NVUJQQVlHQ3pMWFB1enI2NElWczdfN2JQTjd6UDlIeWhVaGJFWA?oc=5",
+      "source": "Tallahassee Democrat",
+      "date": "Tue, 28 Apr 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZjJlMjNTWlRIQk5CNjNQd3pEWEVRaGJNVmtJUHprU0hrX0RKVzljU3RuOURWSjFrX0UwTTdlQlEtM3BMd01lUFFwVkREeDZUakN3c0JqX2g1cGJzbnl0dGZSUDVYSGRUZ2Izc2NIS2VsakJBRzByRjJ1VHpyUVR5bklJcWZ5UWE4N0ZxTldFUVlvRFRWWUs2eXBGLWxUQWl3b01NVUJQQVlHQ3pMWFB1enI2NElWczdfN2JQTjd6UDlIeWhVaGJFWA?oc=5\" target=\"_blank\">DeSantis' redistricting map in Florida session; AI, vaccine bills dropped</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tallahassee Democrat</font>",
+      "sentiment": "neutral",
+      "topics": [
+        "vaccine",
+        "legislation"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
       "article_id": "5ca303173d49c3d32ed201031674c8ad",
       "title": "CT vaccine bill involving religious freedom law passed through House - CT Insider",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTkhqeUYxRHY3cWxCeEdhMnV3azdvSjhMSzBqY0lYX00wX09YQndkNWE1S0RyeV9uUTF2SmVLdlFwUGZRUHNDdmVkTkVJVXlvaEpjelNNZnlqUVFHYXBZWGYxSVJVTElWbHRocnFlcjV1QUJxVGtzbDJxN3ZWUVQwcWpWQmV0a1ludWVwVk13WDNwcXRGZG5pT2h4VDdBV1hJam9SVTJvM0JOUQ?oc=5",
@@ -7367,9 +7364,7 @@
         "mandate",
         "legislation"
       ],
-      "mentioned_names": [
-        "Marsha Blackburn"
-      ],
+      "mentioned_names": [],
       "legislator_ids": []
     },
     {
@@ -7435,6 +7430,21 @@
       "legislator_ids": []
     },
     {
+      "article_id": "8ab739b97d9b6d248e9805f866d5d6aa",
+      "title": "Push for Texas to weaken vaccine mandates persists as measles surge - The Texas Tribune",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSjFVSVE1cXZpb3AtUGJwUV8yQmhGYkxiUUVncm1IbDl6TkFmLTRUamFuNVVkVWMzcXVaUGU0R0RLclB2SXBvM29pcEpkdnFvRmkzYmVqeEhpQ2ZGbU9ISDFUdTRVQ2FPOWlyWEFZYktwNWF6UTJOWlRrZU8wRVRIMQ?oc=5",
+      "source": "The Texas Tribune",
+      "date": "Wed, 09 Apr 2025 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOSjFVSVE1cXZpb3AtUGJwUV8yQmhGYkxiUUVncm1IbDl6TkFmLTRUamFuNVVkVWMzcXVaUGU0R0RLclB2SXBvM29pcEpkdnFvRmkzYmVqeEhpQ2ZGbU9ISDFUdTRVQ2FPOWlyWEFZYktwNWF6UTJOWlRrZU8wRVRIMQ?oc=5\" target=\"_blank\">Push for Texas to weaken vaccine mandates persists as measles surge</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Texas Tribune</font>",
+      "sentiment": "neutral",
+      "topics": [
+        "vaccine",
+        "mandate"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
       "article_id": "c3e372690737b2134c0c9842d17e0eb6",
       "title": "Congress on track to scrap Pentagon’s COVID-19 vaccine mandate in defense bill - Tennessee Lookout",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa25GZUtNYnhKLTc5Ukt3T1BiUEM5VTAxbHp3MVBMdUoyRm5TcXlJRy02eW5qY0lnOXhPR3dRXzkzamlVUlNTTU9xeld1QWV5RHd2U1NFN0NfTjZENWU3QURCeWNTdmNVd1pqTWxGejV3Qk9pUUtXdWdnN2dyd1dqYkFXTHpzZVRhWlFQZzFxZEVhNXh2NGZiVzRtbjhUeUZjQVotVFFnNWtuYUpLbU14dEVWRU1JU2V4OGc?oc=5",
@@ -7446,21 +7456,6 @@
         "vaccine",
         "mandate",
         "legislation"
-      ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
-      "article_id": "8ab739b97d9b6d248e9805f866d5d6aa",
-      "title": "Push for Texas to weaken vaccine mandates persists as measles surge - The Texas Tribune",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSjFVSVE1cXZpb3AtUGJwUV8yQmhGYkxiUUVncm1IbDl6TkFmLTRUamFuNVVkVWMzcXVaUGU0R0RLclB2SXBvM29pcEpkdnFvRmkzYmVqeEhpQ2ZGbU9ISDFUdTRVQ2FPOWlyWEFZYktwNWF6UTJOWlRrZU8wRVRIMQ?oc=5",
-      "source": "The Texas Tribune",
-      "date": "Wed, 09 Apr 2025 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOSjFVSVE1cXZpb3AtUGJwUV8yQmhGYkxiUUVncm1IbDl6TkFmLTRUamFuNVVkVWMzcXVaUGU0R0RLclB2SXBvM29pcEpkdnFvRmkzYmVqeEhpQ2ZGbU9ISDFUdTRVQ2FPOWlyWEFZYktwNWF6UTJOWlRrZU8wRVRIMQ?oc=5\" target=\"_blank\">Push for Texas to weaken vaccine mandates persists as measles surge</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Texas Tribune</font>",
-      "sentiment": "neutral",
-      "topics": [
-        "vaccine",
-        "mandate"
       ],
       "mentioned_names": [],
       "legislator_ids": []
@@ -7622,21 +7617,6 @@
       "legislator_ids": []
     },
     {
-      "article_id": "8e5193f0949fdfd76a0b1193d9d10f41",
-      "title": "Politics and Pandemic Fatigue Doom California’s Covid Vaccine Mandates - California Healthline",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON3FCbGdzYlNtNjNXZ3k2UkF0SVZxT3poRGxmemZoeUpzLVk1eHowSEtQc2hKckhiNUNzUGhxTkFiTTFNNnF3djBXaWRYZG5maDhydjFIVmtCT3JCdWxrNlVPVDk5UE9McUkwLXR1Y01HVVJuMXdDZkhkV2tneTU3dkxoQzIzYTh6QnhrV2liV3pGUF9SOWtWLXpUdWd2eXdPYWRSVWdveVJVdWFxbjRIWmpiQUw5T1U?oc=5",
-      "source": "California Healthline",
-      "date": "Fri, 27 May 2022 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxON3FCbGdzYlNtNjNXZ3k2UkF0SVZxT3poRGxmemZoeUpzLVk1eHowSEtQc2hKckhiNUNzUGhxTkFiTTFNNnF3djBXaWRYZG5maDhydjFIVmtCT3JCdWxrNlVPVDk5UE9McUkwLXR1Y01HVVJuMXdDZkhkV2tneTU3dkxoQzIzYTh6QnhrV2liV3pGUF9SOWtWLXpUdWd2eXdPYWRSVWdveVJVdWFxbjRIWmpiQUw5T1U?oc=5\" target=\"_blank\">Politics and Pandemic Fatigue Doom California’s Covid Vaccine Mandates</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">California Healthline</font>",
-      "sentiment": "neutral",
-      "topics": [
-        "vaccine",
-        "mandate"
-      ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
       "article_id": "f4daf34f220b6a4bdefcaf516696965b",
       "title": "Courts may deliver the anti-vaccine movement’s biggest win - The Washington Post",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTkV2YjJsQ2dkRi1XbW5PSXpUZmpmNno0MlpjR2dpWUdBZTdjeFh1LU5TcFZZZVMzLWttaXBZZGN1MkplREE0anhrblE1ekRHc0hhVGFPa0dLY3MwMDhCcy1LWjBYczJxUjRnWHl0Z0NWRnlnaWh0ZzV0M25rM295bHlhWEN0dXhQYVUxLVlEYld3dEVTTEpGeXpKcHlTb2V1Y1JZZDFNLXZuNTBlcFFDVQ?oc=5",
@@ -7644,34 +7624,6 @@
       "date": "Tue, 02 Jun 2026 07:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPTkV2YjJsQ2dkRi1XbW5PSXpUZmpmNno0MlpjR2dpWUdBZTdjeFh1LU5TcFZZZVMzLWttaXBZZGN1MkplREE0anhrblE1ekRHc0hhVGFPa0dLY3MwMDhCcy1LWjBYczJxUjRnWHl0Z0NWRnlnaWh0ZzV0M25rM295bHlhWEN0dXhQYVUxLVlEYld3dEVTTEpGeXpKcHlTb2V1Y1JZZDFNLXZuNTBlcFFDVQ?oc=5\" target=\"_blank\">Courts may deliver the anti-vaccine movement’s biggest win</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Washington Post</font>",
       "sentiment": "negative",
-      "topics": [
-        "vaccine"
-      ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
-      "article_id": "e753c901671f7fd03f6ee58c21a3e5da",
-      "title": "Suit Says Black Infants Were Subjected to Experimental Vaccine Without Consent - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5icUhqYnZuODU1NThkY2lvNTRjV20zVDh6TnNsczdPcW1sZERrcUZGdFJRV2dRdjc3ck1HbWdoSV9MRU15TWgzRXROeWZJc09DUC1jRzJacXFKTGtla2tpOEJpejdrbTN5bHB2THVUYXNJLVlKYXEwdWpR?oc=5",
-      "source": "The New York Times",
-      "date": "Thu, 28 May 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5icUhqYnZuODU1NThkY2lvNTRjV20zVDh6TnNsczdPcW1sZERrcUZGdFJRV2dRdjc3ck1HbWdoSV9MRU15TWgzRXROeWZJc09DUC1jRzJacXFKTGtla2tpOEJpejdrbTN5bHB2THVUYXNJLVlKYXEwdWpR?oc=5\" target=\"_blank\">Suit Says Black Infants Were Subjected to Experimental Vaccine Without Consent</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
-      "sentiment": "neutral",
-      "topics": [
-        "vaccine"
-      ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
-      "article_id": "6b9a5aa0945532f57e35fd61bfb9376d",
-      "title": "Kennedy’s new silence on vaccines is political — and it won’t last - STAT",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53NUhjY3doRC0wZkdkVWxpRUhsVkVxUWdqWXF3aUF0b0oxdWlfVjhFS0xweGt3S2RqXzJQRjB3ckpybkpmTDZPaXlhTmdvMFpXV3hnWnJadVBiNHJQUGtvVXpyXzdwN1ZBWGt1VW5mb3dBUmp3RXNfNWdYVQ?oc=5",
-      "source": "STAT",
-      "date": "Thu, 23 Apr 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE53NUhjY3doRC0wZkdkVWxpRUhsVkVxUWdqWXF3aUF0b0oxdWlfVjhFS0xweGt3S2RqXzJQRjB3ckpybkpmTDZPaXlhTmdvMFpXV3hnWnJadVBiNHJQUGtvVXpyXzdwN1ZBWGt1VW5mb3dBUmp3RXNfNWdYVQ?oc=5\" target=\"_blank\">Kennedy’s new silence on vaccines is political — and it won’t last</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">STAT</font>",
-      "sentiment": "neutral",
       "topics": [
         "vaccine"
       ],
@@ -7707,12 +7659,12 @@
       "legislator_ids": []
     },
     {
-      "article_id": "a2264476c56938b86929f7622e75cada",
-      "title": "HHS pressed to expand vaccine injury table - Axios",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObHlDMkdPdmhtcjVyMkxWT0VySzVTdHM2Qnk4LWozbjB4VEh2UE9DODZtcFB0MmRsUVktM0RaSmdabDhzN0trZTZDOUdlUzh1bzd3VUFGbkVkVjFOdXg3bjZMU3lTa2RHWjZxa0dQUk9sUmk4MTZEOHJiQUFHZEFRSw?oc=5",
-      "source": "Axios",
-      "date": "Wed, 25 Mar 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxObHlDMkdPdmhtcjVyMkxWT0VySzVTdHM2Qnk4LWozbjB4VEh2UE9DODZtcFB0MmRsUVktM0RaSmdabDhzN0trZTZDOUdlUzh1bzd3VUFGbkVkVjFOdXg3bjZMU3lTa2RHWjZxa0dQUk9sUmk4MTZEOHJiQUFHZEFRSw?oc=5\" target=\"_blank\">HHS pressed to expand vaccine injury table</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Axios</font>",
+      "article_id": "e753c901671f7fd03f6ee58c21a3e5da",
+      "title": "Suit Says Black Infants Were Subjected to Experimental Vaccine Without Consent - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5icUhqYnZuODU1NThkY2lvNTRjV20zVDh6TnNsczdPcW1sZERrcUZGdFJRV2dRdjc3ck1HbWdoSV9MRU15TWgzRXROeWZJc09DUC1jRzJacXFKTGtla2tpOEJpejdrbTN5bHB2THVUYXNJLVlKYXEwdWpR?oc=5",
+      "source": "The New York Times",
+      "date": "Thu, 28 May 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5icUhqYnZuODU1NThkY2lvNTRjV20zVDh6TnNsczdPcW1sZERrcUZGdFJRV2dRdjc3ck1HbWdoSV9MRU15TWgzRXROeWZJc09DUC1jRzJacXFKTGtla2tpOEJpejdrbTN5bHB2THVUYXNJLVlKYXEwdWpR?oc=5\" target=\"_blank\">Suit Says Black Infants Were Subjected to Experimental Vaccine Without Consent</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
       "sentiment": "neutral",
       "topics": [
         "vaccine"
@@ -7830,6 +7782,20 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdmFRdUFoVC1ONUhUWkx4XzIyYVJ5ejdDSTNEbHFXWjI2YUFPOFNmMWZGSjc5MkphZDV1a2gwWmo1SHFhSEdoWTlnWF9ON1lVQS1WS21kaXNYajhOUGZyb3drNXMtSTVHV2RxOG9GZDBIUTVqaXpubjRDNi1KNk1RVFF1WG5HU1BpSkdLNGFwQTV4Z3NoUTR0OWw5VWxyVFR6WFBpZmhYYzJQX0k?oc=5\" target=\"_blank\">New ACIP Charter Signals Possible Change in Priorities for Committee – Center For Children and Families</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Georgetown University</font>",
       "sentiment": "neutral",
       "topics": [],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
+      "article_id": "6b9a5aa0945532f57e35fd61bfb9376d",
+      "title": "Kennedy’s new silence on vaccines is political — and it won’t last - STAT",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53NUhjY3doRC0wZkdkVWxpRUhsVkVxUWdqWXF3aUF0b0oxdWlfVjhFS0xweGt3S2RqXzJQRjB3ckpybkpmTDZPaXlhTmdvMFpXV3hnWnJadVBiNHJQUGtvVXpyXzdwN1ZBWGt1VW5mb3dBUmp3RXNfNWdYVQ?oc=5",
+      "source": "STAT",
+      "date": "Thu, 23 Apr 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE53NUhjY3doRC0wZkdkVWxpRUhsVkVxUWdqWXF3aUF0b0oxdWlfVjhFS0xweGt3S2RqXzJQRjB3ckpybkpmTDZPaXlhTmdvMFpXV3hnWnJadVBiNHJQUGtvVXpyXzdwN1ZBWGt1VW5mb3dBUmp3RXNfNWdYVQ?oc=5\" target=\"_blank\">Kennedy’s new silence on vaccines is political — and it won’t last</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">STAT</font>",
+      "sentiment": "neutral",
+      "topics": [
+        "vaccine"
+      ],
       "mentioned_names": [],
       "legislator_ids": []
     },
@@ -8093,6 +8059,20 @@
       "legislator_ids": []
     },
     {
+      "article_id": "a2264476c56938b86929f7622e75cada",
+      "title": "HHS pressed to expand vaccine injury table - Axios",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObHlDMkdPdmhtcjVyMkxWT0VySzVTdHM2Qnk4LWozbjB4VEh2UE9DODZtcFB0MmRsUVktM0RaSmdabDhzN0trZTZDOUdlUzh1bzd3VUFGbkVkVjFOdXg3bjZMU3lTa2RHWjZxa0dQUk9sUmk4MTZEOHJiQUFHZEFRSw?oc=5",
+      "source": "Axios",
+      "date": "Wed, 25 Mar 2026 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxObHlDMkdPdmhtcjVyMkxWT0VySzVTdHM2Qnk4LWozbjB4VEh2UE9DODZtcFB0MmRsUVktM0RaSmdabDhzN0trZTZDOUdlUzh1bzd3VUFGbkVkVjFOdXg3bjZMU3lTa2RHWjZxa0dQUk9sUmk4MTZEOHJiQUFHZEFRSw?oc=5\" target=\"_blank\">HHS pressed to expand vaccine injury table</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Axios</font>",
+      "sentiment": "neutral",
+      "topics": [
+        "vaccine"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
       "article_id": "bf4b05b176a5d33aa741a1a73ac23e61",
       "title": "California enacts mandatory vaccination law for students - BBC",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8tdGZ0a2h2N2F5ajY4ZmNoMnFUQUVEZlViZWFiYWVMOHNpNWhudlB3bVhzaGJMb3laX2V1M1ZreHBsekNsQ0MxNXI5VjNGYnVySGNoNHBJa3V1ZTIwVnc?oc=5",
@@ -8239,6 +8219,20 @@
       "legislator_ids": []
     },
     {
+      "article_id": "99ce5af652e6a69a0a7ec979ea887bf6",
+      "title": "Fact check: Claim is missing context on WHO's parental-consent guidelines for vaccinating children - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVjlBWDlXMG5JQlFTaFlqNXBMaUQwSGlaQUxWMEhBcENkM0lCd1ZQQVJlS2w0R0MtTVpDTkNwYkVhd0REVk44aVBCMGZMN1R5RHJDWmhpU0stLVdVaXpyQ0l0UDM5NGhNXzhaQ1l0UFhCZVFUdmNIMGZrT1ZNT1N3cGNMXzdxTHpvUEhTU1lTenV0dmtPVWxtbDd1ekxpdUN1X190ZXQteWJYZm5lZk82NXJOMHFicmk1ak1uOVh2M3VaOUg4?oc=5",
+      "source": "USA Today",
+      "date": "Mon, 29 Nov 2021 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOVjlBWDlXMG5JQlFTaFlqNXBMaUQwSGlaQUxWMEhBcENkM0lCd1ZQQVJlS2w0R0MtTVpDTkNwYkVhd0REVk44aVBCMGZMN1R5RHJDWmhpU0stLVdVaXpyQ0l0UDM5NGhNXzhaQ1l0UFhCZVFUdmNIMGZrT1ZNT1N3cGNMXzdxTHpvUEhTU1lTenV0dmtPVWxtbDd1ekxpdUN1X190ZXQteWJYZm5lZk82NXJOMHFicmk1ak1uOVh2M3VaOUg4?oc=5\" target=\"_blank\">Fact check: Claim is missing context on WHO's parental-consent guidelines for vaccinating children</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">USA Today</font>",
+      "sentiment": "neutral",
+      "topics": [
+        "legislation"
+      ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
       "article_id": "1d4f0bcd77da9bbd70aab70a5b4edee1",
       "title": "Viral video makes incorrect claims about teenagers and vaccine consent - Full Fact",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4teHJlQk5rQlpYLXhTZEVVaDQyR0F5ak45bVBGMGNLZFQxWXVVLW1ZN1pVNG5LX1pYakYwdU5fWmJIQ2NaMG4waExfM0wyemw5TXdGWTNkbGh2bC1sbDF5NE5GcTZfU2ZYbTY3YU1VV24tVlNS?oc=5",
@@ -8261,20 +8255,6 @@
       "date": "Mon, 29 Aug 2022 07:00:00 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOQXVSUTZZV2JTam1GLVZKek1GVVVsWHdMMWN3UVNmYl9Jc2taM2M0dVJHSEo2a3lJYVlTRTVDa2ozb2FSLTgxMFNmQ3NxU3RuSXVhTTFodVBaaU9BRV9aZ1VrZm5QTWpWczNnVlltaTRDTWpMckxUSzJ5b0pxVHVQT3NqdmsyOUJORnNpZy1aVHczd0l3?oc=5\" target=\"_blank\">California Approves Bill to Punish Doctors Who Spread False Information (Published 2022)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
       "sentiment": "positive",
-      "topics": [
-        "legislation"
-      ],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
-      "article_id": "99ce5af652e6a69a0a7ec979ea887bf6",
-      "title": "Fact check: Claim is missing context on WHO's parental-consent guidelines for vaccinating children - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVjlBWDlXMG5JQlFTaFlqNXBMaUQwSGlaQUxWMEhBcENkM0lCd1ZQQVJlS2w0R0MtTVpDTkNwYkVhd0REVk44aVBCMGZMN1R5RHJDWmhpU0stLVdVaXpyQ0l0UDM5NGhNXzhaQ1l0UFhCZVFUdmNIMGZrT1ZNT1N3cGNMXzdxTHpvUEhTU1lTenV0dmtPVWxtbDd1ekxpdUN1X190ZXQteWJYZm5lZk82NXJOMHFicmk1ak1uOVh2M3VaOUg4?oc=5",
-      "source": "USA Today",
-      "date": "Mon, 29 Nov 2021 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOVjlBWDlXMG5JQlFTaFlqNXBMaUQwSGlaQUxWMEhBcENkM0lCd1ZQQVJlS2w0R0MtTVpDTkNwYkVhd0REVk44aVBCMGZMN1R5RHJDWmhpU0stLVdVaXpyQ0l0UDM5NGhNXzhaQ1l0UFhCZVFUdmNIMGZrT1ZNT1N3cGNMXzdxTHpvUEhTU1lTenV0dmtPVWxtbDd1ekxpdUN1X190ZXQteWJYZm5lZk82NXJOMHFicmk1ak1uOVh2M3VaOUg4?oc=5\" target=\"_blank\">Fact check: Claim is missing context on WHO's parental-consent guidelines for vaccinating children</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">USA Today</font>",
-      "sentiment": "neutral",
       "topics": [
         "legislation"
       ],
@@ -8554,18 +8534,6 @@
       "legislator_ids": []
     },
     {
-      "article_id": "c92ac7c05f633d336a1d5e4fb57e607b",
-      "title": "Anti-vaxxers are now a modern political force - Politico",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdVZYMzRDaHdCd0pQTmJUdGFsMGJ2dHhQNEFpSnVBc3dfVkNiSkJOaERQSnp0NWlhVkcySTNvWWJhS0MtclNhOGFzQXZDNlVoZ1I0bFZnYTM3YzVQTE5BNkNCWVdJNFNtOUd5V0J4SS1VdkZUcWk0Y2g4UGN0d0dfalVaZWU?oc=5",
-      "source": "Politico",
-      "date": "Sun, 24 Sep 2023 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOdVZYMzRDaHdCd0pQTmJUdGFsMGJ2dHhQNEFpSnVBc3dfVkNiSkJOaERQSnp0NWlhVkcySTNvWWJhS0MtclNhOGFzQXZDNlVoZ1I0bFZnYTM3YzVQTE5BNkNCWVdJNFNtOUd5V0J4SS1VdkZUcWk0Y2g4UGN0d0dfalVaZWU?oc=5\" target=\"_blank\">Anti-vaxxers are now a modern political force</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Politico</font>",
-      "sentiment": "neutral",
-      "topics": [],
-      "mentioned_names": [],
-      "legislator_ids": []
-    },
-    {
       "article_id": "07326676e782e5612f05782e5578fafa",
       "title": "HHS could face a vaccine injury lawsuit - Politico",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYnJQY0VDTktnR3hEYVlRYnJ2RTcyRHZmNEl0UkV5WlpITlNFazJ3MEpaZElqazlMeVgzSlpwbFBMcF9CT1JjSVAzUUhFODM3c2JQTThPWlJPZ1IzbTBaVVZudzNsLUVSc2tSV1c0bXRlVjVLUkEtaHFKbHRva3dpNnBLbVlCaXNsN1B6cHEwZWVySTRXWURMdzdkUTdKTGZscVg4UXluMS03RE9QdnVCaDNZSTJFdw?oc=5",
@@ -8577,6 +8545,18 @@
         "vaccine",
         "legislation"
       ],
+      "mentioned_names": [],
+      "legislator_ids": []
+    },
+    {
+      "article_id": "c92ac7c05f633d336a1d5e4fb57e607b",
+      "title": "Anti-vaxxers are now a modern political force - Politico",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdVZYMzRDaHdCd0pQTmJUdGFsMGJ2dHhQNEFpSnVBc3dfVkNiSkJOaERQSnp0NWlhVkcySTNvWWJhS0MtclNhOGFzQXZDNlVoZ1I0bFZnYTM3YzVQTE5BNkNCWVdJNFNtOUd5V0J4SS1VdkZUcWk0Y2g4UGN0d0dfalVaZWU?oc=5",
+      "source": "Politico",
+      "date": "Sun, 24 Sep 2023 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOdVZYMzRDaHdCd0pQTmJUdGFsMGJ2dHhQNEFpSnVBc3dfVkNiSkJOaERQSnp0NWlhVkcySTNvWWJhS0MtclNhOGFzQXZDNlVoZ1I0bFZnYTM3YzVQTE5BNkNCWVdJNFNtOUd5V0J4SS1VdkZUcWk0Y2g4UGN0d0dfalVaZWU?oc=5\" target=\"_blank\">Anti-vaxxers are now a modern political force</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Politico</font>",
+      "sentiment": "neutral",
+      "topics": [],
       "mentioned_names": [],
       "legislator_ids": []
     },

@@ -492,6 +492,32 @@ def _roll_call_summaries(bill: dict) -> list[dict]:
     return out
 
 
+# States reuse bill numbers every session. Through the 2026 sessions an ID was just
+# STATE-NUMBER, and every saved label, headline, sponsor list and roll call is filed
+# under that form. Later sessions carry their year, so a new bill can never pick up an
+# old one's label: TX-HB730 is the 2025 bill, TX-HB730-2027 is a different one.
+LAST_PLAIN_ID_YEAR = 2026
+
+
+def session_year(bill: dict) -> int | None:
+    """First year of the bill's session, from its LegiScan link (.../HB730/2025) or session record."""
+    m = re.search(r"/(20\d\d)/?$", str(bill.get("sourceUrl") or bill.get("url") or ""))
+    if m:
+        return int(m.group(1))
+    session = bill.get("session")
+    return session.get("year_start") if isinstance(session, dict) else None
+
+
+def make_bill_id(state: str, number: str, year: int | None) -> str:
+    base = f"{state.upper()}-{str(number).replace(' ', '').replace('.', '')}"
+    return f"{base}-{year}" if year and year > LAST_PLAIN_ID_YEAR else base
+
+
+# A bill is law once signed or given a chapter or act number. "Assigned to committee" is not
+# "signed"; matching the bare letters marked 54 committee referrals as law.
+_LAW = re.compile(r"\b(signed|enacted)\b|effective on|chapter number assigned|assigned (a )?(chapter number|pa\b)", re.I)
+
+
 def _normalize_bill(bill: dict, state: str) -> dict:
     """Normalise a LegiScan bill record to the SAFE Action bills.json schema."""
     title = bill.get("title", "")
@@ -501,7 +527,7 @@ def _normalize_bill(bill: dict, state: str) -> dict:
     impact = _determine_impact(bill, bill_type)
 
     bill_number = bill.get("bill_number", "")
-    bill_id_str = f"{state.upper()}-{bill_number.replace(' ', '').replace('.', '')}"
+    bill_id_str = make_bill_id(state, bill_number, session_year(bill))
 
     # Sponsor info: keep the legacy display string AND the structured list
     # (people_id/role/district) that the legislative-records join needs.
@@ -601,9 +627,8 @@ async def search_bills(state: str, query: str, year: int = 2) -> list[dict]:
     """Search for bills in *state* matching *query*.
 
     *year* controls the session scope:
-      1 = current session only
-      2 = current + prior session (default)
-      3 = all available sessions
+      1 = all, 2 = current session only (default), 3 = recent, 4 = prior,
+      or a year such as 2025 for exactly that year
 
     Returns a list of raw LegiScan search result entries.
     """
@@ -686,7 +711,7 @@ async def fetch_all_science_bills(states: list[str] | None = None) -> list[dict]
                 data = await _api_call(client, "getSearch",
                                        state=state.upper(),
                                        query=query,
-                                       year=2)  # current + prior session
+                                       year=2)  # 2 = current session only
                 requests_used += 1
 
                 if data is None:
@@ -702,7 +727,7 @@ async def fetch_all_science_bills(states: list[str] | None = None) -> list[dict]
 
                     # Quick normalize from search result (limited data)
                     bill_number = val.get("bill_number", "")
-                    bill_id_str = f"{state.upper()}-{bill_number.replace(' ', '').replace('.', '')}"
+                    bill_id_str = make_bill_id(state, bill_number, session_year(val))
 
                     if bill_id_str in all_bills:
                         continue  # already have this bill
@@ -756,29 +781,7 @@ async def fetch_all_science_bills(states: list[str] | None = None) -> list[dict]
             requests_used += 1
 
             if data is None:
-                # Use search-result data as fallback
-                bill_type, stance, category = _classify_bill(entry.get("title", ""))
-                enriched_bills[entry["billId"]] = {
-                    "billId": entry["billId"],
-                    "state": entry["state"],
-                    "billNumber": entry["billNumber"],
-                    "title": entry["title"],
-                    "status": "Introduced",
-                    "isActive": "Yes",
-                    "billType": bill_type,
-                    "stance": stance,
-                    "category": category,
-                    "level": "Federal" if entry["state"] == "US" else "State",
-                    "impact": "Medium",
-                    "summary": entry["title"],
-                    "sponsor": "",
-                    "lastAction": entry.get("lastAction", ""),
-                    "lastActionDate": entry.get("lastActionDate", ""),
-                    "actionCount": 0,
-                    "stoppedWithAction": False,
-                    "sourceUrl": entry.get("sourceUrl", ""),
-                }
-                continue
+                continue  # the search result itself is used below
 
             bill = data.get("bill", {})
             if bill:
@@ -794,7 +797,7 @@ async def fetch_all_science_bills(states: list[str] | None = None) -> list[dict]
             status_label = 'Introduced'
             last_action = entry.get('lastAction', '')
             la_lower = last_action.lower() if last_action else ''
-            if 'signed' in la_lower or 'enacted' in la_lower:
+            if _LAW.search(last_action or ''):
                 status_label = 'Signed into Law'
             elif 'died' in la_lower or 'failed' in la_lower or 'tabled' in la_lower:
                 status_label = 'Died in Committee'
@@ -825,6 +828,10 @@ async def fetch_all_science_bills(states: list[str] | None = None) -> list[dict]
                 'sourceUrl': entry.get('sourceUrl', ''),
                 'legiscan_bill_id': entry.get('_legiscan_bill_id'),
             }
+
+    # A state with no results at all is a failed search, not an empty legislature.
+    found_states = {b["state"] for b in all_bills.values()}
+    failed_states.update(s.upper() for s in target_states if s.upper() not in found_states)
 
     result = list(enriched_bills.values())
     RUN["searched_states"] = [s.upper() for s in target_states if s.upper() not in failed_states]

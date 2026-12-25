@@ -124,6 +124,10 @@ for k in sorted(cands):
     else:
         stats['left undecided (not counted)'] += 1
 for v in new.values(): v.update(reviewer='consensus', reviewed_at=now)
+# Keep earlier consensus decisions this run had nothing new to say about. A bill set to monitor stops being
+# a candidate, so dropping its override let the crawler's label back in on every second run.
+for k, v in ov.items():
+    if v.get('reviewer') == 'consensus': new.setdefault(k, v)
 print(dict(stats))
 if a.write:
     OV['overrides'] = {**{k: v for k, v in ov.items() if v.get('reviewer') != 'consensus'}, **new}

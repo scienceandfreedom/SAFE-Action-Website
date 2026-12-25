@@ -476,13 +476,17 @@ def _overlap(a: set, b: set) -> float:
 
 def os_pick(results: list, bill: dict) -> dict | None:
     """The Open States result for *bill*: same identifier, title overlap >= OS_TITLE_MIN
-    against the bill's title or summary, latest action wins (sessions reuse numbers)."""
+    against the bill's title or summary, latest action wins (sessions reuse numbers).
+
+    A result first filed after our bill's last known action is a later session's bill."""
     want = os_ident_key(bill.get("billNumber"))
     if not want:
         return None
     mine = [_tokens(bill.get("title")), _tokens(bill.get("summary"))]
+    last = str(bill.get("lastActionDate") or "")[:10]
     ok = [r for r in results or []
           if isinstance(r, dict) and os_ident_key(r.get("identifier")) == want
+          and not (last and str(r.get("first_action_date") or "")[:10] > last)
           and max(_overlap(m, _tokens(r.get("title"))) for m in mine) >= OS_TITLE_MIN]
     if not ok:
         return None
@@ -561,7 +565,7 @@ def _os_priority(b: dict) -> tuple:
 def plan_os_batches(bills: list[dict], skip_ids: set[str], cap: int) -> list[tuple[str, list[dict]]]:
     """Up to *cap* (state, bills) batches of at most OS_IDS_PER_CALL bills, highest priority first."""
     queue = sorted((b for b in bills
-                    if b.get("level") != "Federal" and (b.get("state") or "US").upper() != "US"
+                    if not b.get("sessionEnded") and b.get("level") != "Federal" and (b.get("state") or "US").upper() != "US"
                     and b.get("billId") not in skip_ids and os_query_ident(b.get("billNumber"))),
                    key=_os_priority)
     open_batch: dict[str, list[dict]] = {}

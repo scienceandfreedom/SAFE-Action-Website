@@ -3,7 +3,7 @@
 import json
 import asyncio
 import sys
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 
 from .config import DATA_DIR, CACHE_DIR, PRIORITY_STATES, LEGISCAN_API_KEY
 ANTHROPIC_API_KEY = ""  # never set: no Anthropic API use in CI (operator decision 2026-08-21)
@@ -14,6 +14,7 @@ from .sources.openstates import refresh_bills_from_openstates
 from .sources.legiscan import (
     fetch_all_science_bills as legiscan_fetch_bills, refresh_tracked_bills as legiscan_refresh_bills,
     RUN as LEGISCAN_RUN, VOTES_BUDGET, quota_exhausted as legiscan_quota_exhausted,
+    make_bill_id, session_year,
 )
 from .sources.news import crawl_news_articles
 from .analysis.scoring import score_legislators_batch
@@ -83,6 +84,7 @@ async def run_full_crawl(news_only: bool = False):
     if not news_only:
         if should_recrawl("bills"):
             previous_bills = load_cached_data("bills") or _read_data_json("bills.json", "bills") or []
+            _restamp_ids(previous_bills)
             # GovInfo: free federal bills (no API key needed)
             print("[2b/5] Fetching federal bills from GovInfo (free)...")
             all_bills = await fetch_federal_bills()
@@ -152,6 +154,9 @@ async def run_full_crawl(news_only: bool = False):
         sources["openstates"] = await refresh_bills_from_openstates(all_bills, skip_ids=done)
         if sources["openstates"].get("checked"):
             bill_source += "+openstates"
+        closed = _close_ended_sessions(all_bills, date.today())
+        if closed:
+            print(f"  Closed {closed} bills whose legislature has ended")
 
     # ── Step 2d: Roll-call votes (persisted in data/rollcalls.json; immutable once fetched) ──
     rollcalls = _read_data_json("rollcalls.json") or {"rollcalls": {}, "people": {}}
@@ -321,23 +326,64 @@ def _read_data_json(name: str, key: str | None = None):
 
 
 def _merge_previous_bills(fresh: list[dict], previous: list[dict], complete_states: set[str]) -> int:
-    """Append previous bills that this run did not re-find, unless their state was fully searched.
+    """Append previous bills that this run did not re-find. Returns how many were kept.
 
-    A fully searched state keeps the old replace-on-search behavior; every
-    other state (outside today's search slice, a failed search, LegiScan out
-    of quota) keeps what the last run had. Returns how many were kept.
+    In a fully searched state only bills nobody has acted on are dropped. A bill with a
+    label, a review or recorded votes always stays: once a state's new session opens, the
+    search returns none of last session's bills, and records and scorecards rest on them.
     """
     have = {b.get("billId") for b in fresh}
     kept = 0
     for b in previous:
         if not isinstance(b, dict) or not b.get("billId") or b["billId"] in have:
             continue
-        if (b.get("state") or "").upper() in complete_states:
+        matters = b.get("billType") in ("pro", "anti") or b.get("review") or b.get("rollCalls")
+        if (b.get("state") or "").upper() in complete_states and not matters:
             continue
         fresh.append(b)
         have.add(b["billId"])
         kept += 1
     return kept
+
+
+def _restamp_ids(bills: list[dict]) -> int:
+    """Give 2027-and-later bills saved before IDs carried a year their dated ID. Returns how many changed."""
+    changed = 0
+    for b in bills:
+        if (b.get("state") or "US").upper() == "US" or not b.get("billNumber"):
+            continue
+        new = make_bill_id(b["state"], b["billNumber"], session_year(b))
+        if new != b.get("billId") and new.startswith(f"{b.get('billId')}-"):
+            b["billId"] = new
+            changed += 1
+    return changed
+
+
+def _close_ended_sessions(bills: list[dict], today: date) -> int:
+    """Mark bills from a legislature that has ended as not active. Returns how many were closed.
+
+    Terms start in odd years, except New Jersey and Virginia (even years). The switch waits
+    until January 15 because a few outgoing legislatures act in the first days of the year.
+    Bills that passed both chambers are left alone: a governor may still hold them.
+    """
+    year = today.year if (today.month, today.day) >= (1, 15) else today.year - 1
+
+    def term(y: int, state: str) -> int:
+        return y // 2 if state in ("NJ", "VA") else (y + 1) // 2
+
+    closed = 0
+    for b in bills:
+        state = (b.get("state") or "US").upper()
+        action = str(b.get("lastActionDate") or "")[:4]
+        y = session_year(b) or (int(action) if action.isdigit() and action > "2000" else None)
+        if b.get("isActive") != "Yes" or not y or term(y, state) >= term(year, state):
+            continue
+        if b.get("status") == "Passed Both Chambers":
+            continue
+        b["isActive"] = "No"
+        b["sessionEnded"] = True
+        closed += 1
+    return closed
 
 
 def _bill_count_floor(fresh: list[dict], previous: list[dict], floor: float = 0.5) -> int:

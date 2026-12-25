@@ -262,6 +262,13 @@ async def run_full_crawl(news_only: bool = False):
     else:
         print("INFO: News-only mode — preserving existing legislators.json")
 
+    # The site prints generated_at as "Bill data updated", so it only moves when a state source
+    # answered. Bills carried forward unchecked keep the date they were last checked.
+    bills_date = now
+    if all_bills and not _state_source_answered(all_bills, sources, run_started):
+        bills_date = _read_data_json("bills.json", "generated_at") or now
+        print(f"  No state source answered: the bill data date stays {bills_date[:10]}")
+
     # Include bill data if available
     if all_bills:
         if not news_only and bill_source != "cache":
@@ -275,7 +282,8 @@ async def run_full_crawl(news_only: bool = False):
                 sources["legiscan"] = {"status": "no_key", "calls": 0}
             print(f"  Bill sources: {_sources_line(sources)}")
         output_files["bills.json"] = {
-            "generated_at": now,
+            "generated_at": bills_date,
+            "crawled_at": now,
             "source": bill_source,
             "complete": all(v.get("status", "ok") == "ok" for v in sources.values()),
             "sources": sources,
@@ -296,12 +304,12 @@ async def run_full_crawl(news_only: bool = False):
                 seats_doc = None
         seats = (seats_doc or {}).get("seats", []) if isinstance(seats_doc, dict) else (seats_doc or [])
         records, unmatched = build_records(all_bills, all_legislators, seats, rollcalls)
-        records["generated_at"] = now
+        records["generated_at"] = bills_date
         output_files["records.json"] = records
         rollcalls["generated_at"] = now
         output_files["rollcalls.json"] = rollcalls
         scorecard = build_scorecard(records)
-        scorecard["generated_at"] = now
+        scorecard["generated_at"] = bills_date
         output_files["scorecard.json"] = scorecard
         output_files["records-unmatched.json"] = {"generated_at": now, "count": len(unmatched), "unmatched": unmatched}
         s = records["summary"]
@@ -330,6 +338,12 @@ def _read_data_json(name: str, key: str | None = None):
     if key and isinstance(doc, dict):
         return doc.get(key)
     return doc
+
+
+def _state_source_answered(bills: list[dict], sources: dict, run_started: str) -> bool:
+    """Whether LegiScan or Open States gave this run any state bill data."""
+    return bool(LEGISCAN_RUN.get("searched_states") or (sources.get("openstates") or {}).get("checked")
+                or any(b.get("statusSource") == "legiscan" and (b.get("statusCheckedAt") or "") >= run_started for b in bills))
 
 
 def _merge_previous_bills(fresh: list[dict], previous: list[dict], complete_states: set[str], keep: set[str] = frozenset()) -> int:

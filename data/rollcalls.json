@@ -376319,7 +376319,7 @@
     },
     "LS-1618083": {
       "key": "LS-1618083",
-      "billId": "VA-SB642",
+      "billId": "VA-SB642-2027",
       "state": "VA",
       "session_id": "2237",
       "level": "State",
@@ -376498,7 +376498,7 @@
     },
     "LS-1618471": {
       "key": "LS-1618471",
-      "billId": "VA-SB642",
+      "billId": "VA-SB642-2027",
       "state": "VA",
       "session_id": "2237",
       "level": "State",
@@ -376577,7 +376577,7 @@
     },
     "LS-1624907": {
       "key": "LS-1624907",
-      "billId": "VA-SB642",
+      "billId": "VA-SB642-2027",
       "state": "VA",
       "session_id": "2237",
       "level": "State",
@@ -376656,7 +376656,7 @@
     },
     "LS-1626309": {
       "key": "LS-1626309",
-      "billId": "VA-SB642",
+      "billId": "VA-SB642-2027",
       "state": "VA",
       "session_id": "2237",
       "level": "State",
@@ -376835,7 +376835,7 @@
     },
     "LS-1628921": {
       "key": "LS-1628921",
-      "billId": "VA-SB642",
+      "billId": "VA-SB642-2027",
       "state": "VA",
       "session_id": "2237",
       "level": "State",
@@ -377014,7 +377014,7 @@
     },
     "LS-1643192": {
       "key": "LS-1643192",
-      "billId": "VA-SB642",
+      "billId": "VA-SB642-2027",
       "state": "VA",
       "session_id": "2237",
       "level": "State",
@@ -377069,7 +377069,7 @@
     },
     "LS-1647119": {
       "key": "LS-1647119",
-      "billId": "VA-SB642",
+      "billId": "VA-SB642-2027",
       "state": "VA",
       "session_id": "2237",
       "level": "State",
@@ -455608,7 +455608,7 @@
     "2252",
     "2253"
   ],
-  "generated_at": "2026-11-10T14:25:52.963029+00:00",
+  "generated_at": "2026-12-25T07:50:12.371413+00:00",
   "people_by_session": {
     "2236": {
       "4747": {

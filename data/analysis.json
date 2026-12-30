@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-29T14:38:01.008452+00:00",
-  "total_legislators": 7905,
+  "generated_at": "2026-12-30T13:44:41.092521+00:00",
+  "total_legislators": 7901,
   "by_category": {
     "champion": 0,
     "likely-win": 0,
     "fence-sitter": 0,
     "unlikely": 0,
     "opposed": 0,
-    "unscored": 7905
+    "unscored": 7901
   },
   "top_outreach_targets": [],
   "state_summaries": {
@@ -42,7 +42,7 @@
       "opposed": 0
     },
     "MS": {
-      "total": 179,
+      "total": 178,
       "fence_sitters": 0,
       "champions": 0,
       "opposed": 0
@@ -54,7 +54,7 @@
       "opposed": 0
     },
     "TX": {
-      "total": 216,
+      "total": 214,
       "fence_sitters": 0,
       "champions": 0,
       "opposed": 0
@@ -198,7 +198,7 @@
       "opposed": 0
     },
     "NC": {
-      "total": 186,
+      "total": 185,
       "fence_sitters": 0,
       "champions": 0,
       "opposed": 0
@@ -210,7 +210,7 @@
       "opposed": 0
     },
     "IA": {
-      "total": 154,
+      "total": 155,
       "fence_sitters": 0,
       "champions": 0,
       "opposed": 0
@@ -234,7 +234,7 @@
       "opposed": 0
     },
     "ND": {
-      "total": 144,
+      "total": 143,
       "fence_sitters": 0,
       "champions": 0,
       "opposed": 0

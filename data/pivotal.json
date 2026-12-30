@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:38:01.008452+00:00",
+  "generated_at": "2026-12-30T13:44:41.092521+00:00",
   "targets": [
     {
       "legislator_id": "RI-Senate-Whitehouse",
@@ -44318,6 +44318,24 @@
       }
     },
     {
+      "legislator_id": "IA-State-Senate-Waugh-11",
+      "name": "Sinikka Waugh",
+      "state": "IA",
+      "party": "Democratic",
+      "reason": "Fence-sitter — persuadable",
+      "persuadability_category": "unknown",
+      "outreach_priority": 3,
+      "recommended_approach": "Share constituent stories and local health data. Focus on common ground and the practical impact on their district.",
+      "flags": {
+        "is_committee_chair": false,
+        "is_health_committee": false,
+        "has_science_background": false,
+        "background_type": null,
+        "is_ranking_member": false,
+        "committee_relevance": null
+      }
+    },
+    {
       "legislator_id": "IA-State-House-Wheeler-4",
       "name": "Skyler Wheeler",
       "state": "IA",
@@ -70418,24 +70436,6 @@
       }
     },
     {
-      "legislator_id": "MS-State-Senate-Tate-33",
-      "name": "Jeff Tate",
-      "state": "MS",
-      "party": "Republican",
-      "reason": "Republican — cross-aisle potential + Fence-sitter — persuadable",
-      "persuadability_category": "unknown",
-      "outreach_priority": 3,
-      "recommended_approach": "Frame science policy as individual liberty and parental rights. Emphasize informed consent and government transparency over mandates.",
-      "flags": {
-        "is_committee_chair": false,
-        "is_health_committee": false,
-        "has_science_background": false,
-        "background_type": null,
-        "is_ranking_member": false,
-        "committee_relevance": null
-      }
-    },
-    {
       "legislator_id": "MS-State-House-Harness-85",
       "name": "Jeffery Harness",
       "state": "MS",
@@ -71339,7 +71339,7 @@
       "legislator_id": "MS-State-House-Cheatham-70",
       "name": "Marcus Cheatham",
       "state": "MS",
-      "party": "Nonpartisan",
+      "party": "Democratic",
       "reason": "Fence-sitter — persuadable",
       "persuadability_category": "unknown",
       "outreach_priority": 3,
@@ -97058,24 +97058,6 @@
       }
     },
     {
-      "legislator_id": "NC-State-Senate-Newton-4",
-      "name": "Buck Newton",
-      "state": "NC",
-      "party": "Republican",
-      "reason": "Republican — cross-aisle potential + Fence-sitter — persuadable",
-      "persuadability_category": "unknown",
-      "outreach_priority": 3,
-      "recommended_approach": "Frame science policy as individual liberty and parental rights. Emphasize informed consent and government transparency over mandates.",
-      "flags": {
-        "is_committee_chair": false,
-        "is_health_committee": false,
-        "has_science_background": false,
-        "background_type": null,
-        "is_ranking_member": false,
-        "committee_relevance": null
-      }
-    },
-    {
       "legislator_id": "NC-State-Senate-Settle-36",
       "name": "Eddie Settle",
       "state": "NC",
@@ -100048,24 +100030,6 @@
     {
       "legislator_id": "ND-State-Senate-Myrdal-19",
       "name": "Janne Myrdal",
-      "state": "ND",
-      "party": "Republican",
-      "reason": "Republican — cross-aisle potential + Fence-sitter — persuadable",
-      "persuadability_category": "unknown",
-      "outreach_priority": 3,
-      "recommended_approach": "Frame science policy as individual liberty and parental rights. Emphasize informed consent and government transparency over mandates.",
-      "flags": {
-        "is_committee_chair": false,
-        "is_health_committee": false,
-        "has_science_background": false,
-        "background_type": null,
-        "is_ranking_member": false,
-        "committee_relevance": null
-      }
-    },
-    {
-      "legislator_id": "ND-State-House-Hendrix-10",
-      "name": "Jared Hendrix",
       "state": "ND",
       "party": "Republican",
       "reason": "Republican — cross-aisle potential + Fence-sitter — persuadable",
@@ -124364,24 +124328,6 @@
       }
     },
     {
-      "legislator_id": "TX-State-Senate-Johnson-16",
-      "name": "Nathan Johnson",
-      "state": "TX",
-      "party": "Democratic",
-      "reason": "Fence-sitter — persuadable",
-      "persuadability_category": "unknown",
-      "outreach_priority": 3,
-      "recommended_approach": "Share constituent stories and local health data. Focus on common ground and the practical impact on their district.",
-      "flags": {
-        "is_committee_chair": false,
-        "is_health_committee": false,
-        "has_science_background": false,
-        "background_type": null,
-        "is_ranking_member": false,
-        "committee_relevance": null
-      }
-    },
-    {
       "legislator_id": "TX-State-House-Collier-95",
       "name": "Nicole Collier",
       "state": "TX",
@@ -124768,24 +124714,6 @@
       "persuadability_category": "unknown",
       "outreach_priority": 3,
       "recommended_approach": "Frame science policy as individual liberty and parental rights. Emphasize informed consent and government transparency over mandates.",
-      "flags": {
-        "is_committee_chair": false,
-        "is_health_committee": false,
-        "has_science_background": false,
-        "background_type": null,
-        "is_ranking_member": false,
-        "committee_relevance": null
-      }
-    },
-    {
-      "legislator_id": "TX-State-Senate-Eckhardt-14",
-      "name": "Sarah Eckhardt",
-      "state": "TX",
-      "party": "Democratic",
-      "reason": "Fence-sitter — persuadable",
-      "persuadability_category": "unknown",
-      "outreach_priority": 3,
-      "recommended_approach": "Share constituent stories and local health data. Focus on common ground and the practical impact on their district.",
       "flags": {
         "is_committee_chair": false,
         "is_health_committee": false,
@@ -142148,10 +142076,10 @@
       }
     },
     {
-      "legislator_id": "DC-State-Legislature-Silverman-At-Large",
-      "name": "Elissa Silverman",
+      "legislator_id": "DC-State-Legislature-Shaw-At-Large",
+      "name": "Corey Shaw",
       "state": "DC",
-      "party": "Independent",
+      "party": "Democratic",
       "reason": "Fence-sitter — persuadable",
       "persuadability_category": "unknown",
       "outreach_priority": 3,
@@ -142166,10 +142094,10 @@
       }
     },
     {
-      "legislator_id": "DC-State-Legislature-Holtz-At-Large",
-      "name": "Jamal Holtz",
+      "legislator_id": "DC-State-Legislature-Silverman-At-Large",
+      "name": "Elissa Silverman",
       "state": "DC",
-      "party": "Democratic",
+      "party": "Independent",
       "reason": "Fence-sitter — persuadable",
       "persuadability_category": "unknown",
       "outreach_priority": 3,

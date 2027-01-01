@@ -1,7 +1,15 @@
 {
-  "generated_at": "2026-12-31T13:57:21.025313+00:00",
-  "count": 772,
+  "generated_at": "2027-01-01T14:35:27.439560+00:00",
+  "count": 775,
   "unmatched": [
+    {
+      "billId": "US-119-HR1131",
+      "state": "CA",
+      "chamber": "House",
+      "district": "1",
+      "name": "Rep. LaMalfa, Doug [R-CA-1]",
+      "role": "cosponsor"
+    },
     {
       "billId": "US-119-HR1111",
       "state": "AZ",
@@ -27,15 +35,7 @@
       "role": "cosponsor"
     },
     {
-      "billId": "US-119-HR4668",
-      "state": "CO",
-      "chamber": "House",
-      "district": "4",
-      "name": "Rep. Boebert, Lauren [R-CO-4]",
-      "role": "cosponsor"
-    },
-    {
-      "billId": "US-119-HR4668",
+      "billId": "US-119-HR4",
       "state": "GA",
       "chamber": "House",
       "district": "14",
@@ -51,15 +51,15 @@
       "role": "cosponsor"
     },
     {
-      "billId": "US-119-HR1131",
-      "state": "CA",
+      "billId": "US-119-HR4668",
+      "state": "CO",
       "chamber": "House",
-      "district": "1",
-      "name": "Rep. LaMalfa, Doug [R-CA-1]",
+      "district": "4",
+      "name": "Rep. Boebert, Lauren [R-CO-4]",
       "role": "cosponsor"
     },
     {
-      "billId": "US-119-HR4",
+      "billId": "US-119-HR4668",
       "state": "GA",
       "chamber": "House",
       "district": "14",
@@ -88,6 +88,54 @@
       "chamber": "Senate",
       "district": "",
       "name": "Sen. Husted, Jon [R-OH]",
+      "role": "cosponsor"
+    },
+    {
+      "billId": "ND-SB2083-2027",
+      "state": "ND",
+      "chamber": "Senate",
+      "district": "",
+      "name": "Workforce Development",
+      "role": "primary"
+    },
+    {
+      "billId": "SD-SB12-2027",
+      "state": "SD",
+      "chamber": "Senate",
+      "district": "SD-025",
+      "name": "Bart Sample",
+      "role": "cosponsor"
+    },
+    {
+      "billId": "ND-SB2033-2027",
+      "state": "ND",
+      "chamber": "Senate",
+      "district": "",
+      "name": "Legislative Management",
+      "role": "primary"
+    },
+    {
+      "billId": "ND-SB2079-2027",
+      "state": "ND",
+      "chamber": "Senate",
+      "district": "",
+      "name": "Industry and Business",
+      "role": "primary"
+    },
+    {
+      "billId": "IL-HR0291",
+      "state": "IL",
+      "chamber": "House",
+      "district": "HD-042",
+      "name": "Terra Costa Howard",
+      "role": "cosponsor"
+    },
+    {
+      "billId": "IL-HR0291",
+      "state": "IL",
+      "chamber": "House",
+      "district": "HD-097",
+      "name": "Harry Benton",
       "role": "cosponsor"
     },
     {
@@ -136,14 +184,6 @@
       "chamber": "House",
       "district": "HD-044",
       "name": "William Pluecker",
-      "role": "cosponsor"
-    },
-    {
-      "billId": "ND-HB1519",
-      "state": "ND",
-      "chamber": "Senate",
-      "district": "SD-015",
-      "name": "Kent Weston",
       "role": "cosponsor"
     },
     {
@@ -392,22 +432,6 @@
       "chamber": "House",
       "district": "HD-037",
       "name": "Susan Plasencia",
-      "role": "cosponsor"
-    },
-    {
-      "billId": "IL-HR0291",
-      "state": "IL",
-      "chamber": "House",
-      "district": "HD-042",
-      "name": "Terra Costa Howard",
-      "role": "cosponsor"
-    },
-    {
-      "billId": "IL-HR0291",
-      "state": "IL",
-      "chamber": "House",
-      "district": "HD-097",
-      "name": "Harry Benton",
       "role": "cosponsor"
     },
     {

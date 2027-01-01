@@ -400956,6 +400956,5224 @@
           "vote": "Nay"
         }
       ]
+    },
+    "LS-1729799": {
+      "key": "LS-1729799",
+      "billId": "DC-B26-0606",
+      "state": "DC",
+      "session_id": "2198",
+      "level": "State",
+      "chamber": "C",
+      "date": "2026-12-01",
+      "desc": "First Reading, CC",
+      "yea": 13,
+      "nay": 0,
+      "nv": 0,
+      "absent": 0,
+      "total": 13,
+      "passed": true,
+      "sourceUrl": "https://lims.dccouncil.gov/Legislation/B26-0606",
+      "votes": [
+        {
+          "people_id": 14679,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15940,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 16440,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 16441,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 16442,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 18426,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21658,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22082,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22083,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 23687,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 23688,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25964,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26731,
+          "vote": "Yea"
+        }
+      ]
+    },
+    "LS-1730332": {
+      "key": "LS-1730332",
+      "billId": "DC-B26-0606",
+      "state": "DC",
+      "session_id": "2198",
+      "level": "State",
+      "chamber": "C",
+      "date": "2026-12-15",
+      "desc": "Final Reading, CC",
+      "yea": 12,
+      "nay": 0,
+      "nv": 0,
+      "absent": 1,
+      "total": 13,
+      "passed": true,
+      "sourceUrl": "https://lims.dccouncil.gov/Legislation/B26-0606",
+      "votes": [
+        {
+          "people_id": 14679,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15940,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 16440,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 16441,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 16442,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 18426,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21658,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22082,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22083,
+          "vote": "Absent"
+        },
+        {
+          "people_id": 23687,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 23688,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25964,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26731,
+          "vote": "Yea"
+        }
+      ]
+    },
+    "LS-1724453": {
+      "key": "LS-1724453",
+      "billId": "IL-HB4814",
+      "state": "IL",
+      "session_id": "2176",
+      "level": "State",
+      "chamber": "House",
+      "date": "2026-03-24",
+      "desc": "House Financial Institutions &amp; Licensing Committee",
+      "yea": 12,
+      "nay": 0,
+      "nv": 0,
+      "absent": 0,
+      "total": 12,
+      "passed": true,
+      "sourceUrl": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/committeevotes/10400HB4814_45760.pdf",
+      "votes": [
+        {
+          "people_id": 9627,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14028,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15693,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 18945,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20194,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20903,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21054,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21364,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21538,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22246,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24645,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26132,
+          "vote": "Yea"
+        }
+      ]
+    },
+    "LS-1724454": {
+      "key": "LS-1724454",
+      "billId": "IL-HB4814",
+      "state": "IL",
+      "session_id": "2176",
+      "level": "State",
+      "chamber": "House",
+      "date": "2026-04-07",
+      "desc": "House Financial Institutions &amp; Licensing Committee",
+      "yea": 10,
+      "nay": 0,
+      "nv": 2,
+      "absent": 0,
+      "total": 12,
+      "passed": true,
+      "sourceUrl": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/committeevotes/10400HB4814HFA1_46154.pdf",
+      "votes": [
+        {
+          "people_id": 9627,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14028,
+          "vote": "NV"
+        },
+        {
+          "people_id": 15693,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 18945,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20194,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20903,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21047,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21364,
+          "vote": "NV"
+        },
+        {
+          "people_id": 21538,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22246,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24645,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26548,
+          "vote": "Yea"
+        }
+      ]
+    },
+    "LS-1724455": {
+      "key": "LS-1724455",
+      "billId": "IL-HB4814",
+      "state": "IL",
+      "session_id": "2176",
+      "level": "State",
+      "chamber": "House",
+      "date": "2026-04-14",
+      "desc": "House Third Reading",
+      "yea": 74,
+      "nay": 34,
+      "nv": 2,
+      "absent": 0,
+      "total": 110,
+      "passed": true,
+      "sourceUrl": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/10400HB4814_04142026_053000T.pdf",
+      "votes": [
+        {
+          "people_id": 940,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 972,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 977,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 983,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1004,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1032,
+          "vote": "NV"
+        },
+        {
+          "people_id": 1112,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1116,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 4407,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 5847,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 9627,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 11227,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 11229,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 11595,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 11653,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 12077,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13122,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13124,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13949,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13951,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 13956,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13972,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 14028,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 14571,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 14572,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15691,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15693,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15695,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 16240,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 17366,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 17724,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 18542,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 18732,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 18945,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 19104,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19117,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 19118,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 19125,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19131,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 19571,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19668,
+          "vote": "NV"
+        },
+        {
+          "people_id": 20194,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20788,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 20900,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 20901,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 20903,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20904,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 20960,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21028,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21041,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21047,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21054,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21107,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21117,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21119,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21325,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21364,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21376,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 21378,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21538,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21539,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22088,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 22246,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22518,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22538,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22560,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22579,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 22636,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22746,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 22759,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22790,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 22791,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 22793,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 22890,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 23380,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 23739,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 23754,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 24517,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24643,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24644,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24645,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 24646,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24647,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 24648,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24649,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 24650,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24651,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24653,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24654,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24655,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 24656,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24778,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 24817,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24885,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 24930,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24961,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25121,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 25122,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25132,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 25194,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 25232,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25768,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 26131,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26132,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26133,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26134,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 26135,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26136,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26504,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26548,
+          "vote": "Yea"
+        }
+      ]
+    },
+    "LS-1729688": {
+      "key": "LS-1729688",
+      "billId": "IL-HB4814",
+      "state": "IL",
+      "session_id": "2176",
+      "level": "State",
+      "chamber": "Senate",
+      "date": "2026-12-02",
+      "desc": "Senate State Government Committee",
+      "yea": 8,
+      "nay": 0,
+      "nv": 2,
+      "absent": 0,
+      "total": 10,
+      "passed": true,
+      "sourceUrl": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/committeevotes/10400HB4814SFA2_47532.pdf",
+      "votes": [
+        {
+          "people_id": 14323,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15382,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19126,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19675,
+          "vote": "NV"
+        },
+        {
+          "people_id": 21392,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22249,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22792,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 23181,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24167,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26137,
+          "vote": "NV"
+        }
+      ]
+    },
+    "LS-1729689": {
+      "key": "LS-1729689",
+      "billId": "IL-HB4814",
+      "state": "IL",
+      "session_id": "2176",
+      "level": "State",
+      "chamber": "Senate",
+      "date": "2026-12-02",
+      "desc": "Senate State Government Committee",
+      "yea": 8,
+      "nay": 0,
+      "nv": 2,
+      "absent": 0,
+      "total": 10,
+      "passed": true,
+      "sourceUrl": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/committeevotes/10400HB4814SFA2_47531.pdf",
+      "votes": [
+        {
+          "people_id": 14323,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15382,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19126,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19675,
+          "vote": "NV"
+        },
+        {
+          "people_id": 21392,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22249,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22792,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 23181,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24167,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26137,
+          "vote": "NV"
+        }
+      ]
+    },
+    "LS-1729690": {
+      "key": "LS-1729690",
+      "billId": "IL-HB4814",
+      "state": "IL",
+      "session_id": "2176",
+      "level": "State",
+      "chamber": "Senate",
+      "date": "2026-12-02",
+      "desc": "Senate Third Reading",
+      "yea": 55,
+      "nay": 0,
+      "nv": 4,
+      "absent": 0,
+      "total": 59,
+      "passed": true,
+      "sourceUrl": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/10400HB4814_12022026_006000T.pdf",
+      "votes": [
+        {
+          "people_id": 949,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 984,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1010,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1040,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1062,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1063,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1066,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1069,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1085,
+          "vote": "NV"
+        },
+        {
+          "people_id": 1090,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1095,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 11929,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 11932,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13973,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14308,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14316,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14317,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14320,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14323,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15382,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 16592,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 16881,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 17721,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 17968,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 18658,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19126,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19411,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19675,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19687,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19688,
+          "vote": "NV"
+        },
+        {
+          "people_id": 19737,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20211,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20213,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20214,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20391,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20393,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20394,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20395,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21101,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21112,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21392,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21668,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21674,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22249,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22790,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22792,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22794,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22877,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22884,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 23181,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24165,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24166,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24167,
+          "vote": "NV"
+        },
+        {
+          "people_id": 24168,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24169,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26137,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26138,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26139,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26422,
+          "vote": "NV"
+        }
+      ]
+    },
+    "LS-1729893": {
+      "key": "LS-1729893",
+      "billId": "IL-HB4814",
+      "state": "IL",
+      "session_id": "2176",
+      "level": "State",
+      "chamber": "House",
+      "date": "2026-12-03",
+      "desc": "House Concurrence",
+      "yea": 95,
+      "nay": 0,
+      "nv": 3,
+      "absent": 0,
+      "total": 98,
+      "passed": true,
+      "sourceUrl": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/10400HB4814sam002_12032026_014000C.pdf",
+      "votes": [
+        {
+          "people_id": 940,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 972,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 977,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 983,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1004,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1032,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1112,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1116,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 4407,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 5847,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 9627,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 11229,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 11231,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 11653,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 12077,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13122,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13124,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13949,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13956,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13972,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14028,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14572,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15691,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15693,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15695,
+          "vote": "NV"
+        },
+        {
+          "people_id": 16050,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 16240,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 17366,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 17411,
+          "vote": "NV"
+        },
+        {
+          "people_id": 18542,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19104,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19117,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19118,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19125,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19131,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19571,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19668,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20194,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20788,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20899,
+          "vote": "NV"
+        },
+        {
+          "people_id": 20903,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20904,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20960,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21047,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21054,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21102,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21107,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21117,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21119,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21325,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21364,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21376,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21378,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21538,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21539,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22088,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22518,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22538,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22560,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22636,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22746,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22759,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22890,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22996,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 23380,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 23739,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 23754,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24644,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24645,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24646,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24647,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24648,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24649,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24650,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24651,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24653,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24654,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24655,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24656,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24778,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24779,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24817,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24885,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24930,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24961,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25122,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25132,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25194,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25232,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25768,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26131,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26132,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26133,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26135,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26136,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26504,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26678,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26681,
+          "vote": "Yea"
+        }
+      ]
+    },
+    "LS-1721979": {
+      "key": "LS-1721979",
+      "billId": "IL-HR0810",
+      "state": "IL",
+      "session_id": "2176",
+      "level": "State",
+      "chamber": "House",
+      "date": "2026-05-14",
+      "desc": "House Public Health Committee",
+      "yea": 8,
+      "nay": 0,
+      "nv": 1,
+      "absent": 0,
+      "total": 9,
+      "passed": true,
+      "sourceUrl": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/committeevotes/10400HR0810_47050.pdf",
+      "votes": [
+        {
+          "people_id": 12077,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13949,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19104,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20901,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21041,
+          "vote": "NV"
+        },
+        {
+          "people_id": 23754,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24517,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24961,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25232,
+          "vote": "Yea"
+        }
+      ]
+    },
+    "LS-1542003": {
+      "key": "LS-1542003",
+      "billId": "IL-SB2500",
+      "state": "IL",
+      "session_id": "2176",
+      "level": "State",
+      "chamber": "Senate",
+      "date": "2025-04-09",
+      "desc": "Third Reading in Senate",
+      "yea": 56,
+      "nay": 0,
+      "nv": 3,
+      "absent": 0,
+      "total": 59,
+      "passed": true,
+      "sourceUrl": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/10400SB2500_04092025_048000T.pdf",
+      "votes": [
+        {
+          "people_id": 949,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 984,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1010,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1040,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1062,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1063,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1066,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1069,
+          "vote": "NV"
+        },
+        {
+          "people_id": 1085,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1090,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1095,
+          "vote": "NV"
+        },
+        {
+          "people_id": 11929,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 11932,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13973,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14308,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14316,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14317,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14320,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14323,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15382,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 16592,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 16881,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 17721,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 17968,
+          "vote": "NV"
+        },
+        {
+          "people_id": 18658,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 18659,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19126,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19411,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19675,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19687,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19688,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19737,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20211,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20213,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20214,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20391,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20393,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20394,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20395,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21101,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21112,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21392,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21668,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21674,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22249,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22792,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22794,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22877,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22884,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 23181,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24165,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24166,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24167,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24168,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24169,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26137,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26138,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26139,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26422,
+          "vote": "Yea"
+        }
+      ]
+    },
+    "LS-1575880": {
+      "key": "LS-1575880",
+      "billId": "IL-SB2500",
+      "state": "IL",
+      "session_id": "2176",
+      "level": "State",
+      "chamber": "House",
+      "date": "2025-05-22",
+      "desc": "Third Reading in House",
+      "yea": 112,
+      "nay": 0,
+      "nv": 1,
+      "absent": 1,
+      "total": 114,
+      "passed": true,
+      "sourceUrl": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/10400SB2500_05222025_044000T.pdf",
+      "votes": [
+        {
+          "people_id": 940,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 972,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 977,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 983,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1004,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1032,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1112,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1116,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 4407,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 5847,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 11229,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 11231,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 11595,
+          "vote": "Absent"
+        },
+        {
+          "people_id": 11653,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 12077,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13122,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13124,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13949,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13951,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13956,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13972,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14028,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14571,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14572,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15634,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15691,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15693,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 16050,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 16240,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 17366,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 17411,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 17724,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 18542,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 18732,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 18945,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19104,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19117,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19118,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19125,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19131,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19571,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19668,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20194,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20788,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20899,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20900,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20901,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20903,
+          "vote": "NV"
+        },
+        {
+          "people_id": 20904,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20960,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21028,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21041,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21047,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21054,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21102,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21107,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21111,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21117,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21119,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21325,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21364,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21376,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21378,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21538,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21539,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22088,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22246,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22518,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22538,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22560,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22579,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22636,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22746,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22759,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22790,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22791,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22793,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22890,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22996,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 23380,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 23739,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 23754,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24517,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24643,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24644,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24645,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24646,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24647,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24648,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24649,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24650,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24651,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24653,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24654,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24655,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24657,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24778,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24779,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24817,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24885,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24930,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24961,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25121,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25122,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25132,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25194,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25232,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25768,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26131,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26132,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26133,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26134,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26135,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26136,
+          "vote": "Yea"
+        }
+      ]
+    },
+    "LS-1721247": {
+      "key": "LS-1721247",
+      "billId": "IL-SB2500",
+      "state": "IL",
+      "session_id": "2176",
+      "level": "State",
+      "chamber": "Senate",
+      "date": "2025-03-18",
+      "desc": "Senate Health and Human Services Committee",
+      "yea": 5,
+      "nay": 0,
+      "nv": 1,
+      "absent": 0,
+      "total": 6,
+      "passed": true,
+      "sourceUrl": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/committeevotes/10400SB2500_42327.pdf",
+      "votes": [
+        {
+          "people_id": 1062,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1085,
+          "vote": "NV"
+        },
+        {
+          "people_id": 14308,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20395,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21112,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26137,
+          "vote": "Yea"
+        }
+      ]
+    },
+    "LS-1721248": {
+      "key": "LS-1721248",
+      "billId": "IL-SB2500",
+      "state": "IL",
+      "session_id": "2176",
+      "level": "State",
+      "chamber": "Senate",
+      "date": "2025-04-08",
+      "desc": "Senate Health and Human Services Committee",
+      "yea": 5,
+      "nay": 0,
+      "nv": 1,
+      "absent": 0,
+      "total": 6,
+      "passed": true,
+      "sourceUrl": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/committeevotes/10400SB2500SFA1_43283.pdf",
+      "votes": [
+        {
+          "people_id": 1062,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1085,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14308,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20395,
+          "vote": "NV"
+        },
+        {
+          "people_id": 21112,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26137,
+          "vote": "Yea"
+        }
+      ]
+    },
+    "LS-1721249": {
+      "key": "LS-1721249",
+      "billId": "IL-SB2500",
+      "state": "IL",
+      "session_id": "2176",
+      "level": "State",
+      "chamber": "House",
+      "date": "2025-05-01",
+      "desc": "House Mental Health &amp; Addiction Committee",
+      "yea": 18,
+      "nay": 0,
+      "nv": 5,
+      "absent": 0,
+      "total": 23,
+      "passed": true,
+      "sourceUrl": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/committeevotes/10400SB2500_43844.pdf",
+      "votes": [
+        {
+          "people_id": 5847,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 11227,
+          "vote": "NV"
+        },
+        {
+          "people_id": 11231,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 12077,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13122,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 17366,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19118,
+          "vote": "NV"
+        },
+        {
+          "people_id": 20960,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21047,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21107,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21111,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21378,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22088,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22890,
+          "vote": "NV"
+        },
+        {
+          "people_id": 23754,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24517,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24647,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24648,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24657,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24817,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24930,
+          "vote": "NV"
+        },
+        {
+          "people_id": 24961,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25122,
+          "vote": "NV"
+        }
+      ]
+    },
+    "LS-1542757": {
+      "key": "LS-1542757",
+      "billId": "IL-SB1701",
+      "state": "IL",
+      "session_id": "2176",
+      "level": "State",
+      "chamber": "Senate",
+      "date": "2025-04-09",
+      "desc": "Third Reading in Senate",
+      "yea": 52,
+      "nay": 2,
+      "nv": 5,
+      "absent": 0,
+      "total": 59,
+      "passed": true,
+      "sourceUrl": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/10400SB1701_04092025_021000T.pdf",
+      "votes": [
+        {
+          "people_id": 949,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 984,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1010,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1040,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1062,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1063,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1066,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1069,
+          "vote": "NV"
+        },
+        {
+          "people_id": 1085,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1090,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1095,
+          "vote": "NV"
+        },
+        {
+          "people_id": 11929,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 11932,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13973,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14308,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14316,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14317,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14320,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14323,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15382,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 16592,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 16881,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 17721,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 17968,
+          "vote": "NV"
+        },
+        {
+          "people_id": 18658,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 18659,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19126,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19411,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 19675,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19687,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19688,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19737,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20211,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20213,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20214,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20391,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20393,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20394,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20395,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 21101,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21112,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21392,
+          "vote": "NV"
+        },
+        {
+          "people_id": 21668,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21674,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22249,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22792,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22794,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22877,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22884,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 23181,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24165,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24166,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24167,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24168,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24169,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26137,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26138,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26139,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26422,
+          "vote": "NV"
+        }
+      ]
+    },
+    "LS-1575345": {
+      "key": "LS-1575345",
+      "billId": "IL-SB1701",
+      "state": "IL",
+      "session_id": "2176",
+      "level": "State",
+      "chamber": "House",
+      "date": "2025-05-21",
+      "desc": "Third Reading in House",
+      "yea": 88,
+      "nay": 18,
+      "nv": 5,
+      "absent": 0,
+      "total": 111,
+      "passed": true,
+      "sourceUrl": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/10400SB1701_05212025_048000T.pdf",
+      "votes": [
+        {
+          "people_id": 940,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 972,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 977,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 983,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1004,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1032,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1112,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1116,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 4407,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 5847,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 9627,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 11227,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 11229,
+          "vote": "NV"
+        },
+        {
+          "people_id": 11231,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 11595,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 11653,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 12077,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13122,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13124,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13949,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13951,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 13956,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13972,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14028,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 14571,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 14572,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15634,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15691,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15693,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 16050,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 16240,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 17366,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 17724,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 18542,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 18732,
+          "vote": "NV"
+        },
+        {
+          "people_id": 18945,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19104,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19117,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19118,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 19125,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19131,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 19571,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19668,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20194,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20788,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20899,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 20900,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 20901,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 20903,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 20904,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 20960,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21028,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21041,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21047,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21054,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21102,
+          "vote": "NV"
+        },
+        {
+          "people_id": 21107,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21111,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21117,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21119,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21325,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21364,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21378,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21538,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21539,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22088,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22246,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22518,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22538,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22560,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22579,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 22746,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22759,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22790,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 22791,
+          "vote": "NV"
+        },
+        {
+          "people_id": 22890,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22996,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 23380,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 23739,
+          "vote": "NV"
+        },
+        {
+          "people_id": 23754,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 24517,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24643,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24644,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24645,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24646,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24647,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24648,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24649,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24650,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24651,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24653,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24654,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24655,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24657,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24778,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24779,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24817,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24885,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 24930,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24961,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25121,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25122,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25132,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25194,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25232,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25768,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 26131,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26132,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26134,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 26135,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26136,
+          "vote": "Yea"
+        }
+      ]
+    },
+    "LS-1719837": {
+      "key": "LS-1719837",
+      "billId": "IL-SB1701",
+      "state": "IL",
+      "session_id": "2176",
+      "level": "State",
+      "chamber": "Senate",
+      "date": "2025-03-18",
+      "desc": "Senate Labor Committee",
+      "yea": 8,
+      "nay": 0,
+      "nv": 1,
+      "absent": 0,
+      "total": 9,
+      "passed": true,
+      "sourceUrl": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/committeevotes/10400SB1701_42390.pdf",
+      "votes": [
+        {
+          "people_id": 984,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15382,
+          "vote": "NV"
+        },
+        {
+          "people_id": 19737,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20211,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20214,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21392,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24166,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24169,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26139,
+          "vote": "Yea"
+        }
+      ]
+    },
+    "LS-1719838": {
+      "key": "LS-1719838",
+      "billId": "IL-SB1701",
+      "state": "IL",
+      "session_id": "2176",
+      "level": "State",
+      "chamber": "Senate",
+      "date": "2025-04-08",
+      "desc": "Senate Labor Committee",
+      "yea": 7,
+      "nay": 0,
+      "nv": 2,
+      "absent": 0,
+      "total": 9,
+      "passed": true,
+      "sourceUrl": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/committeevotes/10400SB1701SFA2_43291.pdf",
+      "votes": [
+        {
+          "people_id": 984,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15382,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19737,
+          "vote": "NV"
+        },
+        {
+          "people_id": 20211,
+          "vote": "NV"
+        },
+        {
+          "people_id": 20214,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21392,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24166,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24169,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26139,
+          "vote": "Yea"
+        }
+      ]
+    },
+    "LS-1719839": {
+      "key": "LS-1719839",
+      "billId": "IL-SB1701",
+      "state": "IL",
+      "session_id": "2176",
+      "level": "State",
+      "chamber": "Senate",
+      "date": "2025-04-08",
+      "desc": "Senate Labor Committee",
+      "yea": 7,
+      "nay": 0,
+      "nv": 2,
+      "absent": 0,
+      "total": 9,
+      "passed": true,
+      "sourceUrl": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/committeevotes/10400SB1701SFA1_43290.pdf",
+      "votes": [
+        {
+          "people_id": 984,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15382,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19737,
+          "vote": "NV"
+        },
+        {
+          "people_id": 20211,
+          "vote": "NV"
+        },
+        {
+          "people_id": 20214,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21392,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24166,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24169,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26139,
+          "vote": "Yea"
+        }
+      ]
+    },
+    "LS-1719840": {
+      "key": "LS-1719840",
+      "billId": "IL-SB1701",
+      "state": "IL",
+      "session_id": "2176",
+      "level": "State",
+      "chamber": "House",
+      "date": "2025-04-23",
+      "desc": "House Labor &amp; Commerce Committee",
+      "yea": 19,
+      "nay": 4,
+      "nv": 6,
+      "absent": 0,
+      "total": 29,
+      "passed": true,
+      "sourceUrl": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/committeevotes/10400SB1701_43566.pdf",
+      "votes": [
+        {
+          "people_id": 972,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 983,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1116,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13122,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13949,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13951,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 15634,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15691,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 16050,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20900,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 20903,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 20904,
+          "vote": "NV"
+        },
+        {
+          "people_id": 21028,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21041,
+          "vote": "NV"
+        },
+        {
+          "people_id": 21117,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21364,
+          "vote": "NV"
+        },
+        {
+          "people_id": 21376,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21539,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22759,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22791,
+          "vote": "NV"
+        },
+        {
+          "people_id": 23739,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24643,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24644,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24647,
+          "vote": "NV"
+        },
+        {
+          "people_id": 24649,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24653,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24655,
+          "vote": "NV"
+        },
+        {
+          "people_id": 24817,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24885,
+          "vote": "Nay"
+        }
+      ]
+    },
+    "LS-1538620": {
+      "key": "LS-1538620",
+      "billId": "IL-HB1073",
+      "state": "IL",
+      "session_id": "2176",
+      "level": "State",
+      "chamber": "House",
+      "date": "2025-04-07",
+      "desc": "Third Reading in House",
+      "yea": 89,
+      "nay": 12,
+      "nv": 6,
+      "absent": 0,
+      "total": 107,
+      "passed": true,
+      "sourceUrl": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/10400HB1073_04072025_016000T.pdf",
+      "votes": [
+        {
+          "people_id": 940,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 972,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 977,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1004,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1032,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1112,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1116,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 4407,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 11227,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 11229,
+          "vote": "NV"
+        },
+        {
+          "people_id": 11231,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 11595,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 11653,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 12077,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13122,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13124,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13949,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13951,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 13956,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13972,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 14028,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14571,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14572,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15634,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15693,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 16050,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 16240,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 17366,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 17724,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 18542,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 18732,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 18945,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19104,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19117,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19118,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19125,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19131,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19571,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19668,
+          "vote": "NV"
+        },
+        {
+          "people_id": 20194,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20788,
+          "vote": "NV"
+        },
+        {
+          "people_id": 20899,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20900,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 20901,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 20903,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 20904,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 20960,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21028,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21041,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21047,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21054,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21102,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21107,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21111,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21117,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21119,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21325,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21364,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21376,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21378,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21538,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21539,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22088,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22246,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22518,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22538,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22560,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22579,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 22636,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22746,
+          "vote": "NV"
+        },
+        {
+          "people_id": 22759,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22790,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 22791,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 22793,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22890,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 23380,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 23754,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24517,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24644,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24645,
+          "vote": "NV"
+        },
+        {
+          "people_id": 24646,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24647,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 24648,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24649,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24651,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24653,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24654,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24655,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24656,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24657,
+          "vote": "NV"
+        },
+        {
+          "people_id": 24779,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24817,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24885,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24930,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24961,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25121,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25122,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25132,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25194,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25232,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25768,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26131,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26132,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26133,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26134,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 26135,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26136,
+          "vote": "Yea"
+        }
+      ]
+    },
+    "LS-1575351": {
+      "key": "LS-1575351",
+      "billId": "IL-HB1073",
+      "state": "IL",
+      "session_id": "2176",
+      "level": "State",
+      "chamber": "Senate",
+      "date": "2025-05-21",
+      "desc": "Third Reading in Senate",
+      "yea": 49,
+      "nay": 8,
+      "nv": 2,
+      "absent": 0,
+      "total": 59,
+      "passed": true,
+      "sourceUrl": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/10400HB1073_05212025_008000T.pdf",
+      "votes": [
+        {
+          "people_id": 949,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 984,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1010,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1040,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1062,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1063,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1066,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1069,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1085,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1090,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1095,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 11929,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 11932,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13973,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14308,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14316,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14317,
+          "vote": "NV"
+        },
+        {
+          "people_id": 14320,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14323,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15382,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 16592,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 16881,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 17721,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 17968,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 18658,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 18659,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 19126,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19411,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19675,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19687,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19688,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 19737,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 20211,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20213,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20214,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20391,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20393,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20394,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20395,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 21101,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21112,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21392,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21668,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21674,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22249,
+          "vote": "NV"
+        },
+        {
+          "people_id": 22792,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22794,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22877,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22884,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 23181,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24165,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24166,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24167,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24168,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24169,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26137,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26138,
+          "vote": "Nay"
+        },
+        {
+          "people_id": 26139,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26422,
+          "vote": "Yea"
+        }
+      ]
+    },
+    "LS-1719443": {
+      "key": "LS-1719443",
+      "billId": "IL-HB1073",
+      "state": "IL",
+      "session_id": "2176",
+      "level": "State",
+      "chamber": "House",
+      "date": "2025-02-26",
+      "desc": "House Higher Education Committee",
+      "yea": 5,
+      "nay": 0,
+      "nv": 1,
+      "absent": 0,
+      "total": 6,
+      "passed": true,
+      "sourceUrl": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/committeevotes/10400HB1073_41781.pdf",
+      "votes": [
+        {
+          "people_id": 940,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19125,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20194,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20903,
+          "vote": "NV"
+        },
+        {
+          "people_id": 23380,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25122,
+          "vote": "Yea"
+        }
+      ]
+    },
+    "LS-1719444": {
+      "key": "LS-1719444",
+      "billId": "IL-HB1073",
+      "state": "IL",
+      "session_id": "2176",
+      "level": "State",
+      "chamber": "Senate",
+      "date": "2025-04-30",
+      "desc": "Senate Higher Education Committee",
+      "yea": 12,
+      "nay": 0,
+      "nv": 2,
+      "absent": 0,
+      "total": 14,
+      "passed": true,
+      "sourceUrl": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/committeevotes/10400HB1073_43701.pdf",
+      "votes": [
+        {
+          "people_id": 984,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1063,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1085,
+          "vote": "NV"
+        },
+        {
+          "people_id": 11929,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14323,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 16592,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 18659,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19126,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19688,
+          "vote": "NV"
+        },
+        {
+          "people_id": 21101,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24165,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24166,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24169,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26139,
+          "vote": "Yea"
+        }
+      ]
+    },
+    "LS-1724317": {
+      "key": "LS-1724317",
+      "billId": "IL-HR0129",
+      "state": "IL",
+      "session_id": "2176",
+      "level": "State",
+      "chamber": "House",
+      "date": "2025-05-01",
+      "desc": "House Public Health Committee",
+      "yea": 8,
+      "nay": 0,
+      "nv": 1,
+      "absent": 0,
+      "total": 9,
+      "passed": true,
+      "sourceUrl": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/committeevotes/10400HR0129_43800.pdf",
+      "votes": [
+        {
+          "people_id": 12077,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13949,
+          "vote": "NV"
+        },
+        {
+          "people_id": 19104,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20901,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21041,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21325,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 23754,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24517,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25232,
+          "vote": "Yea"
+        }
+      ]
+    },
+    "LS-1541618": {
+      "key": "LS-1541618",
+      "billId": "IL-SB0128",
+      "state": "IL",
+      "session_id": "2176",
+      "level": "State",
+      "chamber": "Senate",
+      "date": "2025-04-09",
+      "desc": "Motion in Senate",
+      "yea": 56,
+      "nay": 0,
+      "nv": 3,
+      "absent": 0,
+      "total": 59,
+      "passed": true,
+      "sourceUrl": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/10400SB0128_04092025_001006.pdf",
+      "votes": [
+        {
+          "people_id": 949,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 984,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1010,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1040,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1062,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1063,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1066,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1069,
+          "vote": "NV"
+        },
+        {
+          "people_id": 1085,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1090,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1095,
+          "vote": "NV"
+        },
+        {
+          "people_id": 11929,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 11932,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13973,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14308,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14316,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14317,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14320,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14323,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15382,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 16592,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 16881,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 17721,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 17968,
+          "vote": "NV"
+        },
+        {
+          "people_id": 18658,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 18659,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19126,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19411,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19675,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19687,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19688,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19737,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20211,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20213,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20214,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20391,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20393,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20394,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20395,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21101,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21112,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21392,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21668,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21674,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22249,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22792,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22794,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22877,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22884,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 23181,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24165,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24166,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24167,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24168,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24169,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26137,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26138,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26139,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26422,
+          "vote": "Yea"
+        }
+      ]
+    },
+    "LS-1574423": {
+      "key": "LS-1574423",
+      "billId": "IL-SB0128",
+      "state": "IL",
+      "session_id": "2176",
+      "level": "State",
+      "chamber": "House",
+      "date": "2025-05-20",
+      "desc": "Third Reading in House",
+      "yea": 111,
+      "nay": 0,
+      "nv": 2,
+      "absent": 0,
+      "total": 113,
+      "passed": true,
+      "sourceUrl": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/10400SB0128_05202025_024000T.pdf",
+      "votes": [
+        {
+          "people_id": 940,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 972,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 977,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 983,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1004,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1032,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1112,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1116,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 4407,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 5847,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 9627,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 11227,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 11229,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 11231,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 11653,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 12077,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13122,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13124,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13949,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13951,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13956,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 13972,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14028,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14571,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14572,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15634,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15691,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 15693,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 16050,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 16240,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 17366,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 17411,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 17724,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 18542,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 18732,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 18945,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19104,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19117,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19118,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19125,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19131,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19571,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19668,
+          "vote": "NV"
+        },
+        {
+          "people_id": 20194,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20788,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20899,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20900,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20901,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20903,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20904,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 20960,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21028,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21041,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21047,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21054,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21102,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21107,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21111,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21117,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21119,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21325,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21364,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21376,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21378,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21538,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21539,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22088,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22246,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22518,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22538,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22560,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22579,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22746,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22759,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22790,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22791,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22793,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22890,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22996,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 23380,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 23739,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 23754,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24517,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24643,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24644,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24645,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24647,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24648,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24649,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24650,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24651,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24653,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24654,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24655,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24657,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24778,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24779,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24817,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24885,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24930,
+          "vote": "NV"
+        },
+        {
+          "people_id": 24961,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25121,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25122,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25132,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25194,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25232,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25768,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26131,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26132,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26133,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26134,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26135,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26136,
+          "vote": "Yea"
+        }
+      ]
+    },
+    "LS-1719767": {
+      "key": "LS-1719767",
+      "billId": "IL-SB0128",
+      "state": "IL",
+      "session_id": "2176",
+      "level": "State",
+      "chamber": "Senate",
+      "date": "2025-02-20",
+      "desc": "Senate Agriculture Committee",
+      "yea": 6,
+      "nay": 0,
+      "nv": 0,
+      "absent": 0,
+      "total": 6,
+      "passed": true,
+      "sourceUrl": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/committeevotes/10400SB0128_41689.pdf",
+      "votes": [
+        {
+          "people_id": 1063,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 1090,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 18658,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 22884,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24169,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26138,
+          "vote": "Yea"
+        }
+      ]
+    },
+    "LS-1719768": {
+      "key": "LS-1719768",
+      "billId": "IL-SB0128",
+      "state": "IL",
+      "session_id": "2176",
+      "level": "State",
+      "chamber": "House",
+      "date": "2025-05-06",
+      "desc": "House Agriculture &amp; Conservation Committee",
+      "yea": 9,
+      "nay": 0,
+      "nv": 0,
+      "absent": 0,
+      "total": 9,
+      "passed": true,
+      "sourceUrl": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/committeevotes/10400SB0128_43958.pdf",
+      "votes": [
+        {
+          "people_id": 11231,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 14571,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 17724,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 19131,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 21325,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24646,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 24930,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 25232,
+          "vote": "Yea"
+        },
+        {
+          "people_id": 26131,
+          "vote": "Yea"
+        }
+      ]
     }
   },
   "people": {
@@ -455608,7 +460826,7 @@
     "2252",
     "2253"
   ],
-  "generated_at": "2026-12-31T13:57:21.025313+00:00",
+  "generated_at": "2027-01-01T14:35:27.439560+00:00",
   "people_by_session": {
     "2236": {
       "4747": {

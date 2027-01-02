@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T14:35:27.439560+00:00",
-  "count": 775,
+  "generated_at": "2027-01-02T13:07:03.005891+00:00",
+  "count": 769,
   "unmatched": [
     {
       "billId": "US-119-HR1131",
@@ -91,6 +91,22 @@
       "role": "cosponsor"
     },
     {
+      "billId": "OH-HB346",
+      "state": "OH",
+      "chamber": "House",
+      "district": "HD-089",
+      "name": "D. J. Swearingen",
+      "role": "primary"
+    },
+    {
+      "billId": "OH-HB314",
+      "state": "OH",
+      "chamber": "House",
+      "district": "HD-066",
+      "name": "Sharon Ray",
+      "role": "primary"
+    },
+    {
       "billId": "ND-SB2083-2027",
       "state": "ND",
       "chamber": "Senate",
@@ -163,14 +179,6 @@
       "role": "cosponsor"
     },
     {
-      "billId": "IN-HB1224",
-      "state": "IN",
-      "chamber": "House",
-      "district": "HD-045",
-      "name": "Bruce Borders",
-      "role": "primary"
-    },
-    {
       "billId": "ME-LD528",
       "state": "ME",
       "chamber": "House",
@@ -184,46 +192,6 @@
       "chamber": "House",
       "district": "HD-044",
       "name": "William Pluecker",
-      "role": "cosponsor"
-    },
-    {
-      "billId": "TN-HJR0098",
-      "state": "TN",
-      "chamber": "House",
-      "district": "HD-032",
-      "name": "Monty Fritts",
-      "role": "primary"
-    },
-    {
-      "billId": "TN-HJR0098",
-      "state": "TN",
-      "chamber": "House",
-      "district": "HD-011",
-      "name": "Jeremy Faison",
-      "role": "cosponsor"
-    },
-    {
-      "billId": "TN-HJR0098",
-      "state": "TN",
-      "chamber": "House",
-      "district": "HD-002",
-      "name": "Bud Hulsey",
-      "role": "cosponsor"
-    },
-    {
-      "billId": "TN-HJR0098",
-      "state": "TN",
-      "chamber": "House",
-      "district": "HD-036",
-      "name": "Dennis Powers",
-      "role": "cosponsor"
-    },
-    {
-      "billId": "TN-HJR0098",
-      "state": "TN",
-      "chamber": "House",
-      "district": "HD-081",
-      "name": "Debra Moody",
       "role": "cosponsor"
     },
     {
@@ -1387,14 +1355,6 @@
       "role": "primary"
     },
     {
-      "billId": "OH-HB346",
-      "state": "OH",
-      "chamber": "House",
-      "district": "HD-089",
-      "name": "D. J. Swearingen",
-      "role": "primary"
-    },
-    {
       "billId": "PA-HB2480",
       "state": "PA",
       "chamber": "House",
@@ -1737,14 +1697,6 @@
       "district": "HD-115",
       "name": "D. Billy Jones",
       "role": "cosponsor"
-    },
-    {
-      "billId": "OH-HB314",
-      "state": "OH",
-      "chamber": "House",
-      "district": "HD-066",
-      "name": "Sharon Ray",
-      "role": "primary"
     },
     {
       "billId": "PA-SB1261",
